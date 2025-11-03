@@ -1,0 +1,2050 @@
+2025-11-02 13:44:45,050 - root - INFO - Загрузка данных по городам...
+2025-11-02 13:44:45,051 - root - WARNING - Файл Профсоюз-помощник.xlsx.xlsx не найден. Пропускаем город Профсоюз-помощник.xlsx.
+2025-11-02 13:44:45,051 - root - WARNING - Файл Белгород.xlsm.xlsx не найден. Пропускаем город Белгород.xlsm.
+2025-11-02 13:44:45,051 - root - CRITICAL - Не удалось загрузить данные ни для одного города. Проверьте Excel-файлы.
+2025-11-02 13:45:10,345 - root - INFO - Загрузка данных по городам...
+2025-11-02 13:45:10,822 - root - INFO - Успешно загружено 304 предложений для города Профсоюз-помощник.
+2025-11-02 13:45:10,822 - root - WARNING - Файл Белгород.xlsx не найден. Пропускаем город Белгород.
+2025-11-02 13:45:10,823 - root - INFO - Бот запускается...
+2025-11-02 13:47:35,455 - TeleBot - ERROR - Infinity polling: polling exited
+2025-11-02 13:47:35,455 - TeleBot - ERROR - Break infinity polling
+2025-11-02 13:47:38,486 - root - INFO - Загрузка данных по городам...
+2025-11-02 13:47:38,732 - root - INFO - Успешно загружено 304 предложений для города Профсоюз-помощник.
+2025-11-02 13:47:38,903 - root - INFO - Успешно загружено 293 предложений для города Белгород.
+2025-11-02 13:47:38,903 - root - INFO - Бот запускается...
+2025-11-02 13:58:22,226 - TeleBot - ERROR - Infinity polling: polling exited
+2025-11-02 13:58:22,227 - TeleBot - ERROR - Break infinity polling
+2025-11-02 13:58:24,282 - __main__ - INFO - Загрузка данных по городам...
+2025-11-02 13:58:24,532 - __main__ - INFO - Успешно загружено 304 предложений для города Профсоюз-помощник.
+2025-11-02 13:58:24,710 - __main__ - INFO - Успешно загружено 293 предложений для города Белгород.
+2025-11-02 13:58:24,711 - __main__ - INFO - Бот запускается...
+2025-11-02 13:58:38,812 - __main__ - INFO - [598412835] Получен callback: city_select_Белгород
+2025-11-02 13:58:39,160 - __main__ - INFO - [598412835] Выбрал город: Белгород
+2025-11-02 13:58:43,417 - __main__ - INFO - [598412835] Запросил категории.
+2025-11-02 13:58:45,777 - __main__ - INFO - [598412835] Получен callback: cat_Белгород_10
+2025-11-02 13:58:45,964 - __main__ - INFO - [598412835] Выбрал категорию 'Красота' в городе Белгород
+2025-11-02 13:58:45,964 - __main__ - INFO - [598412835] Отфильтровано 31 предложений.
+2025-11-02 13:58:45,964 - __main__ - INFO - [598412835] Функция show_list_page вызвана. Страница: 0. Всего элементов: 31
+2025-11-02 13:58:45,965 - __main__ - INFO - [598412835] Отображаются элементы с 0 по 4. Всего страниц: 7.
+2025-11-02 13:58:46,032 - __main__ - ERROR - [598412835] Ошибка при отправке сообщения в show_list_page
+Traceback (most recent call last):
+  File "C:\Users\user\Desktop\OREL\orel_prof_llm\main.py", line 370, in show_list_page
+    bot.edit_message_text(
+    ~~~~~~~~~~~~~~~~~~~~~^
+        text,
+        ^^^^^
+    ...<3 lines>...
+        parse_mode="MarkdownV2",
+        ^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\telebot\__init__.py", line 4974, in edit_message_text
+    result = apihelper.edit_message_text(
+        self.token, text, chat_id=chat_id, message_id=message_id, inline_message_id=inline_message_id,
+        parse_mode=parse_mode, entities=entities, reply_markup=reply_markup, link_preview_options=link_preview_options,
+        business_connection_id=business_connection_id, timeout=timeout)
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\telebot\apihelper.py", line 1507, in edit_message_text
+    return _make_request(token, method_url, params=payload, method='post')
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\telebot\apihelper.py", line 168, in _make_request
+    json_result = _check_result(method_name, result)
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\telebot\apihelper.py", line 195, in _check_result
+    raise ApiTelegramException(method_name, result, result_json)
+telebot.apihelper.ApiTelegramException: A request to the Telegram API was unsuccessful. Error code: 400. Description: Bad Request: can't parse entities: Character '(' is reserved and must be escaped with the preceding '\'
+2025-11-02 13:58:55,140 - __main__ - INFO - [598412835] Получен callback: cat_Белгород_13
+2025-11-02 13:58:55,215 - __main__ - INFO - [598412835] Выбрал категорию 'Развлечения и досуг' в городе Белгород
+2025-11-02 13:58:55,216 - __main__ - INFO - [598412835] Отфильтровано 52 предложений.
+2025-11-02 13:58:55,216 - __main__ - INFO - [598412835] Функция show_list_page вызвана. Страница: 0. Всего элементов: 52
+2025-11-02 13:58:55,216 - __main__ - INFO - [598412835] Отображаются элементы с 0 по 4. Всего страниц: 11.
+2025-11-02 13:58:55,341 - __main__ - ERROR - [598412835] Ошибка при отправке сообщения в show_list_page
+Traceback (most recent call last):
+  File "C:\Users\user\Desktop\OREL\orel_prof_llm\main.py", line 370, in show_list_page
+    bot.edit_message_text(
+    ~~~~~~~~~~~~~~~~~~~~~^
+        text,
+        ^^^^^
+    ...<3 lines>...
+        parse_mode="MarkdownV2",
+        ^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\telebot\__init__.py", line 4974, in edit_message_text
+    result = apihelper.edit_message_text(
+        self.token, text, chat_id=chat_id, message_id=message_id, inline_message_id=inline_message_id,
+        parse_mode=parse_mode, entities=entities, reply_markup=reply_markup, link_preview_options=link_preview_options,
+        business_connection_id=business_connection_id, timeout=timeout)
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\telebot\apihelper.py", line 1507, in edit_message_text
+    return _make_request(token, method_url, params=payload, method='post')
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\telebot\apihelper.py", line 168, in _make_request
+    json_result = _check_result(method_name, result)
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\telebot\apihelper.py", line 195, in _check_result
+    raise ApiTelegramException(method_name, result, result_json)
+telebot.apihelper.ApiTelegramException: A request to the Telegram API was unsuccessful. Error code: 400. Description: Bad Request: can't parse entities: Character '(' is reserved and must be escaped with the preceding '\'
+2025-11-02 13:58:56,577 - __main__ - INFO - [598412835] Запросил все предложения.
+2025-11-02 13:58:56,578 - __main__ - INFO - [598412835] В last_results для 'Всех предложений' помещено 293 записей.
+2025-11-02 13:58:56,578 - __main__ - INFO - [598412835] Функция show_list_page вызвана. Страница: 0. Всего элементов: 293
+2025-11-02 13:58:56,578 - __main__ - INFO - [598412835] Отображаются элементы с 0 по 4. Всего страниц: 59.
+2025-11-02 13:58:56,642 - __main__ - ERROR - [598412835] Ошибка при отправке сообщения в show_list_page
+Traceback (most recent call last):
+  File "C:\Users\user\Desktop\OREL\orel_prof_llm\main.py", line 378, in show_list_page
+    sent_message = bot.send_message(
+        user_id, text, reply_markup=markup, parse_mode="MarkdownV2"
+    )
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\telebot\__init__.py", line 1800, in send_message
+    apihelper.send_message(
+    ~~~~~~~~~~~~~~~~~~~~~~^
+        self.token, chat_id, text,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<2 lines>...
+        reply_parameters=reply_parameters, link_preview_options=link_preview_options, business_connection_id=business_connection_id,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        message_effect_id=message_effect_id, allow_paid_broadcast=allow_paid_broadcast))
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\telebot\apihelper.py", line 275, in send_message
+    return _make_request(token, method_url, params=payload, method='post')
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\telebot\apihelper.py", line 168, in _make_request
+    json_result = _check_result(method_name, result)
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\telebot\apihelper.py", line 195, in _check_result
+    raise ApiTelegramException(method_name, result, result_json)
+telebot.apihelper.ApiTelegramException: A request to the Telegram API was unsuccessful. Error code: 400. Description: Bad Request: can't parse entities: Character '(' is reserved and must be escaped with the preceding '\'
+2025-11-02 13:59:08,208 - __main__ - INFO - [598412835] Получен callback: city_select_Профсоюз-помощник
+2025-11-02 13:59:08,419 - __main__ - INFO - [598412835] Выбрал город: Профсоюз-помощник
+2025-11-02 13:59:12,142 - __main__ - INFO - [598412835] Запросил все предложения.
+2025-11-02 13:59:12,143 - __main__ - INFO - [598412835] В last_results для 'Всех предложений' помещено 304 записей.
+2025-11-02 13:59:12,143 - __main__ - INFO - [598412835] Функция show_list_page вызвана. Страница: 0. Всего элементов: 304
+2025-11-02 13:59:12,144 - __main__ - INFO - [598412835] Отображаются элементы с 0 по 4. Всего страниц: 61.
+2025-11-02 13:59:12,218 - __main__ - ERROR - [598412835] Ошибка при отправке сообщения в show_list_page
+Traceback (most recent call last):
+  File "C:\Users\user\Desktop\OREL\orel_prof_llm\main.py", line 378, in show_list_page
+    sent_message = bot.send_message(
+        user_id, text, reply_markup=markup, parse_mode="MarkdownV2"
+    )
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\telebot\__init__.py", line 1800, in send_message
+    apihelper.send_message(
+    ~~~~~~~~~~~~~~~~~~~~~~^
+        self.token, chat_id, text,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<2 lines>...
+        reply_parameters=reply_parameters, link_preview_options=link_preview_options, business_connection_id=business_connection_id,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        message_effect_id=message_effect_id, allow_paid_broadcast=allow_paid_broadcast))
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\telebot\apihelper.py", line 275, in send_message
+    return _make_request(token, method_url, params=payload, method='post')
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\telebot\apihelper.py", line 168, in _make_request
+    json_result = _check_result(method_name, result)
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\telebot\apihelper.py", line 195, in _check_result
+    raise ApiTelegramException(method_name, result, result_json)
+telebot.apihelper.ApiTelegramException: A request to the Telegram API was unsuccessful. Error code: 400. Description: Bad Request: can't parse entities: Character '(' is reserved and must be escaped with the preceding '\'
+2025-11-02 14:02:25,247 - TeleBot - ERROR - Infinity polling: polling exited
+2025-11-02 14:02:25,247 - TeleBot - ERROR - Break infinity polling
+2025-11-02 14:02:27,722 - __main__ - INFO - Загрузка данных по городам...
+2025-11-02 14:02:27,967 - __main__ - INFO - Успешно загружено 304 предложений для города Профсоюз-помощник.
+2025-11-02 14:02:28,137 - __main__ - INFO - Успешно загружено 293 предложений для города Белгород.
+2025-11-02 14:02:28,137 - __main__ - INFO - Бот запускается...
+2025-11-02 14:02:35,446 - __main__ - INFO - [598412835] Получен callback: city_select_Белгород
+2025-11-02 14:02:35,556 - __main__ - INFO - [598412835] Выбрал город: Белгород
+2025-11-02 14:02:37,980 - __main__ - INFO - [598412835] Запросил категории.
+2025-11-02 14:02:39,804 - __main__ - INFO - [598412835] Получен callback: cat_Белгород_10
+2025-11-02 14:02:40,043 - __main__ - INFO - [598412835] Выбрал категорию 'Красота' в городе Белгород
+2025-11-02 14:02:40,044 - __main__ - INFO - [598412835] Отфильтровано 31 предложений.
+2025-11-02 14:02:40,044 - __main__ - INFO - [598412835] Функция show_list_page вызвана. Страница: 0. Всего элементов: 31
+2025-11-02 14:02:40,044 - __main__ - INFO - [598412835] Отображаются элементы с 0 по 4. Всего страниц: 7.
+2025-11-02 14:02:40,182 - __main__ - ERROR - [598412835] Ошибка при отправке сообщения в show_list_page
+Traceback (most recent call last):
+  File "C:\Users\user\Desktop\OREL\orel_prof_llm\main.py", line 379, in show_list_page
+    bot.edit_message_text(
+    ~~~~~~~~~~~~~~~~~~~~~^
+        text,
+        ^^^^^
+    ...<3 lines>...
+        parse_mode="MarkdownV2",
+        ^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\telebot\__init__.py", line 4974, in edit_message_text
+    result = apihelper.edit_message_text(
+        self.token, text, chat_id=chat_id, message_id=message_id, inline_message_id=inline_message_id,
+        parse_mode=parse_mode, entities=entities, reply_markup=reply_markup, link_preview_options=link_preview_options,
+        business_connection_id=business_connection_id, timeout=timeout)
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\telebot\apihelper.py", line 1507, in edit_message_text
+    return _make_request(token, method_url, params=payload, method='post')
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\telebot\apihelper.py", line 168, in _make_request
+    json_result = _check_result(method_name, result)
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\telebot\apihelper.py", line 195, in _check_result
+    raise ApiTelegramException(method_name, result, result_json)
+telebot.apihelper.ApiTelegramException: A request to the Telegram API was unsuccessful. Error code: 400. Description: Bad Request: can't parse entities: Can't find end of Bold entity at byte offset 676
+2025-11-02 14:02:42,384 - __main__ - INFO - [598412835] Запросил все предложения.
+2025-11-02 14:02:42,384 - __main__ - INFO - [598412835] В last_results для 'Всех предложений' помещено 293 записей.
+2025-11-02 14:02:42,384 - __main__ - INFO - [598412835] Функция show_list_page вызвана. Страница: 0. Всего элементов: 293
+2025-11-02 14:02:42,385 - __main__ - INFO - [598412835] Отображаются элементы с 0 по 4. Всего страниц: 59.
+2025-11-02 14:02:42,639 - __main__ - ERROR - [598412835] Ошибка при отправке сообщения в show_list_page
+Traceback (most recent call last):
+  File "C:\Users\user\Desktop\OREL\orel_prof_llm\main.py", line 393, in show_list_page
+    bot.delete_message(user_id, edit_message_id)
+    ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\telebot\__init__.py", line 1989, in delete_message
+    return apihelper.delete_message(self.token, chat_id, message_id, timeout=timeout)
+           ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\telebot\apihelper.py", line 1582, in delete_message
+    return _make_request(token, method_url, params=payload, method='post')
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\telebot\apihelper.py", line 168, in _make_request
+    json_result = _check_result(method_name, result)
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\telebot\apihelper.py", line 195, in _check_result
+    raise ApiTelegramException(method_name, result, result_json)
+telebot.apihelper.ApiTelegramException: A request to the Telegram API was unsuccessful. Error code: 400. Description: Bad Request: message identifier is not specified
+2025-11-02 14:02:51,565 - __main__ - INFO - [598412835] Получен callback: page_next
+2025-11-02 14:02:51,844 - __main__ - INFO - [598412835] Переключает на страницу 1
+2025-11-02 14:02:51,845 - __main__ - INFO - [598412835] Функция show_list_page вызвана. Страница: 1. Всего элементов: 293
+2025-11-02 14:02:51,845 - __main__ - INFO - [598412835] Отображаются элементы с 5 по 9. Всего страниц: 59.
+2025-11-02 14:02:58,246 - __main__ - INFO - [598412835] Получен callback: page_next
+2025-11-02 14:02:58,473 - __main__ - INFO - [598412835] Переключает на страницу 2
+2025-11-02 14:02:58,473 - __main__ - INFO - [598412835] Функция show_list_page вызвана. Страница: 2. Всего элементов: 293
+2025-11-02 14:02:58,473 - __main__ - INFO - [598412835] Отображаются элементы с 10 по 14. Всего страниц: 59.
+2025-11-02 14:02:58,741 - __main__ - ERROR - [598412835] Ошибка при отправке сообщения в show_list_page
+Traceback (most recent call last):
+  File "C:\Users\user\Desktop\OREL\orel_prof_llm\main.py", line 379, in show_list_page
+    bot.edit_message_text(
+    ~~~~~~~~~~~~~~~~~~~~~^
+        text,
+        ^^^^^
+    ...<3 lines>...
+        parse_mode="MarkdownV2",
+        ^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\telebot\__init__.py", line 4974, in edit_message_text
+    result = apihelper.edit_message_text(
+        self.token, text, chat_id=chat_id, message_id=message_id, inline_message_id=inline_message_id,
+        parse_mode=parse_mode, entities=entities, reply_markup=reply_markup, link_preview_options=link_preview_options,
+        business_connection_id=business_connection_id, timeout=timeout)
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\telebot\apihelper.py", line 1507, in edit_message_text
+    return _make_request(token, method_url, params=payload, method='post')
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\telebot\apihelper.py", line 168, in _make_request
+    json_result = _check_result(method_name, result)
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\telebot\apihelper.py", line 195, in _check_result
+    raise ApiTelegramException(method_name, result, result_json)
+telebot.apihelper.ApiTelegramException: A request to the Telegram API was unsuccessful. Error code: 400. Description: Bad Request: can't parse entities: Character '+' is reserved and must be escaped with the preceding '\'
+2025-11-02 14:03:04,824 - __main__ - INFO - [598412835] Получен callback: page_next
+2025-11-02 14:03:04,952 - __main__ - INFO - [598412835] Переключает на страницу 3
+2025-11-02 14:03:04,952 - __main__ - INFO - [598412835] Функция show_list_page вызвана. Страница: 3. Всего элементов: 293
+2025-11-02 14:03:04,952 - __main__ - INFO - [598412835] Отображаются элементы с 15 по 19. Всего страниц: 59.
+2025-11-02 14:03:12,645 - __main__ - INFO - [598412835] Получен callback: city_select_Профсоюз-помощник
+2025-11-02 14:03:12,726 - __main__ - INFO - [598412835] Выбрал город: Профсоюз-помощник
+2025-11-02 14:03:14,480 - __main__ - INFO - [598412835] Запросил категории.
+2025-11-02 14:03:15,845 - __main__ - INFO - [598412835] Получен callback: cat_Профсоюз-помощник_12
+2025-11-02 14:03:16,090 - __main__ - INFO - [598412835] Выбрал категорию 'Путешествие и туризм' в городе Профсоюз-помощник
+2025-11-02 14:03:16,090 - __main__ - INFO - [598412835] Отфильтровано 84 предложений.
+2025-11-02 14:03:16,090 - __main__ - INFO - [598412835] Функция show_list_page вызвана. Страница: 0. Всего элементов: 84
+2025-11-02 14:03:16,091 - __main__ - INFO - [598412835] Отображаются элементы с 0 по 4. Всего страниц: 17.
+2025-11-02 14:03:21,075 - __main__ - INFO - [598412835] Получен callback: detail_профсоюз-помощник_216
+2025-11-02 14:03:21,258 - __main__ - INFO - [598412835] Запросил детали для item_id: профсоюз-помощник_216
+2025-11-02 14:03:42,119 - __main__ - INFO - [598412835] Получен callback: detail_профсоюз-помощник_217
+2025-11-02 14:03:42,187 - __main__ - INFO - [598412835] Запросил детали для item_id: профсоюз-помощник_217
+2025-11-02 14:03:48,107 - __main__ - INFO - [598412835] Получен callback: city_select_Белгород
+2025-11-02 14:03:48,220 - __main__ - INFO - [598412835] Выбрал город: Белгород
+2025-11-02 14:03:50,306 - __main__ - INFO - [598412835] Запросил все предложения.
+2025-11-02 14:03:50,307 - __main__ - INFO - [598412835] В last_results для 'Всех предложений' помещено 293 записей.
+2025-11-02 14:03:50,307 - __main__ - INFO - [598412835] Функция show_list_page вызвана. Страница: 0. Всего элементов: 293
+2025-11-02 14:03:50,308 - __main__ - INFO - [598412835] Отображаются элементы с 0 по 4. Всего страниц: 59.
+2025-11-02 14:03:50,475 - __main__ - ERROR - [598412835] Ошибка при отправке сообщения в show_list_page
+Traceback (most recent call last):
+  File "C:\Users\user\Desktop\OREL\orel_prof_llm\main.py", line 393, in show_list_page
+    bot.delete_message(user_id, edit_message_id)
+    ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\telebot\__init__.py", line 1989, in delete_message
+    return apihelper.delete_message(self.token, chat_id, message_id, timeout=timeout)
+           ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\telebot\apihelper.py", line 1582, in delete_message
+    return _make_request(token, method_url, params=payload, method='post')
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\telebot\apihelper.py", line 168, in _make_request
+    json_result = _check_result(method_name, result)
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\telebot\apihelper.py", line 195, in _check_result
+    raise ApiTelegramException(method_name, result, result_json)
+telebot.apihelper.ApiTelegramException: A request to the Telegram API was unsuccessful. Error code: 400. Description: Bad Request: message identifier is not specified
+2025-11-02 14:03:51,647 - __main__ - INFO - [598412835] Запросил категории.
+2025-11-02 14:03:53,034 - __main__ - INFO - [598412835] Получен callback: cat_Белгород_7
+2025-11-02 14:03:53,264 - __main__ - INFO - [598412835] Выбрал категорию 'Жмивотные' в городе Белгород
+2025-11-02 14:03:53,264 - __main__ - INFO - [598412835] Отфильтровано 4 предложений.
+2025-11-02 14:03:53,264 - __main__ - INFO - [598412835] Функция show_list_page вызвана. Страница: 0. Всего элементов: 4
+2025-11-02 14:03:53,264 - __main__ - INFO - [598412835] Отображаются элементы с 0 по 4. Всего страниц: 1.
+2025-11-02 14:04:00,047 - __main__ - INFO - [598412835] Получен callback: detail_белгород_72
+2025-11-02 14:04:00,150 - __main__ - INFO - [598412835] Запросил детали для item_id: белгород_72
+2025-11-02 14:04:20,293 - __main__ - INFO - [598412835] Запросил категории.
+2025-11-02 14:04:20,383 - __main__ - INFO - [598412835] Запросил категории.
+2025-11-02 14:04:22,859 - __main__ - INFO - [598412835] Получен callback: cat_Белгород_0
+2025-11-02 14:04:22,953 - __main__ - INFO - [598412835] Выбрал категорию 'nan' в городе Белгород
+2025-11-02 14:04:22,954 - __main__ - INFO - [598412835] Отфильтровано 4 предложений.
+2025-11-02 14:04:22,954 - __main__ - INFO - [598412835] Функция show_list_page вызвана. Страница: 0. Всего элементов: 4
+2025-11-02 14:04:22,954 - __main__ - INFO - [598412835] Отображаются элементы с 0 по 4. Всего страниц: 1.
+2025-11-02 14:04:28,585 - __main__ - INFO - [598412835] Получен callback: detail_белгород_215
+2025-11-02 14:04:28,674 - __main__ - INFO - [598412835] Запросил детали для item_id: белгород_215
+2025-11-02 14:04:31,136 - __main__ - INFO - [598412835] Запросил категории.
+2025-11-02 14:04:34,009 - __main__ - INFO - [598412835] Получен callback: cat_Белгород_8
+2025-11-02 14:04:34,104 - __main__ - INFO - [598412835] Выбрал категорию 'Здоровье' в городе Белгород
+2025-11-02 14:04:34,105 - __main__ - INFO - [598412835] Отфильтровано 26 предложений.
+2025-11-02 14:04:34,105 - __main__ - INFO - [598412835] Функция show_list_page вызвана. Страница: 0. Всего элементов: 26
+2025-11-02 14:04:34,105 - __main__ - INFO - [598412835] Отображаются элементы с 0 по 4. Всего страниц: 6.
+2025-11-02 14:04:35,712 - __main__ - INFO - [598412835] Получен callback: page_next
+2025-11-02 14:04:35,779 - __main__ - INFO - [598412835] Переключает на страницу 1
+2025-11-02 14:04:35,780 - __main__ - INFO - [598412835] Функция show_list_page вызвана. Страница: 1. Всего элементов: 26
+2025-11-02 14:04:35,780 - __main__ - INFO - [598412835] Отображаются элементы с 5 по 9. Всего страниц: 6.
+2025-11-02 14:04:37,264 - __main__ - INFO - [598412835] Получен callback: page_next
+2025-11-02 14:04:37,434 - __main__ - INFO - [598412835] Переключает на страницу 2
+2025-11-02 14:04:37,435 - __main__ - INFO - [598412835] Функция show_list_page вызвана. Страница: 2. Всего элементов: 26
+2025-11-02 14:04:37,435 - __main__ - INFO - [598412835] Отображаются элементы с 10 по 14. Всего страниц: 6.
+2025-11-02 14:04:42,373 - __main__ - INFO - [598412835] Получен callback: detail_белгород_148
+2025-11-02 14:04:42,543 - __main__ - INFO - [598412835] Запросил детали для item_id: белгород_148
+2025-11-02 14:10:02,018 - TeleBot - ERROR - Infinity polling: polling exited
+2025-11-02 14:10:02,019 - TeleBot - ERROR - Break infinity polling
+2025-11-02 14:10:05,693 - __main__ - INFO - Загрузка данных по городам...
+2025-11-02 14:10:06,026 - __main__ - INFO - Успешно загружено 304 предложений для города Профсоюз-помощник.
+2025-11-02 14:10:06,201 - __main__ - INFO - Успешно загружено 289 предложений для города Белгород.
+2025-11-02 14:10:06,202 - __main__ - INFO - Бот запускается...
+2025-11-02 14:10:24,353 - __main__ - INFO - [598412835] Получен callback: city_select_Белгород
+2025-11-02 14:10:24,493 - __main__ - INFO - [598412835] Выбрал город: Белгород
+2025-11-02 14:10:28,478 - __main__ - INFO - [598412835] Запросил категории.
+2025-11-02 14:10:31,338 - __main__ - INFO - [598412835] Получен callback: cat_Белгород_8
+2025-11-02 14:10:31,754 - __main__ - INFO - [598412835] Выбрал категорию 'Интернет и услуги сотовой связи' в городе Белгород
+2025-11-02 14:10:31,754 - __main__ - INFO - [598412835] Отфильтровано 1 предложений.
+2025-11-02 14:10:31,754 - __main__ - INFO - [598412835] Функция show_list_page вызвана. Страница: 0. Всего элементов: 1
+2025-11-02 14:10:31,754 - __main__ - INFO - [598412835] Отображаются элементы с 0 по 4. Всего страниц: 1.
+2025-11-02 14:10:31,931 - __main__ - ERROR - [598412835] Ошибка при отправке сообщения в show_list_page
+Traceback (most recent call last):
+  File "C:\Users\user\Desktop\OREL\orel_prof_llm\main.py", line 388, in show_list_page
+    bot.edit_message_text(
+    ~~~~~~~~~~~~~~~~~~~~~^
+        text,
+        ^^^^^
+    ...<3 lines>...
+        parse_mode="MarkdownV2",
+        ^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\telebot\__init__.py", line 4974, in edit_message_text
+    result = apihelper.edit_message_text(
+        self.token, text, chat_id=chat_id, message_id=message_id, inline_message_id=inline_message_id,
+        parse_mode=parse_mode, entities=entities, reply_markup=reply_markup, link_preview_options=link_preview_options,
+        business_connection_id=business_connection_id, timeout=timeout)
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\telebot\apihelper.py", line 1507, in edit_message_text
+    return _make_request(token, method_url, params=payload, method='post')
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\telebot\apihelper.py", line 168, in _make_request
+    json_result = _check_result(method_name, result)
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\telebot\apihelper.py", line 195, in _check_result
+    raise ApiTelegramException(method_name, result, result_json)
+telebot.apihelper.ApiTelegramException: A request to the Telegram API was unsuccessful. Error code: 400. Description: Bad Request: can't parse entities: Character '.' is reserved and must be escaped with the preceding '\'
+2025-11-02 14:10:37,829 - __main__ - INFO - [598412835] Получен callback: cat_Белгород_0
+2025-11-02 14:10:37,924 - __main__ - INFO - [598412835] Выбрал категорию 'Автомагазины, автомойки, автосалоны, АЗС' в городе Белгород
+2025-11-02 14:10:37,924 - __main__ - INFO - [598412835] Отфильтровано 14 предложений.
+2025-11-02 14:10:37,925 - __main__ - INFO - [598412835] Функция show_list_page вызвана. Страница: 0. Всего элементов: 14
+2025-11-02 14:10:37,925 - __main__ - INFO - [598412835] Отображаются элементы с 0 по 4. Всего страниц: 3.
+2025-11-02 14:10:40,208 - __main__ - INFO - [598412835] Запросил категории.
+2025-11-02 14:10:41,689 - __main__ - INFO - [598412835] Получен callback: cat_Белгород_1
+2025-11-02 14:10:42,192 - __main__ - INFO - [598412835] Выбрал категорию 'Агентства недвижимости' в городе Белгород
+2025-11-02 14:10:42,192 - __main__ - INFO - [598412835] Отфильтровано 4 предложений.
+2025-11-02 14:10:42,192 - __main__ - INFO - [598412835] Функция show_list_page вызвана. Страница: 0. Всего элементов: 4
+2025-11-02 14:10:42,192 - __main__ - INFO - [598412835] Отображаются элементы с 0 по 4. Всего страниц: 1.
+2025-11-02 14:10:42,310 - __main__ - ERROR - [598412835] Ошибка при отправке сообщения в show_list_page
+Traceback (most recent call last):
+  File "C:\Users\user\Desktop\OREL\orel_prof_llm\main.py", line 388, in show_list_page
+    bot.edit_message_text(
+    ~~~~~~~~~~~~~~~~~~~~~^
+        text,
+        ^^^^^
+    ...<3 lines>...
+        parse_mode="MarkdownV2",
+        ^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\telebot\__init__.py", line 4974, in edit_message_text
+    result = apihelper.edit_message_text(
+        self.token, text, chat_id=chat_id, message_id=message_id, inline_message_id=inline_message_id,
+        parse_mode=parse_mode, entities=entities, reply_markup=reply_markup, link_preview_options=link_preview_options,
+        business_connection_id=business_connection_id, timeout=timeout)
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\telebot\apihelper.py", line 1507, in edit_message_text
+    return _make_request(token, method_url, params=payload, method='post')
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\telebot\apihelper.py", line 168, in _make_request
+    json_result = _check_result(method_name, result)
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\telebot\apihelper.py", line 195, in _check_result
+    raise ApiTelegramException(method_name, result, result_json)
+telebot.apihelper.ApiTelegramException: A request to the Telegram API was unsuccessful. Error code: 400. Description: Bad Request: can't parse entities: Character '.' is reserved and must be escaped with the preceding '\'
+2025-11-02 14:10:44,188 - __main__ - INFO - [598412835] Запросил категории.
+2025-11-02 14:10:46,207 - __main__ - INFO - [598412835] Получен callback: cat_Белгород_2
+2025-11-02 14:10:46,492 - __main__ - INFO - [598412835] Выбрал категорию 'Бытовая техника, компьютеры' в городе Белгород
+2025-11-02 14:10:46,492 - __main__ - INFO - [598412835] Отфильтровано 3 предложений.
+2025-11-02 14:10:46,492 - __main__ - INFO - [598412835] Функция show_list_page вызвана. Страница: 0. Всего элементов: 3
+2025-11-02 14:10:46,492 - __main__ - INFO - [598412835] Отображаются элементы с 0 по 4. Всего страниц: 1.
+2025-11-02 14:10:48,100 - __main__ - INFO - [598412835] Запросил категории.
+2025-11-02 14:10:51,041 - __main__ - INFO - [598412835] Получен callback: cat_Белгород_3
+2025-11-02 14:10:51,200 - __main__ - INFO - [598412835] Выбрал категорию 'Верхняя одежда' в городе Белгород
+2025-11-02 14:10:51,201 - __main__ - INFO - [598412835] Отфильтровано 11 предложений.
+2025-11-02 14:10:51,201 - __main__ - INFO - [598412835] Функция show_list_page вызвана. Страница: 0. Всего элементов: 11
+2025-11-02 14:10:51,201 - __main__ - INFO - [598412835] Отображаются элементы с 0 по 4. Всего страниц: 3.
+2025-11-02 14:10:51,264 - __main__ - ERROR - [598412835] Ошибка при отправке сообщения в show_list_page
+Traceback (most recent call last):
+  File "C:\Users\user\Desktop\OREL\orel_prof_llm\main.py", line 388, in show_list_page
+    bot.edit_message_text(
+    ~~~~~~~~~~~~~~~~~~~~~^
+        text,
+        ^^^^^
+    ...<3 lines>...
+        parse_mode="MarkdownV2",
+        ^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\telebot\__init__.py", line 4974, in edit_message_text
+    result = apihelper.edit_message_text(
+        self.token, text, chat_id=chat_id, message_id=message_id, inline_message_id=inline_message_id,
+        parse_mode=parse_mode, entities=entities, reply_markup=reply_markup, link_preview_options=link_preview_options,
+        business_connection_id=business_connection_id, timeout=timeout)
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\telebot\apihelper.py", line 1507, in edit_message_text
+    return _make_request(token, method_url, params=payload, method='post')
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\telebot\apihelper.py", line 168, in _make_request
+    json_result = _check_result(method_name, result)
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\telebot\apihelper.py", line 195, in _check_result
+    raise ApiTelegramException(method_name, result, result_json)
+telebot.apihelper.ApiTelegramException: A request to the Telegram API was unsuccessful. Error code: 400. Description: Bad Request: can't parse entities: Character '.' is reserved and must be escaped with the preceding '\'
+2025-11-02 14:10:52,806 - __main__ - INFO - [598412835] Запросил категории.
+2025-11-02 14:10:55,319 - __main__ - INFO - [598412835] Получен callback: cat_Белгород_3
+2025-11-02 14:10:55,541 - __main__ - INFO - [598412835] Выбрал категорию 'Верхняя одежда' в городе Белгород
+2025-11-02 14:10:55,541 - __main__ - INFO - [598412835] Отфильтровано 11 предложений.
+2025-11-02 14:10:55,541 - __main__ - INFO - [598412835] Функция show_list_page вызвана. Страница: 0. Всего элементов: 11
+2025-11-02 14:10:55,542 - __main__ - INFO - [598412835] Отображаются элементы с 0 по 4. Всего страниц: 3.
+2025-11-02 14:10:55,704 - __main__ - ERROR - [598412835] Ошибка при отправке сообщения в show_list_page
+Traceback (most recent call last):
+  File "C:\Users\user\Desktop\OREL\orel_prof_llm\main.py", line 388, in show_list_page
+    bot.edit_message_text(
+    ~~~~~~~~~~~~~~~~~~~~~^
+        text,
+        ^^^^^
+    ...<3 lines>...
+        parse_mode="MarkdownV2",
+        ^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\telebot\__init__.py", line 4974, in edit_message_text
+    result = apihelper.edit_message_text(
+        self.token, text, chat_id=chat_id, message_id=message_id, inline_message_id=inline_message_id,
+        parse_mode=parse_mode, entities=entities, reply_markup=reply_markup, link_preview_options=link_preview_options,
+        business_connection_id=business_connection_id, timeout=timeout)
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\telebot\apihelper.py", line 1507, in edit_message_text
+    return _make_request(token, method_url, params=payload, method='post')
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\telebot\apihelper.py", line 168, in _make_request
+    json_result = _check_result(method_name, result)
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\telebot\apihelper.py", line 195, in _check_result
+    raise ApiTelegramException(method_name, result, result_json)
+telebot.apihelper.ApiTelegramException: A request to the Telegram API was unsuccessful. Error code: 400. Description: Bad Request: can't parse entities: Character '.' is reserved and must be escaped with the preceding '\'
+2025-11-02 14:10:57,153 - __main__ - INFO - [598412835] Запросил категории.
+2025-11-02 14:11:03,692 - __main__ - INFO - [598412835] Получен callback: cat_Белгород_4
+2025-11-02 14:11:03,774 - __main__ - INFO - [598412835] Выбрал категорию 'Все для дома (хозтовары, инструмент, ремонт, строительство)' в городе Белгород
+2025-11-02 14:11:03,775 - __main__ - INFO - [598412835] Отфильтровано 37 предложений.
+2025-11-02 14:11:03,775 - __main__ - INFO - [598412835] Функция show_list_page вызвана. Страница: 0. Всего элементов: 37
+2025-11-02 14:11:03,775 - __main__ - INFO - [598412835] Отображаются элементы с 0 по 4. Всего страниц: 8.
+2025-11-02 14:11:03,844 - __main__ - ERROR - [598412835] Ошибка при отправке сообщения в show_list_page
+Traceback (most recent call last):
+  File "C:\Users\user\Desktop\OREL\orel_prof_llm\main.py", line 388, in show_list_page
+    bot.edit_message_text(
+    ~~~~~~~~~~~~~~~~~~~~~^
+        text,
+        ^^^^^
+    ...<3 lines>...
+        parse_mode="MarkdownV2",
+        ^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\telebot\__init__.py", line 4974, in edit_message_text
+    result = apihelper.edit_message_text(
+        self.token, text, chat_id=chat_id, message_id=message_id, inline_message_id=inline_message_id,
+        parse_mode=parse_mode, entities=entities, reply_markup=reply_markup, link_preview_options=link_preview_options,
+        business_connection_id=business_connection_id, timeout=timeout)
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\telebot\apihelper.py", line 1507, in edit_message_text
+    return _make_request(token, method_url, params=payload, method='post')
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\telebot\apihelper.py", line 168, in _make_request
+    json_result = _check_result(method_name, result)
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\telebot\apihelper.py", line 195, in _check_result
+    raise ApiTelegramException(method_name, result, result_json)
+telebot.apihelper.ApiTelegramException: A request to the Telegram API was unsuccessful. Error code: 400. Description: Bad Request: can't parse entities: Character '+' is reserved and must be escaped with the preceding '\'
+2025-11-02 14:11:05,932 - __main__ - INFO - [598412835] Запросил категории.
+2025-11-02 14:11:07,885 - __main__ - INFO - [598412835] Получен callback: cat_Белгород_5
+2025-11-02 14:11:08,019 - __main__ - INFO - [598412835] Выбрал категорию 'Дети (одежда, игрушки, канцтовары, книги)' в городе Белгород
+2025-11-02 14:11:08,020 - __main__ - INFO - [598412835] Отфильтровано 17 предложений.
+2025-11-02 14:11:08,020 - __main__ - INFO - [598412835] Функция show_list_page вызвана. Страница: 0. Всего элементов: 17
+2025-11-02 14:11:08,020 - __main__ - INFO - [598412835] Отображаются элементы с 0 по 4. Всего страниц: 4.
+2025-11-02 14:11:08,104 - __main__ - ERROR - [598412835] Ошибка при отправке сообщения в show_list_page
+Traceback (most recent call last):
+  File "C:\Users\user\Desktop\OREL\orel_prof_llm\main.py", line 388, in show_list_page
+    bot.edit_message_text(
+    ~~~~~~~~~~~~~~~~~~~~~^
+        text,
+        ^^^^^
+    ...<3 lines>...
+        parse_mode="MarkdownV2",
+        ^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\telebot\__init__.py", line 4974, in edit_message_text
+    result = apihelper.edit_message_text(
+        self.token, text, chat_id=chat_id, message_id=message_id, inline_message_id=inline_message_id,
+        parse_mode=parse_mode, entities=entities, reply_markup=reply_markup, link_preview_options=link_preview_options,
+        business_connection_id=business_connection_id, timeout=timeout)
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\telebot\apihelper.py", line 1507, in edit_message_text
+    return _make_request(token, method_url, params=payload, method='post')
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\telebot\apihelper.py", line 168, in _make_request
+    json_result = _check_result(method_name, result)
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\telebot\apihelper.py", line 195, in _check_result
+    raise ApiTelegramException(method_name, result, result_json)
+telebot.apihelper.ApiTelegramException: A request to the Telegram API was unsuccessful. Error code: 400. Description: Bad Request: can't parse entities: Character '.' is reserved and must be escaped with the preceding '\'
+2025-11-02 14:11:09,535 - __main__ - INFO - [598412835] Запросил категории.
+2025-11-02 14:11:11,049 - __main__ - INFO - [598412835] Получен callback: cat_Белгород_6
+2025-11-02 14:11:11,222 - __main__ - INFO - [598412835] Выбрал категорию 'Жмивотные' в городе Белгород
+2025-11-02 14:11:11,222 - __main__ - INFO - [598412835] Отфильтровано 4 предложений.
+2025-11-02 14:11:11,222 - __main__ - INFO - [598412835] Функция show_list_page вызвана. Страница: 0. Всего элементов: 4
+2025-11-02 14:11:11,223 - __main__ - INFO - [598412835] Отображаются элементы с 0 по 4. Всего страниц: 1.
+2025-11-02 14:11:16,601 - __main__ - INFO - [598412835] Запросил категории.
+2025-11-02 14:11:19,354 - __main__ - INFO - [598412835] Получен callback: cat_Белгород_7
+2025-11-02 14:11:19,804 - __main__ - INFO - [598412835] Выбрал категорию 'Здоровье' в городе Белгород
+2025-11-02 14:11:19,804 - __main__ - INFO - [598412835] Отфильтровано 26 предложений.
+2025-11-02 14:11:19,804 - __main__ - INFO - [598412835] Функция show_list_page вызвана. Страница: 0. Всего элементов: 26
+2025-11-02 14:11:19,804 - __main__ - INFO - [598412835] Отображаются элементы с 0 по 4. Всего страниц: 6.
+2025-11-02 14:11:21,435 - __main__ - INFO - [598412835] Запросил категории.
+2025-11-02 14:11:26,575 - __main__ - INFO - [598412835] Получен callback: cat_Белгород_8
+2025-11-02 14:11:26,861 - __main__ - INFO - [598412835] Выбрал категорию 'Интернет и услуги сотовой связи' в городе Белгород
+2025-11-02 14:11:26,861 - __main__ - INFO - [598412835] Отфильтровано 1 предложений.
+2025-11-02 14:11:26,861 - __main__ - INFO - [598412835] Функция show_list_page вызвана. Страница: 0. Всего элементов: 1
+2025-11-02 14:11:26,861 - __main__ - INFO - [598412835] Отображаются элементы с 0 по 4. Всего страниц: 1.
+2025-11-02 14:11:27,213 - __main__ - ERROR - [598412835] Ошибка при отправке сообщения в show_list_page
+Traceback (most recent call last):
+  File "C:\Users\user\Desktop\OREL\orel_prof_llm\main.py", line 388, in show_list_page
+    bot.edit_message_text(
+    ~~~~~~~~~~~~~~~~~~~~~^
+        text,
+        ^^^^^
+    ...<3 lines>...
+        parse_mode="MarkdownV2",
+        ^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\telebot\__init__.py", line 4974, in edit_message_text
+    result = apihelper.edit_message_text(
+        self.token, text, chat_id=chat_id, message_id=message_id, inline_message_id=inline_message_id,
+        parse_mode=parse_mode, entities=entities, reply_markup=reply_markup, link_preview_options=link_preview_options,
+        business_connection_id=business_connection_id, timeout=timeout)
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\telebot\apihelper.py", line 1507, in edit_message_text
+    return _make_request(token, method_url, params=payload, method='post')
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\telebot\apihelper.py", line 168, in _make_request
+    json_result = _check_result(method_name, result)
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\telebot\apihelper.py", line 195, in _check_result
+    raise ApiTelegramException(method_name, result, result_json)
+telebot.apihelper.ApiTelegramException: A request to the Telegram API was unsuccessful. Error code: 400. Description: Bad Request: can't parse entities: Character '.' is reserved and must be escaped with the preceding '\'
+2025-11-02 14:12:33,695 - TeleBot - ERROR - Infinity polling: polling exited
+2025-11-02 14:12:33,696 - TeleBot - ERROR - Break infinity polling
+2025-11-02 14:12:36,122 - __main__ - INFO - Загрузка данных по городам...
+2025-11-02 14:12:36,370 - __main__ - INFO - Успешно загружено 304 предложений для города Профсоюз-помощник.
+2025-11-02 14:12:36,548 - __main__ - INFO - Успешно загружено 289 предложений для города Белгород.
+2025-11-02 14:12:36,548 - __main__ - INFO - Бот запускается...
+2025-11-02 14:12:40,799 - __main__ - INFO - [598412835] Получен callback: city_select_Белгород
+2025-11-02 14:12:40,883 - __main__ - INFO - [598412835] Выбрал город: Белгород
+2025-11-02 14:12:45,280 - __main__ - INFO - [598412835] Запросил категории.
+2025-11-02 14:12:46,966 - __main__ - INFO - [598412835] Получен callback: cat_Белгород_0
+2025-11-02 14:12:47,058 - __main__ - INFO - [598412835] Выбрал категорию 'Автомагазины, автомойки, автосалоны, АЗС' в городе Белгород
+2025-11-02 14:12:47,058 - __main__ - INFO - [598412835] Отфильтровано 14 предложений.
+2025-11-02 14:12:47,058 - __main__ - INFO - [598412835] Функция show_list_page вызвана. Страница: 0. Всего элементов: 14
+2025-11-02 14:12:47,059 - __main__ - INFO - [598412835] Отображаются элементы с 0 по 4. Всего страниц: 3.
+2025-11-02 14:12:57,049 - __main__ - INFO - [598412835] Запросил категории.
+2025-11-02 14:12:59,092 - __main__ - INFO - [598412835] Получен callback: cat_Белгород_1
+2025-11-02 14:12:59,243 - __main__ - INFO - [598412835] Выбрал категорию 'Агентства недвижимости' в городе Белгород
+2025-11-02 14:12:59,243 - __main__ - INFO - [598412835] Отфильтровано 4 предложений.
+2025-11-02 14:12:59,244 - __main__ - INFO - [598412835] Функция show_list_page вызвана. Страница: 0. Всего элементов: 4
+2025-11-02 14:12:59,244 - __main__ - INFO - [598412835] Отображаются элементы с 0 по 4. Всего страниц: 1.
+2025-11-02 14:12:59,364 - __main__ - ERROR - [598412835] Ошибка при отправке сообщения в show_list_page
+Traceback (most recent call last):
+  File "C:\Users\user\Desktop\OREL\orel_prof_llm\main.py", line 390, in show_list_page
+    bot.edit_message_text(
+    ~~~~~~~~~~~~~~~~~~~~~^
+        text,
+        ^^^^^
+    ...<3 lines>...
+        parse_mode="MarkdownV2",
+        ^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\telebot\__init__.py", line 4974, in edit_message_text
+    result = apihelper.edit_message_text(
+        self.token, text, chat_id=chat_id, message_id=message_id, inline_message_id=inline_message_id,
+        parse_mode=parse_mode, entities=entities, reply_markup=reply_markup, link_preview_options=link_preview_options,
+        business_connection_id=business_connection_id, timeout=timeout)
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\telebot\apihelper.py", line 1507, in edit_message_text
+    return _make_request(token, method_url, params=payload, method='post')
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\telebot\apihelper.py", line 168, in _make_request
+    json_result = _check_result(method_name, result)
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\telebot\apihelper.py", line 195, in _check_result
+    raise ApiTelegramException(method_name, result, result_json)
+telebot.apihelper.ApiTelegramException: A request to the Telegram API was unsuccessful. Error code: 400. Description: Bad Request: can't parse entities: Character '.' is reserved and must be escaped with the preceding '\'
+2025-11-02 14:13:07,002 - __main__ - INFO - [598412835] Запросил категории.
+2025-11-02 14:13:09,188 - __main__ - INFO - [598412835] Получен callback: cat_Белгород_2
+2025-11-02 14:13:09,294 - __main__ - INFO - [598412835] Выбрал категорию 'Бытовая техника, компьютеры' в городе Белгород
+2025-11-02 14:13:09,295 - __main__ - INFO - [598412835] Отфильтровано 3 предложений.
+2025-11-02 14:13:09,295 - __main__ - INFO - [598412835] Функция show_list_page вызвана. Страница: 0. Всего элементов: 3
+2025-11-02 14:13:09,295 - __main__ - INFO - [598412835] Отображаются элементы с 0 по 4. Всего страниц: 1.
+2025-11-02 14:13:13,851 - __main__ - INFO - [598412835] Запросил категории.
+2025-11-02 14:13:15,772 - __main__ - INFO - [598412835] Получен callback: cat_Белгород_3
+2025-11-02 14:13:15,838 - __main__ - INFO - [598412835] Выбрал категорию 'Верхняя одежда' в городе Белгород
+2025-11-02 14:13:15,839 - __main__ - INFO - [598412835] Отфильтровано 11 предложений.
+2025-11-02 14:13:15,839 - __main__ - INFO - [598412835] Функция show_list_page вызвана. Страница: 0. Всего элементов: 11
+2025-11-02 14:13:15,839 - __main__ - INFO - [598412835] Отображаются элементы с 0 по 4. Всего страниц: 3.
+2025-11-02 14:13:15,909 - __main__ - ERROR - [598412835] Ошибка при отправке сообщения в show_list_page
+Traceback (most recent call last):
+  File "C:\Users\user\Desktop\OREL\orel_prof_llm\main.py", line 390, in show_list_page
+    bot.edit_message_text(
+    ~~~~~~~~~~~~~~~~~~~~~^
+        text,
+        ^^^^^
+    ...<3 lines>...
+        parse_mode="MarkdownV2",
+        ^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\telebot\__init__.py", line 4974, in edit_message_text
+    result = apihelper.edit_message_text(
+        self.token, text, chat_id=chat_id, message_id=message_id, inline_message_id=inline_message_id,
+        parse_mode=parse_mode, entities=entities, reply_markup=reply_markup, link_preview_options=link_preview_options,
+        business_connection_id=business_connection_id, timeout=timeout)
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\telebot\apihelper.py", line 1507, in edit_message_text
+    return _make_request(token, method_url, params=payload, method='post')
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\telebot\apihelper.py", line 168, in _make_request
+    json_result = _check_result(method_name, result)
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\telebot\apihelper.py", line 195, in _check_result
+    raise ApiTelegramException(method_name, result, result_json)
+telebot.apihelper.ApiTelegramException: A request to the Telegram API was unsuccessful. Error code: 400. Description: Bad Request: can't parse entities: Character '.' is reserved and must be escaped with the preceding '\'
+2025-11-02 14:17:49,140 - TeleBot - ERROR - Infinity polling: polling exited
+2025-11-02 14:17:49,140 - TeleBot - ERROR - Break infinity polling
+2025-11-02 14:17:51,373 - __main__ - INFO - Загрузка данных по городам...
+2025-11-02 14:17:51,626 - __main__ - INFO - Успешно загружено 304 предложений для города Профсоюз-помощник.
+2025-11-02 14:17:51,804 - __main__ - INFO - Успешно загружено 289 предложений для города Белгород.
+2025-11-02 14:17:51,805 - __main__ - INFO - Бот запускается...
+2025-11-02 14:17:56,157 - __main__ - INFO - [598412835] Получен callback: city_select_Белгород
+2025-11-02 14:17:56,420 - __main__ - INFO - [598412835] Выбрал город: Белгород
+2025-11-02 14:17:58,537 - __main__ - INFO - [598412835] Запросил категории.
+2025-11-02 14:18:00,268 - __main__ - INFO - [598412835] Получен callback: cat_Белгород_0
+2025-11-02 14:18:00,334 - __main__ - INFO - [598412835] Выбрал категорию 'Автомагазины, автомойки, автосалоны, АЗС' в городе Белгород
+2025-11-02 14:18:00,334 - __main__ - INFO - [598412835] Отфильтровано 14 предложений.
+2025-11-02 14:18:00,334 - __main__ - INFO - [598412835] Функция show_list_page вызвана. Страница: 0. Всего элементов: 14
+2025-11-02 14:18:03,883 - __main__ - INFO - [598412835] Запросил категории.
+2025-11-02 14:18:05,099 - __main__ - INFO - [598412835] Получен callback: cat_Белгород_1
+2025-11-02 14:18:05,201 - __main__ - INFO - [598412835] Выбрал категорию 'Агентства недвижимости' в городе Белгород
+2025-11-02 14:18:05,202 - __main__ - INFO - [598412835] Отфильтровано 4 предложений.
+2025-11-02 14:18:05,202 - __main__ - INFO - [598412835] Функция show_list_page вызвана. Страница: 0. Всего элементов: 4
+2025-11-02 14:18:11,225 - __main__ - INFO - [598412835] Запросил категории.
+2025-11-02 14:18:13,148 - __main__ - INFO - [598412835] Получен callback: cat_Белгород_2
+2025-11-02 14:18:13,275 - __main__ - INFO - [598412835] Выбрал категорию 'Бытовая техника, компьютеры' в городе Белгород
+2025-11-02 14:18:13,276 - __main__ - INFO - [598412835] Отфильтровано 3 предложений.
+2025-11-02 14:18:13,276 - __main__ - INFO - [598412835] Функция show_list_page вызвана. Страница: 0. Всего элементов: 3
+2025-11-02 14:18:16,972 - __main__ - INFO - [598412835] Запросил категории.
+2025-11-02 14:18:18,696 - __main__ - INFO - [598412835] Получен callback: cat_Белгород_3
+2025-11-02 14:18:19,308 - __main__ - INFO - [598412835] Выбрал категорию 'Верхняя одежда' в городе Белгород
+2025-11-02 14:18:19,309 - __main__ - INFO - [598412835] Отфильтровано 11 предложений.
+2025-11-02 14:18:19,309 - __main__ - INFO - [598412835] Функция show_list_page вызвана. Страница: 0. Всего элементов: 11
+2025-11-02 14:21:35,419 - TeleBot - ERROR - Infinity polling: polling exited
+2025-11-02 14:21:35,420 - TeleBot - ERROR - Break infinity polling
+2025-11-02 14:21:37,420 - __main__ - INFO - Загрузка данных по городам...
+2025-11-02 14:21:37,680 - __main__ - INFO - Успешно загружено 304 предложений для города Профсоюз-помощник.
+2025-11-02 14:21:37,853 - __main__ - INFO - Успешно загружено 289 предложений для города Белгород.
+2025-11-02 14:21:37,853 - __main__ - INFO - Бот запускается...
+2025-11-02 14:21:58,767 - __main__ - INFO - [598412835] Получен callback: city_select_Белгород
+2025-11-02 14:21:58,845 - __main__ - INFO - [598412835] Выбрал город: Белгород
+2025-11-02 14:22:00,422 - __main__ - INFO - [598412835] Запросил категории.
+2025-11-02 14:22:01,896 - __main__ - INFO - [598412835] Получен callback: cat_Белгород_0
+2025-11-02 14:22:01,984 - __main__ - INFO - [598412835] Выбрал категорию 'Автомагазины, автомойки, автосалоны, АЗС' в городе Белгород
+2025-11-02 14:22:01,985 - __main__ - INFO - [598412835] Отфильтровано 14 предложений.
+2025-11-02 14:22:01,985 - __main__ - INFO - [598412835] Функция show_list_page вызвана. Страница: 0. Всего элементов: 14
+2025-11-02 14:22:02,102 - __main__ - ERROR - [598412835] Ошибка при отправке сообщения в show_list_page
+Traceback (most recent call last):
+  File "C:\Users\user\Desktop\OREL\orel_prof_llm\main.py", line 389, in show_list_page
+    bot.edit_message_text(
+    ~~~~~~~~~~~~~~~~~~~~~^
+        text,
+        ^^^^^
+    ...<3 lines>...
+        parse_mode="MarkdownV2",
+        ^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\telebot\__init__.py", line 4974, in edit_message_text
+    result = apihelper.edit_message_text(
+        self.token, text, chat_id=chat_id, message_id=message_id, inline_message_id=inline_message_id,
+        parse_mode=parse_mode, entities=entities, reply_markup=reply_markup, link_preview_options=link_preview_options,
+        business_connection_id=business_connection_id, timeout=timeout)
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\telebot\apihelper.py", line 1507, in edit_message_text
+    return _make_request(token, method_url, params=payload, method='post')
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\telebot\apihelper.py", line 168, in _make_request
+    json_result = _check_result(method_name, result)
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\telebot\apihelper.py", line 195, in _check_result
+    raise ApiTelegramException(method_name, result, result_json)
+telebot.apihelper.ApiTelegramException: A request to the Telegram API was unsuccessful. Error code: 400. Description: Bad Request: MESSAGE_TOO_LONG
+2025-11-02 14:23:11,122 - TeleBot - ERROR - Infinity polling: polling exited
+2025-11-02 14:23:11,123 - TeleBot - ERROR - Break infinity polling
+2025-11-02 14:23:13,604 - __main__ - INFO - Загрузка данных по городам...
+2025-11-02 14:23:13,855 - __main__ - INFO - Успешно загружено 304 предложений для города Профсоюз-помощник.
+2025-11-02 14:23:14,034 - __main__ - INFO - Успешно загружено 289 предложений для города Белгород.
+2025-11-02 14:23:14,034 - __main__ - INFO - Бот запускается...
+2025-11-02 14:23:18,196 - __main__ - INFO - [598412835] Получен callback: city_select_Белгород
+2025-11-02 14:23:18,501 - __main__ - INFO - [598412835] Выбрал город: Белгород
+2025-11-02 14:23:23,879 - __main__ - INFO - [598412835] Запросил категории.
+2025-11-02 14:23:24,894 - __main__ - INFO - [598412835] Получен callback: cat_Белгород_0
+2025-11-02 14:23:25,078 - __main__ - INFO - [598412835] Выбрал категорию 'Автомагазины, автомойки, автосалоны, АЗС' в городе Белгород
+2025-11-02 14:23:25,078 - __main__ - INFO - [598412835] Отфильтровано 14 предложений.
+2025-11-02 14:23:25,078 - __main__ - INFO - [598412835] Функция show_list_page вызвана. Страница: 0. Всего элементов: 14
+2025-11-02 14:23:31,167 - __main__ - INFO - [598412835] Запросил категории.
+2025-11-02 14:23:33,386 - __main__ - INFO - [598412835] Получен callback: cat_Белгород_1
+2025-11-02 14:23:33,994 - __main__ - INFO - [598412835] Выбрал категорию 'Агентства недвижимости' в городе Белгород
+2025-11-02 14:23:33,995 - __main__ - INFO - [598412835] Отфильтровано 4 предложений.
+2025-11-02 14:23:33,995 - __main__ - INFO - [598412835] Функция show_list_page вызвана. Страница: 0. Всего элементов: 4
+2025-11-02 14:25:46,279 - TeleBot - ERROR - Infinity polling: polling exited
+2025-11-02 14:25:46,280 - TeleBot - ERROR - Break infinity polling
+2025-11-02 14:25:48,094 - __main__ - INFO - Загрузка данных по городам...
+2025-11-02 14:25:48,346 - __main__ - INFO - Успешно загружено 304 предложений для города Профсоюз-помощник.
+2025-11-02 14:25:48,520 - __main__ - INFO - Успешно загружено 289 предложений для города Белгород.
+2025-11-02 14:25:48,520 - __main__ - INFO - Бот запускается...
+2025-11-02 14:25:49,858 - __main__ - INFO - [598412835] Запросил категории.
+2025-11-02 14:25:49,858 - __main__ - WARNING - [598412835] Пытался посмотреть категории без выбранного города.
+2025-11-02 14:25:51,201 - __main__ - INFO - [598412835] Получен callback: city_select_Белгород
+2025-11-02 14:25:51,428 - __main__ - INFO - [598412835] Выбрал город: Белгород
+2025-11-02 14:25:52,713 - __main__ - INFO - [598412835] Запросил категории.
+2025-11-02 14:25:54,820 - __main__ - INFO - [598412835] Получен callback: cat_Белгород_0
+2025-11-02 14:25:55,006 - __main__ - INFO - [598412835] Выбрал категорию 'Автомагазины, автомойки, автосалоны, АЗС' в городе Белгород
+2025-11-02 14:25:55,007 - __main__ - INFO - [598412835] Отфильтровано 14 предложений.
+2025-11-02 14:25:55,007 - __main__ - INFO - [598412835] Функция show_list_page вызвана. Страница: 0. Всего элементов: 14
+2025-11-02 14:26:03,566 - __main__ - INFO - [598412835] Запросил категории.
+2025-11-02 14:26:05,510 - __main__ - INFO - [598412835] Получен callback: cat_Белгород_1
+2025-11-02 14:26:05,665 - __main__ - INFO - [598412835] Выбрал категорию 'Агентства недвижимости' в городе Белгород
+2025-11-02 14:26:05,666 - __main__ - INFO - [598412835] Отфильтровано 4 предложений.
+2025-11-02 14:26:05,666 - __main__ - INFO - [598412835] Функция show_list_page вызвана. Страница: 0. Всего элементов: 4
+2025-11-02 14:26:35,702 - __main__ - INFO - [598412835] Запросил категории.
+2025-11-02 14:26:37,329 - __main__ - INFO - [598412835] Получен callback: cat_Белгород_2
+2025-11-02 14:26:37,422 - __main__ - INFO - [598412835] Выбрал категорию 'Бытовая техника, компьютеры' в городе Белгород
+2025-11-02 14:26:37,423 - __main__ - INFO - [598412835] Отфильтровано 3 предложений.
+2025-11-02 14:26:37,423 - __main__ - INFO - [598412835] Функция show_list_page вызвана. Страница: 0. Всего элементов: 3
+2025-11-02 14:26:51,650 - __main__ - INFO - [598412835] Запросил категории.
+2025-11-02 14:26:53,342 - __main__ - INFO - [598412835] Получен callback: cat_Белгород_3
+2025-11-02 14:26:53,714 - __main__ - INFO - [598412835] Выбрал категорию 'Верхняя одежда' в городе Белгород
+2025-11-02 14:26:53,714 - __main__ - INFO - [598412835] Отфильтровано 11 предложений.
+2025-11-02 14:26:53,714 - __main__ - INFO - [598412835] Функция show_list_page вызвана. Страница: 0. Всего элементов: 11
+2025-11-02 14:26:53,830 - __main__ - ERROR - [598412835] Ошибка при отправке сообщения в show_list_page
+Traceback (most recent call last):
+  File "C:\Users\user\Desktop\OREL\orel_prof_llm\main.py", line 405, in show_list_page
+    bot.edit_message_text(
+    ~~~~~~~~~~~~~~~~~~~~~^
+        text_to_send,
+        ^^^^^^^^^^^^^
+    ...<3 lines>...
+        parse_mode="MarkdownV2",
+        ^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\telebot\__init__.py", line 4974, in edit_message_text
+    result = apihelper.edit_message_text(
+        self.token, text, chat_id=chat_id, message_id=message_id, inline_message_id=inline_message_id,
+        parse_mode=parse_mode, entities=entities, reply_markup=reply_markup, link_preview_options=link_preview_options,
+        business_connection_id=business_connection_id, timeout=timeout)
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\telebot\apihelper.py", line 1507, in edit_message_text
+    return _make_request(token, method_url, params=payload, method='post')
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\telebot\apihelper.py", line 168, in _make_request
+    json_result = _check_result(method_name, result)
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\telebot\apihelper.py", line 195, in _check_result
+    raise ApiTelegramException(method_name, result, result_json)
+telebot.apihelper.ApiTelegramException: A request to the Telegram API was unsuccessful. Error code: 400. Description: Bad Request: can't parse entities: Can't find end of Bold entity at byte offset 804
+2025-11-02 14:27:00,804 - __main__ - INFO - [598412835] Запросил категории.
+2025-11-02 14:27:02,776 - __main__ - INFO - [598412835] Получен callback: cat_Белгород_2
+2025-11-02 14:27:02,983 - __main__ - INFO - [598412835] Выбрал категорию 'Бытовая техника, компьютеры' в городе Белгород
+2025-11-02 14:27:02,983 - __main__ - INFO - [598412835] Отфильтровано 3 предложений.
+2025-11-02 14:27:02,984 - __main__ - INFO - [598412835] Функция show_list_page вызвана. Страница: 0. Всего элементов: 3
+2025-11-02 14:27:03,708 - __main__ - INFO - [598412835] Запросил категории.
+2025-11-02 14:27:05,592 - __main__ - INFO - [598412835] Получен callback: cat_Белгород_3
+2025-11-02 14:27:05,692 - __main__ - INFO - [598412835] Выбрал категорию 'Верхняя одежда' в городе Белгород
+2025-11-02 14:27:05,692 - __main__ - INFO - [598412835] Отфильтровано 11 предложений.
+2025-11-02 14:27:05,692 - __main__ - INFO - [598412835] Функция show_list_page вызвана. Страница: 0. Всего элементов: 11
+2025-11-02 14:27:05,796 - __main__ - ERROR - [598412835] Ошибка при отправке сообщения в show_list_page
+Traceback (most recent call last):
+  File "C:\Users\user\Desktop\OREL\orel_prof_llm\main.py", line 405, in show_list_page
+    bot.edit_message_text(
+    ~~~~~~~~~~~~~~~~~~~~~^
+        text_to_send,
+        ^^^^^^^^^^^^^
+    ...<3 lines>...
+        parse_mode="MarkdownV2",
+        ^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\telebot\__init__.py", line 4974, in edit_message_text
+    result = apihelper.edit_message_text(
+        self.token, text, chat_id=chat_id, message_id=message_id, inline_message_id=inline_message_id,
+        parse_mode=parse_mode, entities=entities, reply_markup=reply_markup, link_preview_options=link_preview_options,
+        business_connection_id=business_connection_id, timeout=timeout)
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\telebot\apihelper.py", line 1507, in edit_message_text
+    return _make_request(token, method_url, params=payload, method='post')
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\telebot\apihelper.py", line 168, in _make_request
+    json_result = _check_result(method_name, result)
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\telebot\apihelper.py", line 195, in _check_result
+    raise ApiTelegramException(method_name, result, result_json)
+telebot.apihelper.ApiTelegramException: A request to the Telegram API was unsuccessful. Error code: 400. Description: Bad Request: can't parse entities: Can't find end of Bold entity at byte offset 804
+2025-11-02 14:27:06,910 - __main__ - INFO - [598412835] Запросил категории.
+2025-11-02 14:27:08,266 - __main__ - INFO - [598412835] Получен callback: cat_Белгород_4
+2025-11-02 14:27:08,349 - __main__ - INFO - [598412835] Выбрал категорию 'Все для дома (хозтовары, инструмент, ремонт, строительство)' в городе Белгород
+2025-11-02 14:27:08,349 - __main__ - INFO - [598412835] Отфильтровано 37 предложений.
+2025-11-02 14:27:08,350 - __main__ - INFO - [598412835] Функция show_list_page вызвана. Страница: 0. Всего элементов: 37
+2025-11-02 14:27:08,418 - __main__ - ERROR - [598412835] Ошибка при отправке сообщения в show_list_page
+Traceback (most recent call last):
+  File "C:\Users\user\Desktop\OREL\orel_prof_llm\main.py", line 405, in show_list_page
+    bot.edit_message_text(
+    ~~~~~~~~~~~~~~~~~~~~~^
+        text_to_send,
+        ^^^^^^^^^^^^^
+    ...<3 lines>...
+        parse_mode="MarkdownV2",
+        ^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\telebot\__init__.py", line 4974, in edit_message_text
+    result = apihelper.edit_message_text(
+        self.token, text, chat_id=chat_id, message_id=message_id, inline_message_id=inline_message_id,
+        parse_mode=parse_mode, entities=entities, reply_markup=reply_markup, link_preview_options=link_preview_options,
+        business_connection_id=business_connection_id, timeout=timeout)
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\telebot\apihelper.py", line 1507, in edit_message_text
+    return _make_request(token, method_url, params=payload, method='post')
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\telebot\apihelper.py", line 168, in _make_request
+    json_result = _check_result(method_name, result)
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\telebot\apihelper.py", line 195, in _check_result
+    raise ApiTelegramException(method_name, result, result_json)
+telebot.apihelper.ApiTelegramException: A request to the Telegram API was unsuccessful. Error code: 400. Description: Bad Request: can't parse entities: Can't find end of Bold entity at byte offset 1968
+2025-11-02 14:27:09,690 - __main__ - INFO - [598412835] Запросил категории.
+2025-11-02 14:27:10,849 - __main__ - INFO - [598412835] Получен callback: cat_Белгород_7
+2025-11-02 14:27:10,918 - __main__ - INFO - [598412835] Выбрал категорию 'Здоровье' в городе Белгород
+2025-11-02 14:27:10,918 - __main__ - INFO - [598412835] Отфильтровано 26 предложений.
+2025-11-02 14:27:10,919 - __main__ - INFO - [598412835] Функция show_list_page вызвана. Страница: 0. Всего элементов: 26
+2025-11-02 14:41:34,090 - TeleBot - ERROR - Infinity polling: polling exited
+2025-11-02 14:41:34,091 - TeleBot - ERROR - Break infinity polling
+2025-11-02 14:41:36,338 - __main__ - INFO - Загрузка данных по городам...
+2025-11-02 14:41:36,611 - __main__ - INFO - Успешно загружено 304 предложений для города Профсоюз-помощник.
+2025-11-02 14:41:36,814 - __main__ - INFO - Успешно загружено 289 предложений для города Белгород.
+2025-11-02 14:41:36,814 - __main__ - INFO - Бот запускается...
+2025-11-02 14:41:52,388 - __main__ - INFO - [598412835] Получен callback: city_select_Белгород
+2025-11-02 14:41:52,714 - __main__ - INFO - [598412835] Выбрал город: Белгород
+2025-11-02 14:41:56,396 - __main__ - INFO - [598412835] Запросил категории.
+2025-11-02 14:42:03,375 - __main__ - INFO - [598412835] Получен callback: cat_Белгород_0
+2025-11-02 14:42:03,459 - __main__ - INFO - [598412835] Выбрал категорию 'Автомагазины, автомойки, автосалоны, АЗС' в городе Белгород
+2025-11-02 14:42:03,460 - __main__ - INFO - [598412835] Отфильтровано 14 предложений.
+2025-11-02 14:42:03,460 - __main__ - INFO - [598412835] Функция show_list_page вызвана. Страница: 0. Всего элементов: 14
+2025-11-02 14:42:07,484 - __main__ - INFO - [598412835] Запросил категории.
+2025-11-02 14:42:09,727 - __main__ - INFO - [598412835] Получен callback: cat_Белгород_1
+2025-11-02 14:42:10,261 - __main__ - INFO - [598412835] Выбрал категорию 'Агентства недвижимости' в городе Белгород
+2025-11-02 14:42:10,261 - __main__ - INFO - [598412835] Отфильтровано 4 предложений.
+2025-11-02 14:42:10,262 - __main__ - INFO - [598412835] Функция show_list_page вызвана. Страница: 0. Всего элементов: 4
+2025-11-02 14:42:13,568 - __main__ - INFO - [598412835] Запросил категории.
+2025-11-02 14:42:16,089 - __main__ - INFO - [598412835] Получен callback: cat_Белгород_2
+2025-11-02 14:42:16,184 - __main__ - INFO - [598412835] Выбрал категорию 'Бытовая техника, компьютеры' в городе Белгород
+2025-11-02 14:42:16,184 - __main__ - INFO - [598412835] Отфильтровано 3 предложений.
+2025-11-02 14:42:16,185 - __main__ - INFO - [598412835] Функция show_list_page вызвана. Страница: 0. Всего элементов: 3
+2025-11-02 14:42:18,051 - __main__ - INFO - [598412835] Запросил категории.
+2025-11-02 14:42:19,375 - __main__ - INFO - [598412835] Получен callback: cat_Белгород_3
+2025-11-02 14:42:19,709 - __main__ - INFO - [598412835] Выбрал категорию 'Верхняя одежда' в городе Белгород
+2025-11-02 14:42:19,710 - __main__ - INFO - [598412835] Отфильтровано 11 предложений.
+2025-11-02 14:42:19,710 - __main__ - INFO - [598412835] Функция show_list_page вызвана. Страница: 0. Всего элементов: 11
+2025-11-02 14:42:35,469 - __main__ - INFO - [598412835] Запросил категории.
+2025-11-02 14:42:37,836 - __main__ - INFO - [598412835] Получен callback: cat_Белгород_4
+2025-11-02 14:42:37,918 - __main__ - INFO - [598412835] Выбрал категорию 'Все для дома (хозтовары, инструмент, ремонт, строительство)' в городе Белгород
+2025-11-02 14:42:37,918 - __main__ - INFO - [598412835] Отфильтровано 37 предложений.
+2025-11-02 14:42:37,918 - __main__ - INFO - [598412835] Функция show_list_page вызвана. Страница: 0. Всего элементов: 37
+2025-11-02 14:43:25,546 - __main__ - INFO - [598412835] Запросил категории.
+2025-11-02 14:43:27,700 - __main__ - INFO - [598412835] Получен callback: cat_Белгород_5
+2025-11-02 14:43:27,872 - __main__ - INFO - [598412835] Выбрал категорию 'Дети (одежда, игрушки, канцтовары, книги)' в городе Белгород
+2025-11-02 14:43:27,873 - __main__ - INFO - [598412835] Отфильтровано 17 предложений.
+2025-11-02 14:43:27,873 - __main__ - INFO - [598412835] Функция show_list_page вызвана. Страница: 0. Всего элементов: 17
+2025-11-02 14:43:29,548 - __main__ - INFO - [598412835] Запросил категории.
+2025-11-02 14:43:31,077 - __main__ - INFO - [598412835] Получен callback: cat_Белгород_6
+2025-11-02 14:43:31,166 - __main__ - INFO - [598412835] Выбрал категорию 'Жмивотные' в городе Белгород
+2025-11-02 14:43:31,166 - __main__ - INFO - [598412835] Отфильтровано 4 предложений.
+2025-11-02 14:43:31,166 - __main__ - INFO - [598412835] Функция show_list_page вызвана. Страница: 0. Всего элементов: 4
+2025-11-02 14:43:35,385 - __main__ - INFO - [598412835] Запросил категории.
+2025-11-02 14:43:37,483 - __main__ - INFO - [598412835] Получен callback: cat_Белгород_7
+2025-11-02 14:43:37,710 - __main__ - INFO - [598412835] Выбрал категорию 'Здоровье' в городе Белгород
+2025-11-02 14:43:37,711 - __main__ - INFO - [598412835] Отфильтровано 26 предложений.
+2025-11-02 14:43:37,711 - __main__ - INFO - [598412835] Функция show_list_page вызвана. Страница: 0. Всего элементов: 26
+2025-11-02 14:43:41,214 - __main__ - INFO - [598412835] Запросил категории.
+2025-11-02 14:43:42,881 - __main__ - INFO - [598412835] Получен callback: cat_Белгород_8
+2025-11-02 14:43:43,005 - __main__ - INFO - [598412835] Выбрал категорию 'Интернет и услуги сотовой связи' в городе Белгород
+2025-11-02 14:43:43,005 - __main__ - INFO - [598412835] Отфильтровано 1 предложений.
+2025-11-02 14:43:43,005 - __main__ - INFO - [598412835] Функция show_list_page вызвана. Страница: 0. Всего элементов: 1
+2025-11-02 14:43:56,000 - __main__ - INFO - [598412835] Запросил категории.
+2025-11-02 14:44:01,170 - __main__ - INFO - [598412835] Получен callback: cat_Белгород_9
+2025-11-02 14:44:01,300 - __main__ - INFO - [598412835] Выбрал категорию 'Красота' в городе Белгород
+2025-11-02 14:44:01,301 - __main__ - INFO - [598412835] Отфильтровано 31 предложений.
+2025-11-02 14:44:01,301 - __main__ - INFO - [598412835] Функция show_list_page вызвана. Страница: 0. Всего элементов: 31
+2025-11-02 14:44:29,850 - __main__ - INFO - [598412835] Запросил категории.
+2025-11-02 14:44:33,434 - __main__ - INFO - [598412835] Получен callback: cat_Белгород_10
+2025-11-02 14:44:33,610 - __main__ - INFO - [598412835] Выбрал категорию 'Обувь, сумки и аксессуары' в городе Белгород
+2025-11-02 14:44:33,611 - __main__ - INFO - [598412835] Отфильтровано 7 предложений.
+2025-11-02 14:44:33,611 - __main__ - INFO - [598412835] Функция show_list_page вызвана. Страница: 0. Всего элементов: 7
+2025-11-02 14:44:37,666 - __main__ - INFO - [598412835] Запросил категории.
+2025-11-02 14:44:41,320 - __main__ - INFO - [598412835] Получен callback: cat_Белгород_11
+2025-11-02 14:44:41,534 - __main__ - INFO - [598412835] Выбрал категорию 'Продовольственные товары' в городе Белгород
+2025-11-02 14:44:41,534 - __main__ - INFO - [598412835] Отфильтровано 15 предложений.
+2025-11-02 14:44:41,534 - __main__ - INFO - [598412835] Функция show_list_page вызвана. Страница: 0. Всего элементов: 15
+2025-11-02 14:44:48,996 - __main__ - INFO - [598412835] Получен callback: page_next
+2025-11-02 14:44:49,286 - __main__ - INFO - [598412835] Переключает на страницу 1
+2025-11-02 14:44:49,286 - __main__ - INFO - [598412835] Функция show_list_page вызвана. Страница: 1. Всего элементов: 15
+2025-11-02 14:45:08,632 - __main__ - INFO - [598412835] Запросил категории.
+2025-11-02 14:45:10,332 - __main__ - INFO - [598412835] Получен callback: cat_Белгород_12
+2025-11-02 14:45:10,413 - __main__ - INFO - [598412835] Выбрал категорию 'Развлечения и досуг' в городе Белгород
+2025-11-02 14:45:10,413 - __main__ - INFO - [598412835] Отфильтровано 52 предложений.
+2025-11-02 14:45:10,413 - __main__ - INFO - [598412835] Функция show_list_page вызвана. Страница: 0. Всего элементов: 52
+2025-11-02 14:45:12,385 - __main__ - INFO - [598412835] Запросил категории.
+2025-11-02 14:45:13,196 - __main__ - INFO - [598412835] Получен callback: cat_Белгород_14
+2025-11-02 14:45:13,345 - __main__ - INFO - [598412835] Выбрал категорию 'Спецодежда' в городе Белгород
+2025-11-02 14:45:13,345 - __main__ - INFO - [598412835] Отфильтровано 2 предложений.
+2025-11-02 14:45:13,345 - __main__ - INFO - [598412835] Функция show_list_page вызвана. Страница: 0. Всего элементов: 2
+2025-11-02 14:45:14,691 - __main__ - INFO - [598412835] Запросил категории.
+2025-11-02 14:45:15,394 - __main__ - INFO - [598412835] Получен callback: cat_Белгород_16
+2025-11-02 14:45:15,743 - __main__ - INFO - [598412835] Выбрал категорию 'Спортивная одежда, снаряжение, туризм, спортивное питание' в городе Белгород
+2025-11-02 14:45:15,749 - __main__ - INFO - [598412835] Отфильтровано 2 предложений.
+2025-11-02 14:45:15,749 - __main__ - INFO - [598412835] Функция show_list_page вызвана. Страница: 0. Всего элементов: 2
+2025-11-02 14:45:16,951 - __main__ - INFO - [598412835] Запросил категории.
+2025-11-02 14:45:17,951 - __main__ - INFO - [598412835] Получен callback: cat_Белгород_17
+2025-11-02 14:45:18,192 - __main__ - INFO - [598412835] Выбрал категорию 'Услуги для жизни' в городе Белгород
+2025-11-02 14:45:18,192 - __main__ - INFO - [598412835] Отфильтровано 16 предложений.
+2025-11-02 14:45:18,193 - __main__ - INFO - [598412835] Функция show_list_page вызвана. Страница: 0. Всего элементов: 16
+2025-11-02 14:45:23,971 - __main__ - INFO - [598412835] Получен callback: city_select_Профсоюз-помощник
+2025-11-02 14:45:24,093 - __main__ - INFO - [598412835] Выбрал город: Профсоюз-помощник
+2025-11-02 14:45:25,362 - __main__ - INFO - [598412835] Запросил категории.
+2025-11-02 14:45:26,836 - __main__ - INFO - [598412835] Получен callback: cat_Профсоюз-помощник_0
+2025-11-02 14:45:26,918 - __main__ - INFO - [598412835] Выбрал категорию 'Авто' в городе Профсоюз-помощник
+2025-11-02 14:45:26,919 - __main__ - INFO - [598412835] Отфильтровано 9 предложений.
+2025-11-02 14:45:26,919 - __main__ - INFO - [598412835] Функция show_list_page вызвана. Страница: 0. Всего элементов: 9
+2025-11-02 14:45:29,163 - __main__ - INFO - [598412835] Запросил категории.
+2025-11-02 14:45:30,534 - __main__ - INFO - [598412835] Получен callback: cat_Профсоюз-помощник_1
+2025-11-02 14:45:31,040 - __main__ - INFO - [598412835] Выбрал категорию 'Бытовая техника и компьютеры' в городе Профсоюз-помощник
+2025-11-02 14:45:31,040 - __main__ - INFO - [598412835] Отфильтровано 1 предложений.
+2025-11-02 14:45:31,040 - __main__ - INFO - [598412835] Функция show_list_page вызвана. Страница: 0. Всего элементов: 1
+2025-11-02 14:45:32,125 - __main__ - INFO - [598412835] Запросил категории.
+2025-11-02 14:45:33,424 - __main__ - INFO - [598412835] Получен callback: cat_Профсоюз-помощник_2
+2025-11-02 14:45:33,611 - __main__ - INFO - [598412835] Выбрал категорию 'Все для дома (хозтовары, инструмент, ремонт, строительство)' в городе Профсоюз-помощник
+2025-11-02 14:45:33,611 - __main__ - INFO - [598412835] Отфильтровано 17 предложений.
+2025-11-02 14:45:33,611 - __main__ - INFO - [598412835] Функция show_list_page вызвана. Страница: 0. Всего элементов: 17
+2025-11-02 14:45:34,614 - __main__ - INFO - [598412835] Запросил категории.
+2025-11-02 14:45:35,996 - __main__ - INFO - [598412835] Получен callback: cat_Профсоюз-помощник_3
+2025-11-02 14:45:36,110 - __main__ - INFO - [598412835] Выбрал категорию 'Дети (одежда, игрушки, канцтовары, книги)' в городе Профсоюз-помощник
+2025-11-02 14:45:36,111 - __main__ - INFO - [598412835] Отфильтровано 23 предложений.
+2025-11-02 14:45:36,111 - __main__ - INFO - [598412835] Функция show_list_page вызвана. Страница: 0. Всего элементов: 23
+2025-11-02 14:45:38,125 - __main__ - INFO - [598412835] Запросил категории.
+2025-11-02 14:45:39,623 - __main__ - INFO - [598412835] Получен callback: cat_Профсоюз-помощник_4
+2025-11-02 14:45:39,815 - __main__ - INFO - [598412835] Выбрал категорию 'Животные' в городе Профсоюз-помощник
+2025-11-02 14:45:39,816 - __main__ - INFO - [598412835] Отфильтровано 2 предложений.
+2025-11-02 14:45:39,816 - __main__ - INFO - [598412835] Функция show_list_page вызвана. Страница: 0. Всего элементов: 2
+2025-11-02 14:45:42,123 - __main__ - INFO - [598412835] Запросил категории.
+2025-11-02 14:45:43,464 - __main__ - INFO - [598412835] Получен callback: cat_Профсоюз-помощник_5
+2025-11-02 14:45:43,577 - __main__ - INFO - [598412835] Выбрал категорию 'Здоровье' в городе Профсоюз-помощник
+2025-11-02 14:45:43,578 - __main__ - INFO - [598412835] Отфильтровано 19 предложений.
+2025-11-02 14:45:43,578 - __main__ - INFO - [598412835] Функция show_list_page вызвана. Страница: 0. Всего элементов: 19
+2025-11-02 14:45:44,862 - __main__ - INFO - [598412835] Запросил категории.
+2025-11-02 14:45:46,522 - __main__ - INFO - [598412835] Получен callback: cat_Профсоюз-помощник_6
+2025-11-02 14:45:46,605 - __main__ - INFO - [598412835] Выбрал категорию 'Интернет и услуги сотовой связи' в городе Профсоюз-помощник
+2025-11-02 14:45:46,605 - __main__ - INFO - [598412835] Отфильтровано 1 предложений.
+2025-11-02 14:45:46,605 - __main__ - INFO - [598412835] Функция show_list_page вызвана. Страница: 0. Всего элементов: 1
+2025-11-02 14:45:52,251 - __main__ - INFO - [598412835] Получен callback: detail_профсоюз-помощник_172
+2025-11-02 14:45:52,321 - __main__ - INFO - [598412835] Запросил детали для item_id: профсоюз-помощник_172
+2025-11-02 14:45:56,119 - __main__ - INFO - [598412835] Запросил категории.
+2025-11-02 14:45:58,350 - __main__ - INFO - [598412835] Получен callback: cat_Профсоюз-помощник_14
+2025-11-02 14:45:58,492 - __main__ - INFO - [598412835] Выбрал категорию 'Рестораны, кафе и доставка еды' в городе Профсоюз-помощник
+2025-11-02 14:45:58,493 - __main__ - INFO - [598412835] Отфильтровано 19 предложений.
+2025-11-02 14:45:58,493 - __main__ - INFO - [598412835] Функция show_list_page вызвана. Страница: 0. Всего элементов: 19
+2025-11-02 15:30:59,400 - TeleBot - ERROR - Infinity polling: polling exited
+2025-11-02 15:30:59,400 - TeleBot - ERROR - Break infinity polling
+2025-11-02 15:31:01,575 - __main__ - INFO - Загрузка данных по городам...
+2025-11-02 15:31:01,833 - __main__ - INFO - Успешно загружено 304 предложений для города Профсоюз-помощник.
+2025-11-02 15:31:02,010 - __main__ - INFO - Успешно загружено 289 предложений для города Белгород.
+2025-11-02 15:31:02,217 - __main__ - INFO - Успешно загружено 316 предложений для города Воронеж.
+2025-11-02 15:31:02,218 - __main__ - INFO - Бот запускается...
+2025-11-02 15:32:16,657 - __main__ - INFO - [598412835] Получен callback: city_select_Воронеж
+2025-11-02 15:32:17,012 - __main__ - INFO - [598412835] Выбрал город: Воронеж
+2025-11-02 15:32:19,328 - __main__ - INFO - [598412835] Запросил категории.
+2025-11-02 15:32:21,470 - __main__ - INFO - [598412835] Получен callback: cat_Воронеж_0
+2025-11-02 15:32:21,603 - __main__ - INFO - [598412835] Выбрал категорию 'Автомагазины, автомойки, автосалоны, АЗС' в городе Воронеж
+2025-11-02 15:32:21,603 - __main__ - INFO - [598412835] Отфильтровано 14 предложений.
+2025-11-02 15:32:21,603 - __main__ - INFO - [598412835] Функция show_list_page вызвана. Страница: 0. Всего элементов: 14
+2025-11-02 15:32:25,850 - __main__ - INFO - [598412835] Запросил категории.
+2025-11-02 15:32:27,123 - __main__ - INFO - [598412835] Получен callback: cat_Воронеж_1
+2025-11-02 15:32:27,368 - __main__ - INFO - [598412835] Выбрал категорию 'Бытовая техника, компьютеры' в городе Воронеж
+2025-11-02 15:32:27,368 - __main__ - INFO - [598412835] Отфильтровано 2 предложений.
+2025-11-02 15:32:27,368 - __main__ - INFO - [598412835] Функция show_list_page вызвана. Страница: 0. Всего элементов: 2
+2025-11-02 15:32:34,977 - __main__ - INFO - [598412835] Получен callback: detail_воронеж_50
+2025-11-02 15:32:35,107 - __main__ - INFO - [598412835] Запросил детали для item_id: воронеж_50
+2025-11-02 15:32:52,433 - __main__ - INFO - [598412835] Получен callback: city_select_Белгород
+2025-11-02 15:32:52,582 - __main__ - INFO - [598412835] Выбрал город: Белгород
+2025-11-02 15:32:54,072 - __main__ - INFO - [598412835] Запросил категории.
+2025-11-02 15:32:55,040 - __main__ - INFO - [598412835] Получен callback: cat_Белгород_0
+2025-11-02 15:32:55,120 - __main__ - INFO - [598412835] Выбрал категорию 'Автомагазины, автомойки, автосалоны, АЗС' в городе Белгород
+2025-11-02 15:32:55,120 - __main__ - INFO - [598412835] Отфильтровано 14 предложений.
+2025-11-02 15:32:55,120 - __main__ - INFO - [598412835] Функция show_list_page вызвана. Страница: 0. Всего элементов: 14
+2025-11-02 15:32:56,540 - __main__ - INFO - [598412835] Запросил категории.
+2025-11-02 15:32:57,083 - __main__ - INFO - [598412835] Получен callback: cat_Белгород_3
+2025-11-02 15:32:57,162 - __main__ - INFO - [598412835] Выбрал категорию 'Верхняя одежда' в городе Белгород
+2025-11-02 15:32:57,162 - __main__ - INFO - [598412835] Отфильтровано 11 предложений.
+2025-11-02 15:32:57,163 - __main__ - INFO - [598412835] Функция show_list_page вызвана. Страница: 0. Всего элементов: 11
+2025-11-02 15:33:46,579 - __main__ - INFO - [598412835] Запросил категории.
+2025-11-02 15:33:48,657 - __main__ - INFO - [598412835] Получен callback: city_select_Воронеж
+2025-11-02 15:33:48,866 - __main__ - INFO - [598412835] Выбрал город: Воронеж
+2025-11-02 15:33:51,161 - __main__ - INFO - [598412835] Запросил категории.
+2025-11-02 15:37:47,964 - TeleBot - ERROR - Infinity polling: polling exited
+2025-11-02 15:37:47,965 - TeleBot - ERROR - Break infinity polling
+2025-11-02 15:37:50,357 - __main__ - INFO - Загрузка данных по городам...
+2025-11-02 15:37:50,613 - __main__ - INFO - Успешно загружено 304 предложений для города Профсоюз-помощник.
+2025-11-02 15:37:50,788 - __main__ - INFO - Успешно загружено 289 предложений для города Белгород.
+2025-11-02 15:37:50,999 - __main__ - INFO - Успешно загружено 316 предложений для города Воронеж.
+2025-11-02 15:37:51,165 - __main__ - INFO - Успешно загружено 257 предложений для города Курск.
+2025-11-02 15:37:51,166 - __main__ - INFO - Бот запускается...
+2025-11-02 15:38:02,362 - __main__ - INFO - [598412835] Получен callback: city_select_Курск
+2025-11-02 15:38:02,611 - __main__ - INFO - [598412835] Выбрал город: Курск
+2025-11-02 15:38:04,031 - __main__ - INFO - [598412835] Запросил категории.
+2025-11-02 15:38:06,479 - __main__ - INFO - [598412835] Получен callback: cat_Курск_5
+2025-11-02 15:38:06,730 - __main__ - INFO - [598412835] Выбрал категорию 'Застройщики, строительные компании' в городе Курск
+2025-11-02 15:38:06,730 - __main__ - INFO - [598412835] Отфильтровано 5 предложений.
+2025-11-02 15:38:06,731 - __main__ - INFO - [598412835] Функция show_list_page вызвана. Страница: 0. Всего элементов: 5
+2025-11-02 15:38:13,586 - __main__ - INFO - [598412835] Получен callback: detail_курск_253
+2025-11-02 15:38:13,688 - __main__ - INFO - [598412835] Запросил детали для item_id: курск_253
+2025-11-02 15:38:17,287 - __main__ - INFO - [598412835] Запросил категории.
+2025-11-02 15:38:18,426 - __main__ - INFO - [598412835] Получен callback: cat_Курск_9
+2025-11-02 15:38:18,499 - __main__ - INFO - [598412835] Выбрал категорию 'Обучение (для взрослых и детей)' в городе Курск
+2025-11-02 15:38:18,499 - __main__ - INFO - [598412835] Отфильтровано 5 предложений.
+2025-11-02 15:38:18,500 - __main__ - INFO - [598412835] Функция show_list_page вызвана. Страница: 0. Всего элементов: 5
+2025-11-02 15:38:19,569 - __main__ - INFO - [598412835] Запросил категории.
+2025-11-02 15:38:21,394 - __main__ - INFO - [598412835] Получен callback: cat_Курск_3
+2025-11-02 15:38:21,570 - __main__ - INFO - [598412835] Выбрал категорию 'Дети (одежда, игрушки, канцтовары, книги)' в городе Курск
+2025-11-02 15:38:21,570 - __main__ - INFO - [598412835] Отфильтровано 7 предложений.
+2025-11-02 15:38:21,570 - __main__ - INFO - [598412835] Функция show_list_page вызвана. Страница: 0. Всего элементов: 7
+2025-11-02 15:38:22,489 - __main__ - INFO - [598412835] Запросил категории.
+2025-11-02 15:38:23,886 - __main__ - INFO - [598412835] Получен callback: cat_Курск_2
+2025-11-02 15:38:23,965 - __main__ - INFO - [598412835] Выбрал категорию 'Все для дома (хозтовары, инструмент, ремонт, строительство)' в городе Курск
+2025-11-02 15:38:23,965 - __main__ - INFO - [598412835] Отфильтровано 15 предложений.
+2025-11-02 15:38:23,966 - __main__ - INFO - [598412835] Функция show_list_page вызвана. Страница: 0. Всего элементов: 15
+2025-11-02 15:38:26,373 - __main__ - INFO - [598412835] Получен callback: page_next
+2025-11-02 15:38:26,447 - __main__ - INFO - [598412835] Переключает на страницу 1
+2025-11-02 15:38:26,447 - __main__ - INFO - [598412835] Функция show_list_page вызвана. Страница: 1. Всего элементов: 15
+2025-11-02 15:41:33,780 - TeleBot - ERROR - Infinity polling: polling exited
+2025-11-02 15:41:33,781 - TeleBot - ERROR - Break infinity polling
+2025-11-02 15:41:37,060 - __main__ - INFO - Загрузка данных по городам...
+2025-11-02 15:41:37,320 - __main__ - INFO - Успешно загружено 304 предложений для города Профсоюз-помощник.
+2025-11-02 15:41:37,495 - __main__ - INFO - Успешно загружено 289 предложений для города Белгород.
+2025-11-02 15:41:37,709 - __main__ - INFO - Успешно загружено 316 предложений для города Воронеж.
+2025-11-02 15:41:37,882 - __main__ - INFO - Успешно загружено 257 предложений для города Курск.
+2025-11-02 15:41:38,075 - __main__ - INFO - Успешно загружено 282 предложений для города Липецк.
+2025-11-02 15:41:38,193 - __main__ - INFO - Успешно загружено 155 предложений для города Луганск.
+2025-11-02 15:41:38,193 - __main__ - INFO - Бот запускается...
+2025-11-02 15:41:42,170 - __main__ - INFO - [598412835] Получен callback: city_select_Луганск
+2025-11-02 15:41:42,523 - __main__ - INFO - [598412835] Выбрал город: Луганск
+2025-11-02 15:41:43,771 - __main__ - INFO - [598412835] Запросил категории.
+2025-11-02 15:41:45,738 - __main__ - INFO - [598412835] Получен callback: cat_Луганск_1
+2025-11-02 15:41:45,842 - __main__ - INFO - [598412835] Выбрал категорию 'Агентства недвижимости' в городе Луганск
+2025-11-02 15:41:45,843 - __main__ - INFO - [598412835] Отфильтровано 3 предложений.
+2025-11-02 15:41:45,843 - __main__ - INFO - [598412835] Функция show_list_page вызвана. Страница: 0. Всего элементов: 3
+2025-11-02 16:03:45,800 - __main__ - INFO - [598412835] Запросил категории.
+2025-11-02 16:03:47,969 - __main__ - INFO - [598412835] Получен callback: cat_Луганск_18
+2025-11-02 16:03:48,064 - __main__ - INFO - [598412835] Выбрал категорию 'Ювелирные изделия, цветы и подарки' в городе Луганск
+2025-11-02 16:03:48,064 - __main__ - INFO - [598412835] Отфильтровано 4 предложений.
+2025-11-02 16:03:48,064 - __main__ - INFO - [598412835] Функция show_list_page вызвана. Страница: 0. Всего элементов: 4
+2025-11-02 16:03:50,444 - __main__ - INFO - [598412835] Получен callback: detail_луганск_23
+2025-11-02 16:03:50,708 - __main__ - INFO - [598412835] Запросил детали для item_id: луганск_23
+2025-11-02 16:08:12,904 - __main__ - INFO - [598412835] Запросил категории.
+2025-11-02 16:08:15,441 - __main__ - INFO - [598412835] Получен callback: city_select_Профсоюз-помощник
+2025-11-02 16:08:15,608 - __main__ - INFO - [598412835] Выбрал город: Профсоюз-помощник
+2025-11-02 16:08:21,486 - __main__ - INFO - [598412835] Запросил категории.
+2025-11-02 16:08:23,826 - __main__ - INFO - [598412835] Получен callback: cat_Профсоюз-помощник_9
+2025-11-02 16:08:24,271 - __main__ - INFO - [598412835] Выбрал категорию 'Обучение (для взрослых и детей)' в городе Профсоюз-помощник
+2025-11-02 16:08:24,271 - __main__ - INFO - [598412835] Отфильтровано 16 предложений.
+2025-11-02 16:08:24,271 - __main__ - INFO - [598412835] Функция show_list_page вызвана. Страница: 0. Всего элементов: 16
+2025-11-02 16:08:27,483 - __main__ - INFO - [598412835] Получен callback: page_next
+2025-11-02 16:08:27,710 - __main__ - INFO - [598412835] Переключает на страницу 1
+2025-11-02 16:08:27,710 - __main__ - INFO - [598412835] Функция show_list_page вызвана. Страница: 1. Всего элементов: 16
+2025-11-02 17:01:31,091 - TeleBot - ERROR - Infinity polling: polling exited
+2025-11-02 17:01:31,098 - TeleBot - ERROR - Break infinity polling
+2025-11-02 17:04:49,449 - llm_agent - INFO - Клиент GigaChat успешно инициализирован с моделью GigaChat-Max.
+2025-11-02 17:04:49,449 - __main__ - INFO - Загрузка данных по городам...
+2025-11-02 17:04:49,725 - __main__ - INFO - Успешно загружено 304 предложений для города Профсоюз-помощник.
+2025-11-02 17:04:49,915 - __main__ - INFO - Успешно загружено 289 предложений для города Белгород.
+2025-11-02 17:04:50,129 - __main__ - INFO - Успешно загружено 316 предложений для города Воронеж.
+2025-11-02 17:04:50,301 - __main__ - INFO - Успешно загружено 257 предложений для города Курск.
+2025-11-02 17:04:50,486 - __main__ - INFO - Успешно загружено 282 предложений для города Липецк.
+2025-11-02 17:04:50,647 - __main__ - INFO - Успешно загружено 155 предложений для города Луганск.
+2025-11-02 17:04:50,648 - __main__ - INFO - Бот запускается...
+2025-11-02 17:05:12,779 - __main__ - ERROR - Ошибка в callback_handler для call.data='city_select_Курск'
+Traceback (most recent call last):
+  File "C:\Users\user\Desktop\OREL\orel_prof_llm\main.py", line 533, in callback_handler
+    send_main_menu(user_id, city)
+    ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^
+  File "C:\Users\user\Desktop\OREL\orel_prof_llm\main.py", line 193, in send_main_menu
+    bot.send_message(
+    ~~~~~~~~~~~~~~~~^
+        user_id,
+        ^^^^^^^^
+    ...<2 lines>...
+        parse_mode="MarkdownV2",
+        ^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\telebot\__init__.py", line 1800, in send_message
+    apihelper.send_message(
+    ~~~~~~~~~~~~~~~~~~~~~~^
+        self.token, chat_id, text,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<2 lines>...
+        reply_parameters=reply_parameters, link_preview_options=link_preview_options, business_connection_id=business_connection_id,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        message_effect_id=message_effect_id, allow_paid_broadcast=allow_paid_broadcast))
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\telebot\apihelper.py", line 275, in send_message
+    return _make_request(token, method_url, params=payload, method='post')
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\telebot\apihelper.py", line 168, in _make_request
+    json_result = _check_result(method_name, result)
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\telebot\apihelper.py", line 195, in _check_result
+    raise ApiTelegramException(method_name, result, result_json)
+telebot.apihelper.ApiTelegramException: A request to the Telegram API was unsuccessful. Error code: 400. Description: Bad Request: can't parse entities: Character '!' is reserved and must be escaped with the preceding '\'
+2025-11-02 17:05:28,118 - __main__ - ERROR - Ошибка в callback_handler для call.data='city_confirm_Курск'
+Traceback (most recent call last):
+  File "C:\Users\user\Desktop\OREL\orel_prof_llm\main.py", line 550, in callback_handler
+    send_main_menu(user_id, city)
+    ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^
+  File "C:\Users\user\Desktop\OREL\orel_prof_llm\main.py", line 193, in send_main_menu
+    bot.send_message(
+    ~~~~~~~~~~~~~~~~^
+        user_id,
+        ^^^^^^^^
+    ...<2 lines>...
+        parse_mode="MarkdownV2",
+        ^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\telebot\__init__.py", line 1800, in send_message
+    apihelper.send_message(
+    ~~~~~~~~~~~~~~~~~~~~~~^
+        self.token, chat_id, text,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<2 lines>...
+        reply_parameters=reply_parameters, link_preview_options=link_preview_options, business_connection_id=business_connection_id,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        message_effect_id=message_effect_id, allow_paid_broadcast=allow_paid_broadcast))
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\telebot\apihelper.py", line 275, in send_message
+    return _make_request(token, method_url, params=payload, method='post')
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\telebot\apihelper.py", line 168, in _make_request
+    json_result = _check_result(method_name, result)
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\telebot\apihelper.py", line 195, in _check_result
+    raise ApiTelegramException(method_name, result, result_json)
+telebot.apihelper.ApiTelegramException: A request to the Telegram API was unsuccessful. Error code: 400. Description: Bad Request: can't parse entities: Character '!' is reserved and must be escaped with the preceding '\'
+2025-11-02 17:05:38,811 - __main__ - ERROR - Ошибка в callback_handler для call.data='city_select_Белгород'
+Traceback (most recent call last):
+  File "C:\Users\user\Desktop\OREL\orel_prof_llm\main.py", line 533, in callback_handler
+    send_main_menu(user_id, city)
+    ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^
+  File "C:\Users\user\Desktop\OREL\orel_prof_llm\main.py", line 193, in send_main_menu
+    bot.send_message(
+    ~~~~~~~~~~~~~~~~^
+        user_id,
+        ^^^^^^^^
+    ...<2 lines>...
+        parse_mode="MarkdownV2",
+        ^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\telebot\__init__.py", line 1800, in send_message
+    apihelper.send_message(
+    ~~~~~~~~~~~~~~~~~~~~~~^
+        self.token, chat_id, text,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<2 lines>...
+        reply_parameters=reply_parameters, link_preview_options=link_preview_options, business_connection_id=business_connection_id,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        message_effect_id=message_effect_id, allow_paid_broadcast=allow_paid_broadcast))
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\telebot\apihelper.py", line 275, in send_message
+    return _make_request(token, method_url, params=payload, method='post')
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\telebot\apihelper.py", line 168, in _make_request
+    json_result = _check_result(method_name, result)
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\telebot\apihelper.py", line 195, in _check_result
+    raise ApiTelegramException(method_name, result, result_json)
+telebot.apihelper.ApiTelegramException: A request to the Telegram API was unsuccessful. Error code: 400. Description: Bad Request: can't parse entities: Character '!' is reserved and must be escaped with the preceding '\'
+2025-11-02 17:06:34,725 - llm_agent - INFO - Отправляем запрос к GigaChat (попытка 1/3)
+2025-11-02 17:06:38,063 - llm_agent - INFO - Получен сырой ответ от GigaChat: {"intent": "about", "entities": {}}
+2025-11-02 17:06:38,063 - __main__ - INFO - [598412835 in Белгород] Intent: about, Entities: {}
+2025-11-02 17:06:38,157 - TeleBot - ERROR - Threaded polling exception: A request to the Telegram API was unsuccessful. Error code: 400. Description: Bad Request: can't parse entities: Character '.' is reserved and must be escaped with the preceding '\'
+2025-11-02 17:06:38,159 - TeleBot - ERROR - Exception traceback:
+Traceback (most recent call last):
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\telebot\__init__.py", line 1235, in __threaded_polling
+    self.worker_pool.raise_exceptions()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\telebot\util.py", line 150, in raise_exceptions
+    raise self.exception_info
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\telebot\util.py", line 93, in run
+    task(*args, **kwargs)
+    ~~~~^^^^^^^^^^^^^^^^^
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\telebot\__init__.py", line 9233, in _run_middlewares_and_handler
+    result = handler['function'](message)
+  File "C:\Users\user\Desktop\OREL\orel_prof_llm\main.py", line 281, in handle_text
+    send_help_message(user_id)
+    ~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\user\Desktop\OREL\orel_prof_llm\main.py", line 402, in send_help_message
+    bot.send_message(user_id, text, parse_mode="MarkdownV2")
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\telebot\__init__.py", line 1800, in send_message
+    apihelper.send_message(
+    ~~~~~~~~~~~~~~~~~~~~~~^
+        self.token, chat_id, text,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<2 lines>...
+        reply_parameters=reply_parameters, link_preview_options=link_preview_options, business_connection_id=business_connection_id,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        message_effect_id=message_effect_id, allow_paid_broadcast=allow_paid_broadcast))
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\telebot\apihelper.py", line 275, in send_message
+    return _make_request(token, method_url, params=payload, method='post')
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\telebot\apihelper.py", line 168, in _make_request
+    json_result = _check_result(method_name, result)
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\telebot\apihelper.py", line 195, in _check_result
+    raise ApiTelegramException(method_name, result, result_json)
+telebot.apihelper.ApiTelegramException: A request to the Telegram API was unsuccessful. Error code: 400. Description: Bad Request: can't parse entities: Character '.' is reserved and must be escaped with the preceding '\'
+
+2025-11-02 17:08:07,022 - TeleBot - ERROR - Infinity polling: polling exited
+2025-11-02 17:08:07,023 - TeleBot - ERROR - Break infinity polling
+2025-11-02 17:08:08,921 - __main__ - INFO - Загрузка данных по городам...
+2025-11-02 17:08:09,183 - __main__ - INFO - Успешно загружено 304 предложений для города Профсоюз-помощник.
+2025-11-02 17:08:09,364 - __main__ - INFO - Успешно загружено 289 предложений для города Белгород.
+2025-11-02 17:08:09,577 - __main__ - INFO - Успешно загружено 316 предложений для города Воронеж.
+2025-11-02 17:08:09,756 - __main__ - INFO - Успешно загружено 257 предложений для города Курск.
+2025-11-02 17:08:09,937 - __main__ - INFO - Успешно загружено 282 предложений для города Липецк.
+2025-11-02 17:08:10,060 - __main__ - INFO - Успешно загружено 155 предложений для города Луганск.
+2025-11-02 17:08:10,060 - __main__ - INFO - Бот запускается...
+2025-11-02 17:08:15,588 - __main__ - INFO - [598412835] Получен callback: city_select_Курск
+2025-11-02 17:08:15,735 - __main__ - INFO - [598412835] Выбрал город: Курск
+2025-11-02 17:08:17,108 - __main__ - INFO - [598412835] Запросил категории.
+2025-11-02 17:08:18,073 - __main__ - INFO - [598412835] Получен callback: cat_Курск_10
+2025-11-02 17:08:18,142 - __main__ - INFO - [598412835] Выбрал категорию 'Одежда, обувь, сумки и аксессуары' в городе Курск
+2025-11-02 17:08:18,142 - __main__ - INFO - [598412835] Отфильтровано 20 предложений.
+2025-11-02 17:08:18,142 - __main__ - INFO - [598412835] Функция show_list_page вызвана. Страница: 0. Всего элементов: 20
+2025-11-02 17:08:19,825 - __main__ - INFO - [598412835] Получен callback: detail_курск_12
+2025-11-02 17:08:19,974 - __main__ - INFO - [598412835] Запросил детали для item_id: курск_12
+2025-11-02 17:37:18,167 - TeleBot - ERROR - Infinity polling exception: ('Connection aborted.', ConnectionResetError(10054, 'Удаленный хост принудительно разорвал существующее подключение', None, 10054, None))
+2025-11-02 17:37:18,179 - TeleBot - ERROR - Exception traceback:
+Traceback (most recent call last):
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\urllib3\connectionpool.py", line 787, in urlopen
+    response = self._make_request(
+        conn,
+    ...<10 lines>...
+        **response_kw,
+    )
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\urllib3\connectionpool.py", line 534, in _make_request
+    response = conn.getresponse()
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\urllib3\connection.py", line 565, in getresponse
+    httplib_response = super().getresponse()
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\http\client.py", line 1428, in getresponse
+    response.begin()
+    ~~~~~~~~~~~~~~^^
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\http\client.py", line 331, in begin
+    version, status, reason = self._read_status()
+                              ~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\http\client.py", line 292, in _read_status
+    line = str(self.fp.readline(_MAXLINE + 1), "iso-8859-1")
+               ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\socket.py", line 719, in readinto
+    return self._sock.recv_into(b)
+           ~~~~~~~~~~~~~~~~~~~~^^^
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\ssl.py", line 1304, in recv_into
+    return self.read(nbytes, buffer)
+           ~~~~~~~~~^^^^^^^^^^^^^^^^
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\ssl.py", line 1138, in read
+    return self._sslobj.read(len, buffer)
+           ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+ConnectionResetError: [WinError 10054] Удаленный хост принудительно разорвал существующее подключение
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\requests\adapters.py", line 667, in send
+    resp = conn.urlopen(
+        method=request.method,
+    ...<9 lines>...
+        chunked=chunked,
+    )
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\urllib3\connectionpool.py", line 841, in urlopen
+    retries = retries.increment(
+        method, url, error=new_e, _pool=self, _stacktrace=sys.exc_info()[2]
+    )
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\urllib3\util\retry.py", line 474, in increment
+    raise reraise(type(error), error, _stacktrace)
+          ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\urllib3\util\util.py", line 38, in reraise
+    raise value.with_traceback(tb)
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\urllib3\connectionpool.py", line 787, in urlopen
+    response = self._make_request(
+        conn,
+    ...<10 lines>...
+        **response_kw,
+    )
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\urllib3\connectionpool.py", line 534, in _make_request
+    response = conn.getresponse()
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\urllib3\connection.py", line 565, in getresponse
+    httplib_response = super().getresponse()
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\http\client.py", line 1428, in getresponse
+    response.begin()
+    ~~~~~~~~~~~~~~^^
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\http\client.py", line 331, in begin
+    version, status, reason = self._read_status()
+                              ~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\http\client.py", line 292, in _read_status
+    line = str(self.fp.readline(_MAXLINE + 1), "iso-8859-1")
+               ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\socket.py", line 719, in readinto
+    return self._sock.recv_into(b)
+           ~~~~~~~~~~~~~~~~~~~~^^^
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\ssl.py", line 1304, in recv_into
+    return self.read(nbytes, buffer)
+           ~~~~~~~~~^^^^^^^^^^^^^^^^
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\ssl.py", line 1138, in read
+    return self._sslobj.read(len, buffer)
+           ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+urllib3.exceptions.ProtocolError: ('Connection aborted.', ConnectionResetError(10054, 'Удаленный хост принудительно разорвал существующее подключение', None, 10054, None))
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\telebot\__init__.py", line 1110, in infinity_polling
+    self.polling(non_stop=True, timeout=timeout, long_polling_timeout=long_polling_timeout,
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                 logger_level=logger_level, allowed_updates=allowed_updates, restart_on_change=False,
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                 *args, **kwargs)
+                 ^^^^^^^^^^^^^^^^
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\telebot\__init__.py", line 1198, in polling
+    self.__threaded_polling(non_stop=non_stop, interval=interval, timeout=timeout, long_polling_timeout=long_polling_timeout,
+    ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                            logger_level=logger_level, allowed_updates=allowed_updates)
+                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\telebot\__init__.py", line 1273, in __threaded_polling
+    raise e
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\telebot\__init__.py", line 1234, in __threaded_polling
+    polling_thread.raise_exceptions()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\telebot\util.py", line 111, in raise_exceptions
+    raise self.exception_info
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\telebot\util.py", line 93, in run
+    task(*args, **kwargs)
+    ~~~~^^^^^^^^^^^^^^^^^
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\telebot\__init__.py", line 688, in __retrieve_updates
+    updates = self.get_updates(offset=(self.last_update_id + 1),
+                               allowed_updates=allowed_updates,
+                               timeout=timeout, long_polling_timeout=long_polling_timeout)
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\telebot\__init__.py", line 660, in get_updates
+    json_updates = apihelper.get_updates(
+        self.token, offset=offset, limit=limit, timeout=timeout, allowed_updates=allowed_updates,
+        long_polling_timeout=long_polling_timeout)
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\telebot\apihelper.py", line 332, in get_updates
+    return _make_request(token, method_url, params=payload)
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\telebot\apihelper.py", line 162, in _make_request
+    result = _get_req_session().request(
+        method, request_url, params=params, files=files,
+        timeout=(connect_timeout, read_timeout), proxies=proxy)
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\requests\sessions.py", line 589, in request
+    resp = self.send(prep, **send_kwargs)
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\requests\sessions.py", line 703, in send
+    r = adapter.send(request, **kwargs)
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\requests\adapters.py", line 682, in send
+    raise ConnectionError(err, request=request)
+requests.exceptions.ConnectionError: ('Connection aborted.', ConnectionResetError(10054, 'Удаленный хост принудительно разорвал существующее подключение', None, 10054, None))
+
+2025-11-03 12:05:31,246 - __main__ - INFO - Загрузка данных по городам...
+2025-11-03 12:05:31,730 - __main__ - INFO - Успешно загружено 304 предложений для города Профсоюз-помощник.
+2025-11-03 12:05:31,916 - __main__ - INFO - Успешно загружено 289 предложений для города Белгород.
+2025-11-03 12:05:32,134 - __main__ - INFO - Успешно загружено 316 предложений для города Воронеж.
+2025-11-03 12:05:32,311 - __main__ - INFO - Успешно загружено 257 предложений для города Курск.
+2025-11-03 12:05:32,499 - __main__ - INFO - Успешно загружено 282 предложений для города Липецк.
+2025-11-03 12:05:32,622 - __main__ - INFO - Успешно загружено 155 предложений для города Луганск.
+2025-11-03 12:05:32,622 - __main__ - INFO - Бот запускается...
+2025-11-03 12:06:03,827 - __main__ - INFO - [598412835] Получен callback: city_select_Белгород
+2025-11-03 12:06:03,920 - __main__ - INFO - [598412835] Выбрал город: Белгород
+2025-11-03 12:06:05,139 - __main__ - INFO - [598412835] Запросил категории.
+2025-11-03 12:06:06,079 - __main__ - INFO - [598412835] Получен callback: cat_Белгород_10
+2025-11-03 12:06:06,159 - __main__ - INFO - [598412835] Выбрал категорию 'Обувь, сумки и аксессуары' в городе Белгород
+2025-11-03 12:06:06,159 - __main__ - INFO - [598412835] Отфильтровано 7 предложений.
+2025-11-03 12:06:06,159 - __main__ - INFO - [598412835] Функция show_list_page вызвана. Страница: 0. Всего элементов: 7
+2025-11-03 12:06:07,407 - __main__ - INFO - [598412835] Получен callback: page_next
+2025-11-03 12:06:07,634 - __main__ - INFO - [598412835] Переключает на страницу 1
+2025-11-03 12:06:07,634 - __main__ - INFO - [598412835] Функция show_list_page вызвана. Страница: 1. Всего элементов: 7
+2025-11-03 12:06:08,426 - __main__ - INFO - [598412835] Запросил категории.
+2025-11-03 12:06:09,937 - __main__ - INFO - [598412835] Получен callback: cat_Белгород_2
+2025-11-03 12:06:10,142 - __main__ - INFO - [598412835] Выбрал категорию 'Бытовая техника, компьютеры' в городе Белгород
+2025-11-03 12:06:10,142 - __main__ - INFO - [598412835] Отфильтровано 3 предложений.
+2025-11-03 12:06:10,143 - __main__ - INFO - [598412835] Функция show_list_page вызвана. Страница: 0. Всего элементов: 3
+2025-11-03 12:06:11,438 - __main__ - INFO - [598412835] Запросил категории.
+2025-11-03 12:06:13,232 - __main__ - INFO - [598412835] Получен callback: city_select_Воронеж
+2025-11-03 12:06:13,325 - __main__ - INFO - [598412835] Выбрал город: Воронеж
+2025-11-03 12:06:15,118 - __main__ - INFO - [598412835] Запросил категории.
+2025-11-03 12:06:16,502 - __main__ - INFO - [598412835] Получен callback: cat_Воронеж_12
+2025-11-03 12:06:16,582 - __main__ - INFO - [598412835] Выбрал категорию 'Развлечения и досуг' в городе Воронеж
+2025-11-03 12:06:16,582 - __main__ - INFO - [598412835] Отфильтровано 52 предложений.
+2025-11-03 12:06:16,582 - __main__ - INFO - [598412835] Функция show_list_page вызвана. Страница: 0. Всего элементов: 52
+2025-11-03 12:09:20,295 - TeleBot - ERROR - Infinity polling: polling exited
+2025-11-03 12:09:20,295 - TeleBot - ERROR - Break infinity polling
+2025-11-03 12:09:23,928 - llm_agent - INFO - Клиент GigaChat успешно инициализирован с моделью GigaChat-Max.
+2025-11-03 12:09:23,928 - __main__ - INFO - Загрузка данных по городам...
+2025-11-03 12:09:23,928 - __main__ - WARNING - Файл Орел.xlsx не найден. Пропускаем город Орел.
+2025-11-03 12:09:24,282 - __main__ - INFO - Успешно загружено 289 предложений для города Белгород.
+2025-11-03 12:09:24,487 - __main__ - INFO - Успешно загружено 316 предложений для города Воронеж.
+2025-11-03 12:09:24,653 - __main__ - INFO - Успешно загружено 257 предложений для города Курск.
+2025-11-03 12:09:24,835 - __main__ - INFO - Успешно загружено 282 предложений для города Липецк.
+2025-11-03 12:09:24,951 - __main__ - INFO - Успешно загружено 155 предложений для города Луганск.
+2025-11-03 12:09:24,951 - __main__ - INFO - Бот запускается...
+2025-11-03 12:09:47,793 - __main__ - INFO - [598412835] Получен callback: city_select_Воронеж
+2025-11-03 12:09:48,346 - __main__ - ERROR - [598412835] Ошибка в callback_handler для data='city_select_Воронеж'
+Traceback (most recent call last):
+  File "C:\Users\user\Desktop\OREL\orel_prof_llm\main.py", line 967, in callback_handler
+    send_main_menu(user_id, city)
+    ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^
+  File "C:\Users\user\Desktop\OREL\orel_prof_llm\main.py", line 717, in send_main_menu
+    bot.send_message(user_id, text, reply_markup=markup, parse_mode="MarkdownV2")
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\telebot\__init__.py", line 1800, in send_message
+    apihelper.send_message(
+    ~~~~~~~~~~~~~~~~~~~~~~^
+        self.token, chat_id, text,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<2 lines>...
+        reply_parameters=reply_parameters, link_preview_options=link_preview_options, business_connection_id=business_connection_id,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        message_effect_id=message_effect_id, allow_paid_broadcast=allow_paid_broadcast))
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\telebot\apihelper.py", line 275, in send_message
+    return _make_request(token, method_url, params=payload, method='post')
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\telebot\apihelper.py", line 168, in _make_request
+    json_result = _check_result(method_name, result)
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\telebot\apihelper.py", line 195, in _check_result
+    raise ApiTelegramException(method_name, result, result_json)
+telebot.apihelper.ApiTelegramException: A request to the Telegram API was unsuccessful. Error code: 400. Description: Bad Request: can't parse entities: Character '!' is reserved and must be escaped with the preceding '\'
+2025-11-03 12:09:59,805 - TeleBot - ERROR - Infinity polling: polling exited
+2025-11-03 12:09:59,805 - TeleBot - ERROR - Break infinity polling
+2025-11-03 12:10:43,963 - llm_agent - INFO - Клиент GigaChat успешно инициализирован с моделью GigaChat-Max.
+2025-11-03 12:10:43,963 - __main__ - INFO - Загрузка данных по городам...
+2025-11-03 12:10:44,215 - __main__ - INFO - Успешно загружено 304 предложений для города Орел.
+2025-11-03 12:10:44,390 - __main__ - INFO - Успешно загружено 289 предложений для города Белгород.
+2025-11-03 12:10:44,593 - __main__ - INFO - Успешно загружено 316 предложений для города Воронеж.
+2025-11-03 12:10:44,761 - __main__ - INFO - Успешно загружено 257 предложений для города Курск.
+2025-11-03 12:10:44,947 - __main__ - INFO - Успешно загружено 282 предложений для города Липецк.
+2025-11-03 12:10:45,117 - __main__ - INFO - Успешно загружено 155 предложений для города Луганск.
+2025-11-03 12:10:45,117 - __main__ - INFO - Бот запускается...
+2025-11-03 12:10:52,069 - __main__ - INFO - [598412835] Получен callback: city_select_Белгород
+2025-11-03 12:10:52,362 - __main__ - ERROR - [598412835] Ошибка в callback_handler для data='city_select_Белгород'
+Traceback (most recent call last):
+  File "C:\Users\user\Desktop\OREL\orel_prof_llm\main.py", line 967, in callback_handler
+    send_main_menu(user_id, city)
+    ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^
+  File "C:\Users\user\Desktop\OREL\orel_prof_llm\main.py", line 717, in send_main_menu
+    bot.send_message(user_id, text, reply_markup=markup, parse_mode="MarkdownV2")
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\telebot\__init__.py", line 1800, in send_message
+    apihelper.send_message(
+    ~~~~~~~~~~~~~~~~~~~~~~^
+        self.token, chat_id, text,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<2 lines>...
+        reply_parameters=reply_parameters, link_preview_options=link_preview_options, business_connection_id=business_connection_id,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        message_effect_id=message_effect_id, allow_paid_broadcast=allow_paid_broadcast))
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\telebot\apihelper.py", line 275, in send_message
+    return _make_request(token, method_url, params=payload, method='post')
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\telebot\apihelper.py", line 168, in _make_request
+    json_result = _check_result(method_name, result)
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\telebot\apihelper.py", line 195, in _check_result
+    raise ApiTelegramException(method_name, result, result_json)
+telebot.apihelper.ApiTelegramException: A request to the Telegram API was unsuccessful. Error code: 400. Description: Bad Request: can't parse entities: Character '!' is reserved and must be escaped with the preceding '\'
+2025-11-03 12:13:12,565 - TeleBot - ERROR - Infinity polling: polling exited
+2025-11-03 12:13:12,565 - TeleBot - ERROR - Break infinity polling
+2025-11-03 12:13:15,109 - llm_agent - INFO - Клиент GigaChat успешно инициализирован с моделью GigaChat-Max.
+2025-11-03 12:13:15,110 - __main__ - INFO - Загрузка данных по городам...
+2025-11-03 12:13:15,362 - __main__ - INFO - Успешно загружено 304 предложений для города Орел.
+2025-11-03 12:13:15,537 - __main__ - INFO - Успешно загружено 289 предложений для города Белгород.
+2025-11-03 12:13:15,739 - __main__ - INFO - Успешно загружено 316 предложений для города Воронеж.
+2025-11-03 12:13:15,904 - __main__ - INFO - Успешно загружено 257 предложений для города Курск.
+2025-11-03 12:13:16,088 - __main__ - INFO - Успешно загружено 282 предложений для города Липецк.
+2025-11-03 12:13:16,252 - __main__ - INFO - Успешно загружено 155 предложений для города Луганск.
+2025-11-03 12:13:16,252 - __main__ - INFO - Бот запускается...
+2025-11-03 12:13:38,003 - __main__ - INFO - [598412835] Получен callback: city_select_Белгород
+2025-11-03 12:13:50,559 - llm_agent - INFO - Отправляем запрос к GigaChat (попытка 1/3)
+2025-11-03 12:13:53,738 - llm_agent - INFO - Получен сырой ответ от GigaChat: {"intent": "search_list", "entities": {"category": "Рестораны, кафе, доставка еды", "address_contains": null}}
+2025-11-03 12:13:53,739 - __main__ - INFO - [598412835] User: ''где поесть со скидкой?'' -> Intent: search_list, Entities: {'category': 'Рестораны, кафе, доставка еды', 'address_contains': None}
+2025-11-03 12:14:22,142 - __main__ - INFO - [598412835] Получен callback: findmax
+2025-11-03 12:14:41,823 - llm_agent - INFO - Отправляем запрос к GigaChat (попытка 1/3)
+2025-11-03 12:14:42,616 - llm_agent - INFO - Получен сырой ответ от GigaChat: {"intent": "about", "entities": {}}
+2025-11-03 12:14:42,617 - __main__ - INFO - [598412835] User: 'что ты умеешь' -> Intent: about, Entities: {}
+2025-11-03 12:16:34,583 - llm_agent - INFO - Отправляем запрос к GigaChat (попытка 1/3)
+2025-11-03 12:16:35,672 - llm_agent - INFO - Получен сырой ответ от GigaChat: {"intent": "off_topic", "entities": {}}
+2025-11-03 12:16:35,673 - __main__ - INFO - [598412835] User: ''где поесть со скидкой в воронеже?'' -> Intent: off_topic, Entities: {}
+2025-11-03 12:16:35,966 - TeleBot - ERROR - Threaded polling exception: A request to the Telegram API was unsuccessful. Error code: 400. Description: Bad Request: can't parse entities: Character '.' is reserved and must be escaped with the preceding '\'
+2025-11-03 12:16:35,968 - TeleBot - ERROR - Exception traceback:
+Traceback (most recent call last):
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\telebot\__init__.py", line 1235, in __threaded_polling
+    self.worker_pool.raise_exceptions()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\telebot\util.py", line 150, in raise_exceptions
+    raise self.exception_info
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\telebot\util.py", line 93, in run
+    task(*args, **kwargs)
+    ~~~~^^^^^^^^^^^^^^^^^
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\telebot\__init__.py", line 9233, in _run_middlewares_and_handler
+    result = handler['function'](message)
+  File "C:\Users\user\Desktop\OREL\orel_prof_llm\main.py", line 738, in handle_text
+    handle_natural_language_query(message)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\user\Desktop\OREL\orel_prof_llm\main.py", line 824, in handle_natural_language_query
+    bot.send_message(user_id, text, parse_mode="MarkdownV2", reply_markup=markup)
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\telebot\__init__.py", line 1800, in send_message
+    apihelper.send_message(
+    ~~~~~~~~~~~~~~~~~~~~~~^
+        self.token, chat_id, text,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<2 lines>...
+        reply_parameters=reply_parameters, link_preview_options=link_preview_options, business_connection_id=business_connection_id,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        message_effect_id=message_effect_id, allow_paid_broadcast=allow_paid_broadcast))
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\telebot\apihelper.py", line 275, in send_message
+    return _make_request(token, method_url, params=payload, method='post')
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\telebot\apihelper.py", line 168, in _make_request
+    json_result = _check_result(method_name, result)
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\telebot\apihelper.py", line 195, in _check_result
+    raise ApiTelegramException(method_name, result, result_json)
+telebot.apihelper.ApiTelegramException: A request to the Telegram API was unsuccessful. Error code: 400. Description: Bad Request: can't parse entities: Character '.' is reserved and must be escaped with the preceding '\'
+
+2025-11-03 12:16:45,074 - llm_agent - INFO - Отправляем запрос к GigaChat (попытка 1/3)
+2025-11-03 12:16:46,231 - llm_agent - INFO - Получен сырой ответ от GigaChat: {"intent": "search_list", "entities": {"category": "Рестораны, кафе, доставка еды", "address_contains": null}}
+2025-11-03 12:16:46,231 - __main__ - INFO - [598412835] User: ''где поесть со скидкой?'' -> Intent: search_list, Entities: {'category': 'Рестораны, кафе, доставка еды', 'address_contains': None}
+2025-11-03 12:17:00,071 - llm_agent - INFO - Отправляем запрос к GigaChat (попытка 1/3)
+2025-11-03 12:17:01,049 - llm_agent - INFO - Получен сырой ответ от GigaChat: {"intent": "search_list", "entities": {"category": "Дети", "address_contains": null}}
+2025-11-03 12:17:01,061 - __main__ - INFO - [598412835] User: ''скидки для детей?'' -> Intent: search_list, Entities: {'category': 'Дети', 'address_contains': None}
+2025-11-03 12:17:56,638 - llm_agent - INFO - Отправляем запрос к GigaChat (попытка 1/3)
+2025-11-03 12:17:57,399 - llm_agent - INFO - Получен сырой ответ от GigaChat: {"intent": "list_categories", "entities": {}}
+2025-11-03 12:17:57,399 - __main__ - INFO - [598412835] User: 'какие категории есть для белгорода' -> Intent: list_categories, Entities: {}
+2025-11-03 12:18:10,154 - __main__ - INFO - [598412835] Получен callback: cat_Белгород_5
+2025-11-03 12:18:14,942 - __main__ - INFO - [598412835] Получен callback: newsearch
+2025-11-03 12:18:51,273 - llm_agent - INFO - Отправляем запрос к GigaChat (попытка 1/3)
+2025-11-03 12:18:52,220 - llm_agent - INFO - Получен сырой ответ от GigaChat: {"intent": "find_max_discount", "entities": {}}
+2025-11-03 12:18:52,220 - __main__ - INFO - [598412835] User: 'максимальные скидки в какой кактгрии' -> Intent: find_max_discount, Entities: {}
+2025-11-03 12:18:52,350 - TeleBot - ERROR - Infinity polling exception: 'NoneType' object has no attribute 'group'
+2025-11-03 12:18:52,353 - TeleBot - ERROR - Exception traceback:
+Traceback (most recent call last):
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\telebot\__init__.py", line 1110, in infinity_polling
+    self.polling(non_stop=True, timeout=timeout, long_polling_timeout=long_polling_timeout,
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                 logger_level=logger_level, allowed_updates=allowed_updates, restart_on_change=False,
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                 *args, **kwargs)
+                 ^^^^^^^^^^^^^^^^
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\telebot\__init__.py", line 1198, in polling
+    self.__threaded_polling(non_stop=non_stop, interval=interval, timeout=timeout, long_polling_timeout=long_polling_timeout,
+    ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                            logger_level=logger_level, allowed_updates=allowed_updates)
+                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\telebot\__init__.py", line 1273, in __threaded_polling
+    raise e
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\telebot\__init__.py", line 1235, in __threaded_polling
+    self.worker_pool.raise_exceptions()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\telebot\util.py", line 150, in raise_exceptions
+    raise self.exception_info
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\telebot\util.py", line 93, in run
+    task(*args, **kwargs)
+    ~~~~^^^^^^^^^^^^^^^^^
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\telebot\__init__.py", line 9233, in _run_middlewares_and_handler
+    result = handler['function'](message)
+  File "C:\Users\user\Desktop\OREL\orel_prof_llm\main.py", line 738, in handle_text
+    handle_natural_language_query(message)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\user\Desktop\OREL\orel_prof_llm\main.py", line 799, in handle_natural_language_query
+    process_max_discount(user_id)
+    ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\user\Desktop\OREL\orel_prof_llm\main.py", line 867, in process_max_discount
+    best_offer = max(
+        search_space,
+        key=lambda p: int(re.search(r"^\d+", p["discount"]).group(0) or 0),
+        default=None,
+    )
+  File "C:\Users\user\Desktop\OREL\orel_prof_llm\main.py", line 869, in <lambda>
+    key=lambda p: int(re.search(r"^\d+", p["discount"]).group(0) or 0),
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'NoneType' object has no attribute 'group'
+
+2025-11-03 12:21:30,833 - llm_agent - INFO - Отправляем запрос к GigaChat (попытка 1/3)
+2025-11-03 12:21:31,904 - llm_agent - INFO - Получен сырой ответ от GigaChat: {"intent": "off_topic", "entities": {}}
+2025-11-03 12:21:31,904 - __main__ - INFO - [598412835] User: 'хочу искать в городе воронеж скидки' -> Intent: off_topic, Entities: {}
+2025-11-03 12:21:32,002 - TeleBot - ERROR - Threaded polling exception: A request to the Telegram API was unsuccessful. Error code: 400. Description: Bad Request: can't parse entities: Character '.' is reserved and must be escaped with the preceding '\'
+2025-11-03 12:21:32,005 - TeleBot - ERROR - Exception traceback:
+Traceback (most recent call last):
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\telebot\__init__.py", line 1235, in __threaded_polling
+    self.worker_pool.raise_exceptions()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\telebot\util.py", line 150, in raise_exceptions
+    raise self.exception_info
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\telebot\util.py", line 93, in run
+    task(*args, **kwargs)
+    ~~~~^^^^^^^^^^^^^^^^^
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\telebot\__init__.py", line 9233, in _run_middlewares_and_handler
+    result = handler['function'](message)
+  File "C:\Users\user\Desktop\OREL\orel_prof_llm\main.py", line 738, in handle_text
+    handle_natural_language_query(message)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\user\Desktop\OREL\orel_prof_llm\main.py", line 824, in handle_natural_language_query
+    bot.send_message(user_id, text, parse_mode="MarkdownV2", reply_markup=markup)
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\telebot\__init__.py", line 1800, in send_message
+    apihelper.send_message(
+    ~~~~~~~~~~~~~~~~~~~~~~^
+        self.token, chat_id, text,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<2 lines>...
+        reply_parameters=reply_parameters, link_preview_options=link_preview_options, business_connection_id=business_connection_id,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        message_effect_id=message_effect_id, allow_paid_broadcast=allow_paid_broadcast))
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\telebot\apihelper.py", line 275, in send_message
+    return _make_request(token, method_url, params=payload, method='post')
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\telebot\apihelper.py", line 168, in _make_request
+    json_result = _check_result(method_name, result)
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\telebot\apihelper.py", line 195, in _check_result
+    raise ApiTelegramException(method_name, result, result_json)
+telebot.apihelper.ApiTelegramException: A request to the Telegram API was unsuccessful. Error code: 400. Description: Bad Request: can't parse entities: Character '.' is reserved and must be escaped with the preceding '\'
+
+2025-11-03 12:27:50,481 - TeleBot - ERROR - Infinity polling: polling exited
+2025-11-03 12:27:50,482 - TeleBot - ERROR - Break infinity polling
+2025-11-03 12:27:53,194 - llm_agent - INFO - Клиент GigaChat успешно инициализирован с моделью GigaChat-Max.
+2025-11-03 12:27:53,195 - __main__ - INFO - Загрузка данных по городам...
+2025-11-03 12:27:53,448 - __main__ - INFO - Успешно загружено 304 предложений для города Орел.
+2025-11-03 12:27:53,624 - __main__ - INFO - Успешно загружено 289 предложений для города Белгород.
+2025-11-03 12:27:53,829 - __main__ - INFO - Успешно загружено 316 предложений для города Воронеж.
+2025-11-03 12:27:53,997 - __main__ - INFO - Успешно загружено 257 предложений для города Курск.
+2025-11-03 12:27:54,195 - __main__ - INFO - Успешно загружено 282 предложений для города Липецк.
+2025-11-03 12:27:54,360 - __main__ - INFO - Успешно загружено 155 предложений для города Луганск.
+2025-11-03 12:27:54,360 - __main__ - INFO - Бот запускается...
+2025-11-03 12:28:20,788 - __main__ - INFO - [598412835] Получен callback: city_select_Орел
+2025-11-03 12:29:48,650 - llm_agent - INFO - Отправляем запрос к GigaChat (попытка 1/3)
+2025-11-03 12:29:50,953 - llm_agent - INFO - Получен сырой ответ от GigaChat: {"intent": "find_max_discount", "entities": {}}
+2025-11-03 12:29:50,954 - __main__ - INFO - [598412835] User: 'Где получить максимальную скидку?' -> Intent: find_max_discount, Entities: {}
+2025-11-03 12:30:18,073 - llm_agent - INFO - Отправляем запрос к GigaChat (попытка 1/3)
+2025-11-03 12:30:20,830 - llm_agent - INFO - Получен сырой ответ от GigaChat: {"intent": "search_list", "entities": {"category": "Одежда, обувь, сумки и аксессуары", "address_contains": null}}
+2025-11-03 12:30:20,830 - __main__ - INFO - [598412835] User: 'скидки на одежду' -> Intent: search_list, Entities: {'category': 'Одежда, обувь, сумки и аксессуары', 'address_contains': None}
+2025-11-03 12:30:48,654 - llm_agent - INFO - Отправляем запрос к GigaChat (попытка 1/3)
+2025-11-03 12:30:49,748 - llm_agent - INFO - Получен сырой ответ от GigaChat: {"intent": "find_max_discount", "entities": {"category": "Одежда, обувь, сумки и акксесуары"}}
+2025-11-03 12:30:49,748 - __main__ - INFO - [598412835] User: 'Где получить максимальную скидка на одежду' -> Intent: find_max_discount, Entities: {'category': 'Одежда, обувь, сумки и акксесуары'}
+2025-11-03 12:31:13,065 - llm_agent - INFO - Отправляем запрос к GigaChat (попытка 1/3)
+2025-11-03 12:31:13,920 - llm_agent - INFO - Получен сырой ответ от GigaChat: {"intent": "list_categories", "entities": {}}
+2025-11-03 12:31:13,920 - __main__ - INFO - [598412835] User: 'какие категории есть' -> Intent: list_categories, Entities: {}
+2025-11-03 12:31:19,553 - __main__ - INFO - [598412835] Получен callback: cat_Орел_10
+2025-11-03 12:31:23,117 - __main__ - INFO - [598412835] Получен callback: findmax
+2025-11-03 12:31:49,881 - llm_agent - INFO - Отправляем запрос к GigaChat (попытка 1/3)
+2025-11-03 12:31:50,736 - llm_agent - INFO - Получен сырой ответ от GigaChat: {"intent": "about", "entities": {}}
+2025-11-03 12:31:50,736 - __main__ - INFO - [598412835] User: 'Что ты умеешь?' -> Intent: about, Entities: {}
+2025-11-03 12:32:12,147 - llm_agent - INFO - Отправляем запрос к GigaChat (попытка 1/3)
+2025-11-03 12:32:13,310 - llm_agent - INFO - Получен сырой ответ от GigaChat: {}
+2025-11-03 12:32:27,743 - llm_agent - INFO - Отправляем запрос к GigaChat (попытка 1/3)
+2025-11-03 12:32:28,410 - llm_agent - INFO - Получен сырой ответ от GigaChat: {}
+2025-11-03 12:32:39,536 - llm_agent - INFO - Отправляем запрос к GigaChat (попытка 1/3)
+2025-11-03 12:32:41,050 - llm_agent - INFO - Получен сырой ответ от GigaChat: {"intent": "search_list", "entities": {"category": null, "address_contains": null}}
+2025-11-03 12:32:41,050 - __main__ - INFO - [598412835] User: 'хочу искать предложения в воронеже' -> Intent: search_list, Entities: {'category': None, 'address_contains': None}
+2025-11-03 12:33:17,279 - __main__ - INFO - [598412835] Получен callback: findmax
+2025-11-03 12:33:23,381 - __main__ - INFO - [598412835] Получен callback: backtolist
+2025-11-03 12:33:24,689 - __main__ - INFO - [598412835] Получен callback: newsearch
+2025-11-03 12:33:48,010 - llm_agent - INFO - Отправляем запрос к GigaChat (попытка 1/3)
+2025-11-03 12:33:48,857 - llm_agent - INFO - Получен сырой ответ от GigaChat: {"intent": "off_topic", "entities": {}}
+2025-11-03 12:33:48,857 - __main__ - INFO - [598412835] User: 'какие города еще есть ?' -> Intent: off_topic, Entities: {}
+2025-11-03 12:34:16,330 - llm_agent - INFO - Отправляем запрос к GigaChat (попытка 1/3)
+2025-11-03 12:34:17,664 - llm_agent - INFO - Получен сырой ответ от GigaChat: {"intent": "search_list", "entities": {"category": "Авто", "address_contains": "Комсомольская"}}
+2025-11-03 12:34:17,665 - __main__ - INFO - [598412835] User: '«Где в Орле на Комсомольской можно купить автозапчасти со скидкой' -> Intent: search_list, Entities: {'category': 'Авто', 'address_contains': 'Комсомольская'}
+2025-11-03 12:34:37,932 - llm_agent - INFO - Отправляем запрос к GigaChat (попытка 1/3)
+2025-11-03 12:34:39,408 - llm_agent - INFO - Получен сырой ответ от GigaChat: {"intent": "list_categories", "entities": {}}
+2025-11-03 12:34:39,409 - __main__ - INFO - [598412835] User: 'категории' -> Intent: list_categories, Entities: {}
+2025-11-03 12:34:43,995 - __main__ - INFO - [598412835] Получен callback: cat_Орел_0
+2025-11-03 12:35:03,106 - llm_agent - INFO - Отправляем запрос к GigaChat (попытка 1/3)
+2025-11-03 12:35:04,952 - llm_agent - INFO - Получен сырой ответ от GigaChat: {"intent": "search_list", "entities": {"category": "Авто", "address_contains": "Тургенева"}}
+2025-11-03 12:35:04,952 - __main__ - INFO - [598412835] User: '«Где в Орле на Тургенева можно купить автозапчасти со скидкой' -> Intent: search_list, Entities: {'category': 'Авто', 'address_contains': 'Тургенева'}
+2025-11-03 12:35:25,291 - llm_agent - INFO - Отправляем запрос к GigaChat (попытка 1/3)
+2025-11-03 12:35:26,631 - llm_agent - INFO - Получен сырой ответ от GigaChat: {"intent": "search_list", "entities": {"category": "Авто", "address_contains": "Новосильская"}}
+2025-11-03 12:35:26,632 - __main__ - INFO - [598412835] User: '«Где в Орле на Новосильской можно купить автозапчасти со скидкой' -> Intent: search_list, Entities: {'category': 'Авто', 'address_contains': 'Новосильская'}
+2025-11-03 12:47:58,821 - TeleBot - ERROR - Infinity polling: polling exited
+2025-11-03 12:47:58,822 - TeleBot - ERROR - Break infinity polling
+2025-11-03 12:48:02,238 - llm_agent - INFO - Клиент GigaChat успешно инициализирован с моделью GigaChat-Max.
+2025-11-03 12:48:02,238 - __main__ - INFO - Загрузка данных по городам...
+2025-11-03 12:48:02,491 - __main__ - INFO - Успешно загружено 304 предложений для города Орел.
+2025-11-03 12:48:02,664 - __main__ - INFO - Успешно загружено 289 предложений для города Белгород.
+2025-11-03 12:48:02,869 - __main__ - INFO - Успешно загружено 316 предложений для города Воронеж.
+2025-11-03 12:48:03,035 - __main__ - INFO - Успешно загружено 257 предложений для города Курск.
+2025-11-03 12:48:03,220 - __main__ - INFO - Успешно загружено 282 предложений для города Липецк.
+2025-11-03 12:48:03,386 - __main__ - INFO - Успешно загружено 155 предложений для города Луганск.
+2025-11-03 12:48:03,386 - __main__ - INFO - Бот запускается...
+2025-11-03 12:48:19,165 - __main__ - INFO - [598412835] Получен callback: city_select_Курск
+2025-11-03 12:50:59,315 - llm_agent - INFO - Отправляем запрос к GigaChat (попытка 1/3)
+2025-11-03 12:51:02,777 - llm_agent - INFO - Получен сырой ответ от GigaChat: {"intent": "list_cities", "entities": {}}
+2025-11-03 12:51:02,777 - __main__ - INFO - [598412835] User: 'в каких городах есть скидки?' -> Intent: list_cities, Entities: {}
+2025-11-03 12:51:10,095 - llm_agent - INFO - Отправляем запрос к GigaChat (попытка 1/3)
+2025-11-03 12:51:11,759 - llm_agent - INFO - Получен сырой ответ от GigaChat: {"intent": "search_list", "entities": {"category": "Рестораны, кафе, доставка еды", "city_in_query": "Воронеж", "address_keyword": null}}
+2025-11-03 12:51:11,760 - __main__ - INFO - [598412835] User: 'где поесть в Воронеже' -> Intent: search_list, Entities: {'category': 'Рестораны, кафе, доставка еды', 'city_in_query': 'Воронеж', 'address_keyword': None}
+2025-11-03 12:51:11,837 - TeleBot - ERROR - Threaded polling exception: A request to the Telegram API was unsuccessful. Error code: 400. Description: Bad Request: can't parse entities: Character '-' is reserved and must be escaped with the preceding '\'
+2025-11-03 12:51:11,839 - TeleBot - ERROR - Exception traceback:
+Traceback (most recent call last):
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\telebot\__init__.py", line 1235, in __threaded_polling
+    self.worker_pool.raise_exceptions()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\telebot\util.py", line 150, in raise_exceptions
+    raise self.exception_info
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\telebot\util.py", line 93, in run
+    task(*args, **kwargs)
+    ~~~~^^^^^^^^^^^^^^^^^
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\telebot\__init__.py", line 9233, in _run_middlewares_and_handler
+    result = handler['function'](message)
+  File "C:\Users\user\Desktop\OREL\orel_prof_llm\main.py", line 732, in handle_text
+    handle_natural_language_query(message)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\user\Desktop\OREL\orel_prof_llm\main.py", line 803, in handle_natural_language_query
+    bot.send_message(
+    ~~~~~~~~~~~~~~~~^
+        user_id,
+        ^^^^^^^^
+    ...<2 lines>...
+        parse_mode="MarkdownV2",
+        ^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\telebot\__init__.py", line 1800, in send_message
+    apihelper.send_message(
+    ~~~~~~~~~~~~~~~~~~~~~~^
+        self.token, chat_id, text,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<2 lines>...
+        reply_parameters=reply_parameters, link_preview_options=link_preview_options, business_connection_id=business_connection_id,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        message_effect_id=message_effect_id, allow_paid_broadcast=allow_paid_broadcast))
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\telebot\apihelper.py", line 275, in send_message
+    return _make_request(token, method_url, params=payload, method='post')
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\telebot\apihelper.py", line 168, in _make_request
+    json_result = _check_result(method_name, result)
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\telebot\apihelper.py", line 195, in _check_result
+    raise ApiTelegramException(method_name, result, result_json)
+telebot.apihelper.ApiTelegramException: A request to the Telegram API was unsuccessful. Error code: 400. Description: Bad Request: can't parse entities: Character '-' is reserved and must be escaped with the preceding '\'
+
+2025-11-03 12:54:48,833 - TeleBot - ERROR - Infinity polling: polling exited
+2025-11-03 12:54:48,834 - TeleBot - ERROR - Break infinity polling
+2025-11-03 12:54:51,665 - llm_agent - INFO - Клиент GigaChat успешно инициализирован с моделью GigaChat-Max.
+2025-11-03 12:54:51,666 - __main__ - INFO - Загрузка данных по городам...
+2025-11-03 12:54:51,944 - __main__ - INFO - Успешно загружено 304 предложений для города Орел.
+2025-11-03 12:54:52,121 - __main__ - INFO - Успешно загружено 289 предложений для города Белгород.
+2025-11-03 12:54:52,340 - __main__ - INFO - Успешно загружено 316 предложений для города Воронеж.
+2025-11-03 12:54:52,517 - __main__ - INFO - Успешно загружено 257 предложений для города Курск.
+2025-11-03 12:54:52,719 - __main__ - INFO - Успешно загружено 282 предложений для города Липецк.
+2025-11-03 12:54:52,883 - __main__ - INFO - Успешно загружено 155 предложений для города Луганск.
+2025-11-03 12:54:52,883 - __main__ - INFO - Бот запускается...
+2025-11-03 12:54:57,073 - __main__ - INFO - [598412835] Получен callback: city_select_Курск
+2025-11-03 12:55:01,544 - llm_agent - INFO - Отправляем запрос к GigaChat (попытка 1/3)
+2025-11-03 12:55:04,663 - llm_agent - INFO - Получен сырой ответ от GigaChat: {"intent": "list_cities", "entities": {}}
+2025-11-03 12:55:04,664 - __main__ - INFO - [598412835] User: 'в каких городах есть скидки?' -> Intent: list_cities, Entities: {}
+2025-11-03 12:55:11,249 - llm_agent - INFO - Отправляем запрос к GigaChat (попытка 1/3)
+2025-11-03 12:55:12,695 - llm_agent - INFO - Получен сырой ответ от GigaChat: {"intent": "search_list", "entities": {"category": "Рестораны, кафе, доставка еды", "city_in_query": "Воронеж", "address_keyword": null}}
+2025-11-03 12:55:12,695 - __main__ - INFO - [598412835] User: 'где поесть в Воронеже' -> Intent: search_list, Entities: {'category': 'Рестораны, кафе, доставка еды', 'city_in_query': 'Воронеж', 'address_keyword': None}
+2025-11-03 12:55:12,776 - TeleBot - ERROR - Threaded polling exception: A request to the Telegram API was unsuccessful. Error code: 400. Description: Bad Request: can't parse entities: Character '-' is reserved and must be escaped with the preceding '\'
+2025-11-03 12:55:12,779 - TeleBot - ERROR - Exception traceback:
+Traceback (most recent call last):
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\telebot\__init__.py", line 1235, in __threaded_polling
+    self.worker_pool.raise_exceptions()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\telebot\util.py", line 150, in raise_exceptions
+    raise self.exception_info
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\telebot\util.py", line 93, in run
+    task(*args, **kwargs)
+    ~~~~^^^^^^^^^^^^^^^^^
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\telebot\__init__.py", line 9233, in _run_middlewares_and_handler
+    result = handler['function'](message)
+  File "C:\Users\user\Desktop\OREL\orel_prof_llm\main.py", line 732, in handle_text
+    handle_natural_language_query(message)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\user\Desktop\OREL\orel_prof_llm\main.py", line 807, in handle_natural_language_query
+    bot.send_message(
+    ~~~~~~~~~~~~~~~~^
+        user_id, text_to_send, reply_markup=markup, parse_mode="MarkdownV2"
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\telebot\__init__.py", line 1800, in send_message
+    apihelper.send_message(
+    ~~~~~~~~~~~~~~~~~~~~~~^
+        self.token, chat_id, text,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<2 lines>...
+        reply_parameters=reply_parameters, link_preview_options=link_preview_options, business_connection_id=business_connection_id,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        message_effect_id=message_effect_id, allow_paid_broadcast=allow_paid_broadcast))
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\telebot\apihelper.py", line 275, in send_message
+    return _make_request(token, method_url, params=payload, method='post')
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\telebot\apihelper.py", line 168, in _make_request
+    json_result = _check_result(method_name, result)
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\telebot\apihelper.py", line 195, in _check_result
+    raise ApiTelegramException(method_name, result, result_json)
+telebot.apihelper.ApiTelegramException: A request to the Telegram API was unsuccessful. Error code: 400. Description: Bad Request: can't parse entities: Character '-' is reserved and must be escaped with the preceding '\'
+
+2025-11-03 12:57:30,050 - TeleBot - ERROR - Infinity polling: polling exited
+2025-11-03 12:57:30,050 - TeleBot - ERROR - Break infinity polling
+2025-11-03 12:57:32,991 - llm_agent - INFO - Клиент GigaChat успешно инициализирован с моделью GigaChat-Max.
+2025-11-03 12:57:32,992 - __main__ - INFO - Загрузка данных по городам...
+2025-11-03 12:57:33,244 - __main__ - INFO - Успешно загружено 304 предложений для города Орел.
+2025-11-03 12:57:33,428 - __main__ - INFO - Успешно загружено 289 предложений для города Белгород.
+2025-11-03 12:57:33,641 - __main__ - INFO - Успешно загружено 316 предложений для города Воронеж.
+2025-11-03 12:57:33,820 - __main__ - INFO - Успешно загружено 257 предложений для города Курск.
+2025-11-03 12:57:34,012 - __main__ - INFO - Успешно загружено 282 предложений для города Липецк.
+2025-11-03 12:57:34,193 - __main__ - INFO - Успешно загружено 155 предложений для города Луганск.
+2025-11-03 12:57:34,194 - __main__ - INFO - Бот запускается...
+2025-11-03 12:57:38,798 - __main__ - INFO - [598412835] Получен callback: city_select_Курск
+2025-11-03 12:57:43,574 - llm_agent - INFO - Отправляем запрос к GigaChat (попытка 1/3)
+2025-11-03 12:57:45,425 - llm_agent - INFO - Получен сырой ответ от GigaChat: {"intent": "list_cities", "entities": {}}
+2025-11-03 12:57:45,426 - __main__ - INFO - [598412835] User: 'в каких городах есть скидки?' -> Intent: list_cities, Entities: {}
+2025-11-03 12:57:48,158 - llm_agent - INFO - Отправляем запрос к GigaChat (попытка 1/3)
+2025-11-03 12:57:49,159 - llm_agent - INFO - Получен сырой ответ от GigaChat: {"intent": "search_list", "entities": {"category": "Рестораны, кафе, доставка еды", "city_in_query": "Воронеж", "address_keyword": null}}
+2025-11-03 12:57:49,160 - __main__ - INFO - [598412835] User: 'где поесть в Воронеже' -> Intent: search_list, Entities: {'category': 'Рестораны, кафе, доставка еды', 'city_in_query': 'Воронеж', 'address_keyword': None}
+2025-11-03 12:57:56,415 - __main__ - INFO - [598412835] Получен callback: city_select_Воронеж
+2025-11-03 12:58:10,620 - llm_agent - INFO - Отправляем запрос к GigaChat (попытка 1/3)
+2025-11-03 12:58:11,550 - llm_agent - INFO - Получен сырой ответ от GigaChat: {"intent": "about", "entities": {}}
+2025-11-03 12:58:11,550 - __main__ - INFO - [598412835] User: 'что ты умеешь' -> Intent: about, Entities: {}
+2025-11-03 13:00:56,820 - __main__ - INFO - [598412835] Получен callback: city_change
+2025-11-03 13:13:31,376 - TeleBot - ERROR - Infinity polling: polling exited
+2025-11-03 13:13:31,377 - TeleBot - ERROR - Break infinity polling
+2025-11-03 13:13:34,015 - llm_agent - INFO - Клиент GigaChat успешно инициализирован с моделью GigaChat-Max.
+2025-11-03 13:13:34,016 - __main__ - INFO - Загрузка данных по городам...
+2025-11-03 13:13:34,273 - __main__ - INFO - Успешно загружено 304 предложений для города Орел.
+2025-11-03 13:13:34,450 - __main__ - INFO - Успешно загружено 289 предложений для города Белгород.
+2025-11-03 13:13:34,658 - __main__ - INFO - Успешно загружено 316 предложений для города Воронеж.
+2025-11-03 13:13:34,827 - __main__ - INFO - Успешно загружено 257 предложений для города Курск.
+2025-11-03 13:13:35,010 - __main__ - INFO - Успешно загружено 282 предложений для города Липецк.
+2025-11-03 13:13:35,175 - __main__ - INFO - Успешно загружено 155 предложений для города Луганск.
+2025-11-03 13:13:35,175 - __main__ - INFO - Бот запускается...
+2025-11-03 13:13:47,403 - llm_agent - INFO - Отправляем запрос к GigaChat (попытка 1/3)
+2025-11-03 13:13:49,432 - llm_agent - INFO - Получен сырой ответ от GigaChat: {"intent": "about", "entities": {}}
+2025-11-03 13:13:58,079 - __main__ - INFO - [598412835] Получен callback: city_select_Курск
+2025-11-03 13:14:04,625 - llm_agent - INFO - Отправляем запрос к GigaChat (попытка 1/3)
+2025-11-03 13:14:05,467 - llm_agent - INFO - Получен сырой ответ от GigaChat: {"intent": "about", "entities": {}}
+2025-11-03 13:14:05,467 - __main__ - INFO - [598412835] User: 'что ты умеешь' -> Intent: about, Entities: {}
+2025-11-03 13:26:20,197 - llm_agent - INFO - Отправляем запрос к GigaChat (попытка 1/3)
+2025-11-03 13:26:23,065 - llm_agent - INFO - Получен сырой ответ от GigaChat: {"intent": "search_list", "entities": {"category": "Рестораны, кафе, доставка еды", "city_in_query": "Воронеж", "address_keyword": null}}
+2025-11-03 13:26:23,065 - __main__ - INFO - [598412835] User: 'где поесть в Воронеже' -> Intent: search_list, Entities: {'category': 'Рестораны, кафе, доставка еды', 'city_in_query': 'Воронеж', 'address_keyword': None}
+2025-11-03 13:26:26,401 - __main__ - INFO - [598412835] Получен callback: city_select_Воронеж
+2025-11-03 13:26:32,897 - llm_agent - INFO - Отправляем запрос к GigaChat (попытка 1/3)
+2025-11-03 13:26:34,297 - llm_agent - INFO - Получен сырой ответ от GigaChat: {"intent": "search_list", "entities": {"category": null, "city_in_query": "Воронеж", "address_keyword": "Ленин"}}
+2025-11-03 13:26:34,298 - __main__ - INFO - [598412835] User: 'скидки на улице Ленина' -> Intent: search_list, Entities: {'category': None, 'city_in_query': 'Воронеж', 'address_keyword': 'Ленин'}
+2025-11-03 13:27:27,868 - llm_agent - INFO - Отправляем запрос к GigaChat (попытка 1/3)
+2025-11-03 13:27:28,681 - llm_agent - INFO - Получен сырой ответ от GigaChat: {"intent": "find_max_discount", "entities": {}}
+2025-11-03 13:27:28,682 - __main__ - INFO - [598412835] User: 'где самая большая скидка' -> Intent: find_max_discount, Entities: {}
+2025-11-03 13:27:36,890 - llm_agent - INFO - Отправляем запрос к GigaChat (попытка 1/3)
+2025-11-03 13:27:38,107 - llm_agent - INFO - Получен сырой ответ от GigaChat: {"intent": "find_max_discount", "entities": {"category": "Автомагазины, автомойки, автосалоны, АЗС"}}
+2025-11-03 13:27:38,108 - __main__ - INFO - [598412835] User: 'какая максимальная скидка на авто' -> Intent: find_max_discount, Entities: {'category': 'Автомагазины, автомойки, автосалоны, АЗС'}
+2025-11-03 13:27:59,918 - llm_agent - INFO - Отправляем запрос к GigaChat (попытка 1/3)
+2025-11-03 13:28:01,023 - llm_agent - INFO - Получен сырой ответ от GigaChat: {"intent": "about", "entities": {}}
+2025-11-03 13:28:01,023 - __main__ - INFO - [598412835] User: 'что ты умеешь' -> Intent: about, Entities: {}
+2025-11-03 13:29:07,906 - __main__ - INFO - [717339558] Получен callback: city_select_Воронеж
+2025-11-03 13:29:19,170 - __main__ - INFO - [717339558] Получен callback: cat_Воронеж_7
+2025-11-03 13:29:48,488 - __main__ - INFO - [717339558] Получен callback: page_next
+2025-11-03 13:29:52,874 - __main__ - INFO - [717339558] Получен callback: detail_воронеж_6
+2025-11-03 13:30:07,769 - llm_agent - INFO - Отправляем запрос к GigaChat (попытка 1/3)
+2025-11-03 13:30:10,153 - llm_agent - INFO - Получен сырой ответ от GigaChat: {"intent": "search_list", "entities": {"category": "Ювелирные изделия, цветы и подарки", "city_in_query": null}}
+2025-11-03 13:30:10,153 - __main__ - INFO - [717339558] User: 'Скидка в золотом яблоке' -> Intent: search_list, Entities: {'category': 'Ювелирные изделия, цветы и подарки', 'city_in_query': None}
+2025-11-03 13:30:24,056 - llm_agent - INFO - Отправляем запрос к GigaChat (попытка 1/3)
+2025-11-03 13:30:25,667 - llm_agent - INFO - Получен сырой ответ от GigaChat: {"intent": "search_list", "entities": {"category": "Красота", "city_in_query": "Воронеж", "address_keyword": null}}
+2025-11-03 13:30:25,668 - __main__ - INFO - [717339558] User: 'Скидка в подружке' -> Intent: search_list, Entities: {'category': 'Красота', 'city_in_query': 'Воронеж', 'address_keyword': None}
+2025-11-03 13:30:38,979 - __main__ - INFO - [717339558] Получен callback: findmax
+2025-11-03 13:54:23,731 - TeleBot - ERROR - Infinity polling: polling exited
+2025-11-03 13:54:23,732 - TeleBot - ERROR - Break infinity polling
+2025-11-03 13:54:27,091 - llm_agent - INFO - Клиент GigaChat успешно инициализирован с моделью GigaChat-Max.
+2025-11-03 13:54:27,091 - __main__ - INFO - Загрузка данных по городам...
+2025-11-03 13:54:27,363 - __main__ - INFO - Успешно загружено 304 предложений для города Орел.
+2025-11-03 13:54:27,542 - __main__ - INFO - Успешно загружено 289 предложений для города Белгород.
+2025-11-03 13:54:27,764 - __main__ - INFO - Успешно загружено 316 предложений для города Воронеж.
+2025-11-03 13:54:27,930 - __main__ - INFO - Успешно загружено 257 предложений для города Курск.
+2025-11-03 13:54:28,127 - __main__ - INFO - Успешно загружено 282 предложений для города Липецк.
+2025-11-03 13:54:28,284 - __main__ - INFO - Успешно загружено 155 предложений для города Луганск.
+2025-11-03 13:54:28,284 - __main__ - INFO - Бот запускается...
+2025-11-03 13:55:05,985 - __main__ - INFO - [717339558] Получен callback: city_select_Воронеж
+2025-11-03 13:55:14,851 - llm_agent - INFO - Отправляем запрос к GigaChat (попытка 1/3)
+2025-11-03 13:55:22,572 - llm_agent - INFO - Получен сырой ответ от GigaChat: {"intent": "search_list", "entities": {"category": null, "shop_name": "Подружка", "address_keyword": null}}
+2025-11-03 13:55:22,573 - __main__ - INFO - [717339558] User: 'Подружка' -> Intent: search_list, Entities: {'category': None, 'shop_name': 'Подружка', 'address_keyword': None}
+2025-11-03 13:55:22,573 - __main__ - INFO - [717339558] Выполняется приоритетный поиск по названию магазина: 'Подружка'
+2025-11-03 13:55:22,574 - __main__ - INFO - [717339558] Найдено ровно одно предложение, показываем детали.
+2025-11-03 13:55:45,707 - llm_agent - INFO - Отправляем запрос к GigaChat (попытка 1/3)
+2025-11-03 13:55:47,820 - llm_agent - INFO - Получен сырой ответ от GigaChat: {"intent": "search_list", "entities": {"category": null, "shop_name": "Подружка", "address_keyword": "Чижов"}}
+2025-11-03 13:55:47,820 - __main__ - INFO - [717339558] User: 'Подружка в галерее Чижова' -> Intent: search_list, Entities: {'category': None, 'shop_name': 'Подружка', 'address_keyword': 'Чижов'}
+2025-11-03 13:55:47,821 - __main__ - INFO - [717339558] Выполняется приоритетный поиск по названию магазина: 'Подружка'
+2025-11-03 13:55:47,821 - __main__ - INFO - [717339558] Найдено ровно одно предложение, показываем детали.
+2025-11-03 13:56:02,637 - llm_agent - INFO - Отправляем запрос к GigaChat (попытка 1/3)
+2025-11-03 13:56:04,253 - llm_agent - INFO - Получен сырой ответ от GigaChat: {"intent": "search_list", "entities": {"category": null, "shop_name": "Золотое яблоко", "address_keyword": null}}
+2025-11-03 13:56:04,254 - __main__ - INFO - [717339558] User: 'Золотое яблоко' -> Intent: search_list, Entities: {'category': None, 'shop_name': 'Золотое яблоко', 'address_keyword': None}
+2025-11-03 13:56:04,254 - __main__ - INFO - [717339558] Выполняется приоритетный поиск по названию магазина: 'Золотое яблоко'
+2025-11-03 13:56:18,363 - llm_agent - INFO - Отправляем запрос к GigaChat (попытка 1/3)
+2025-11-03 13:56:19,647 - llm_agent - INFO - Получен сырой ответ от GigaChat: {"intent": "search_list", "entities": {"category": null, "shop_name": "Тезенис", "address_keyword": null}}
+2025-11-03 13:56:19,647 - __main__ - INFO - [717339558] User: 'Тезенис' -> Intent: search_list, Entities: {'category': None, 'shop_name': 'Тезенис', 'address_keyword': None}
+2025-11-03 13:56:19,647 - __main__ - INFO - [717339558] Выполняется приоритетный поиск по названию магазина: 'Тезенис'
+2025-11-03 13:56:24,598 - llm_agent - INFO - Отправляем запрос к GigaChat (попытка 1/3)
+2025-11-03 13:56:25,201 - llm_agent - INFO - Получен сырой ответ от GigaChat: {"intent": "greeting", "entities": {}}
+2025-11-03 13:56:25,201 - __main__ - INFO - [717339558] User: 'Окей' -> Intent: greeting, Entities: {}
+2025-11-03 13:56:30,020 - llm_agent - INFO - Отправляем запрос к GigaChat (попытка 1/3)
+2025-11-03 13:56:31,530 - llm_agent - INFO - Получен сырой ответ от GigaChat: {"intent": "search_list", "entities": {"category": null, "shop_name": "Окей", "address_keyword": null}}
+2025-11-03 13:56:31,531 - __main__ - INFO - [717339558] User: 'Магазин окей' -> Intent: search_list, Entities: {'category': None, 'shop_name': 'Окей', 'address_keyword': None}
+2025-11-03 13:56:31,531 - __main__ - INFO - [717339558] Выполняется приоритетный поиск по названию магазина: 'Окей'
+2025-11-03 13:56:39,112 - llm_agent - INFO - Отправляем запрос к GigaChat (попытка 1/3)
+2025-11-03 13:56:40,728 - llm_agent - INFO - Получен сырой ответ от GigaChat: {"intent": "search_list", "entities": {"category": null, "shop_name": "Перекресток", "address_keyword": null}}
+2025-11-03 13:56:40,729 - __main__ - INFO - [717339558] User: 'Перекресток' -> Intent: search_list, Entities: {'category': None, 'shop_name': 'Перекресток', 'address_keyword': None}
+2025-11-03 13:56:40,729 - __main__ - INFO - [717339558] Выполняется приоритетный поиск по названию магазина: 'Перекресток'
+2025-11-03 13:56:40,729 - __main__ - INFO - [717339558] Найдено ровно одно предложение, показываем детали.
+2025-11-03 13:56:52,151 - llm_agent - INFO - Отправляем запрос к GigaChat (попытка 1/3)
+2025-11-03 13:56:55,167 - llm_agent - INFO - Получен сырой ответ от GigaChat: {"intent": "search_list", "entities": {"category": null, "shop_name": "Перекресток", "address_keyword": null}}
+2025-11-03 13:56:55,167 - __main__ - INFO - [717339558] User: 'Какая скидка в перекрестке' -> Intent: search_list, Entities: {'category': None, 'shop_name': 'Перекресток', 'address_keyword': None}
+2025-11-03 13:56:55,168 - __main__ - INFO - [717339558] Выполняется приоритетный поиск по названию магазина: 'Перекресток'
+2025-11-03 13:56:55,168 - __main__ - INFO - [717339558] Найдено ровно одно предложение, показываем детали.
+2025-11-03 13:58:43,349 - llm_agent - INFO - Отправляем запрос к GigaChat (попытка 1/3)
+2025-11-03 13:58:45,931 - llm_agent - INFO - Получен сырой ответ от GigaChat: {"intent": "find_max_discount", "entities": {}}
+2025-11-03 13:58:45,932 - llm_agent - INFO - Отправляем запрос к GigaChat (попытка 1/3)
+2025-11-03 13:58:47,566 - llm_agent - INFO - Получен сырой ответ от GigaChat: {"city": "Орел"}
+2025-11-03 13:58:48,013 - TeleBot - ERROR - Threaded polling exception: A request to the Telegram API was unsuccessful. Error code: 400. Description: Bad Request: BUTTON_DATA_INVALID
+2025-11-03 13:58:48,017 - TeleBot - ERROR - Exception traceback:
+Traceback (most recent call last):
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\telebot\__init__.py", line 1235, in __threaded_polling
+    self.worker_pool.raise_exceptions()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\telebot\util.py", line 150, in raise_exceptions
+    raise self.exception_info
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\telebot\util.py", line 93, in run
+    task(*args, **kwargs)
+    ~~~~^^^^^^^^^^^^^^^^^
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\telebot\__init__.py", line 9233, in _run_middlewares_and_handler
+    result = handler['function'](message)
+  File "C:\Users\user\Desktop\OREL\orel_prof_llm\main.py", line 732, in handle_text
+    handle_natural_language_query(message)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\user\Desktop\OREL\orel_prof_llm\main.py", line 782, in handle_natural_language_query
+    bot.send_message(
+    ~~~~~~~~~~~~~~~~^
+        user_id,
+        ^^^^^^^^
+    ...<5 lines>...
+        parse_mode="MarkdownV2",
+        ^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\telebot\__init__.py", line 1800, in send_message
+    apihelper.send_message(
+    ~~~~~~~~~~~~~~~~~~~~~~^
+        self.token, chat_id, text,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<2 lines>...
+        reply_parameters=reply_parameters, link_preview_options=link_preview_options, business_connection_id=business_connection_id,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        message_effect_id=message_effect_id, allow_paid_broadcast=allow_paid_broadcast))
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\telebot\apihelper.py", line 275, in send_message
+    return _make_request(token, method_url, params=payload, method='post')
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\telebot\apihelper.py", line 168, in _make_request
+    json_result = _check_result(method_name, result)
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\telebot\apihelper.py", line 195, in _check_result
+    raise ApiTelegramException(method_name, result, result_json)
+telebot.apihelper.ApiTelegramException: A request to the Telegram API was unsuccessful. Error code: 400. Description: Bad Request: BUTTON_DATA_INVALID
+
+2025-11-03 14:00:13,375 - TeleBot - ERROR - Infinity polling: polling exited
+2025-11-03 14:00:13,375 - TeleBot - ERROR - Break infinity polling
+2025-11-03 14:05:32,268 - llm_agent - INFO - Клиент GigaChat успешно инициализирован с моделью GigaChat-Max.
+2025-11-03 14:05:32,268 - __main__ - INFO - Загрузка данных по городам...
+2025-11-03 14:05:32,522 - __main__ - INFO - Успешно загружено 304 предложений для города Орел.
+2025-11-03 14:05:32,695 - __main__ - INFO - Успешно загружено 289 предложений для города Белгород.
+2025-11-03 14:05:32,901 - __main__ - INFO - Успешно загружено 316 предложений для города Воронеж.
+2025-11-03 14:05:33,067 - __main__ - INFO - Успешно загружено 257 предложений для города Курск.
+2025-11-03 14:05:33,253 - __main__ - INFO - Успешно загружено 282 предложений для города Липецк.
+2025-11-03 14:05:33,429 - __main__ - INFO - Успешно загружено 155 предложений для города Луганск.
+2025-11-03 14:05:33,430 - __main__ - INFO - Бот запускается...
+2025-11-03 14:05:42,181 - llm_agent - INFO - Отправляем запрос к GigaChat (попытка 1/3)
+2025-11-03 14:06:14,373 - llm_agent - ERROR - Ошибка GigaChat (попытка 1): [WinError 10054] Удаленный хост принудительно разорвал существующее подключение
+2025-11-03 14:06:14,373 - llm_agent - INFO - Отправляем запрос к GigaChat (попытка 2/3)
+2025-11-03 14:06:16,631 - llm_agent - INFO - Получен сырой ответ от GigaChat: {"city": "Орел"}
+2025-11-03 14:06:27,861 - __main__ - INFO - [598412835] Получен callback: city_confirm_Орел_and_search
+2025-11-03 14:06:28,226 - __main__ - INFO - Executing pending query: найди мне максимальную скидку в городе орел
+2025-11-03 14:06:28,386 - llm_agent - INFO - Отправляем запрос к GigaChat (попытка 1/3)
+2025-11-03 14:06:29,571 - llm_agent - INFO - Получен сырой ответ от GigaChat: {"intent": "find_max_discount", "entities": {}}
+2025-11-03 14:06:29,571 - __main__ - INFO - [598412835] User: 'найди мне максимальную скидку в городе орел' -> Intent: find_max_discount, Entities: {}
+2025-11-03 14:07:00,778 - llm_agent - INFO - Отправляем запрос к GigaChat (попытка 1/3)
+2025-11-03 14:07:03,738 - llm_agent - INFO - Получен сырой ответ от GigaChat: {"intent": "about", "entities": {}}
+2025-11-03 14:07:03,738 - __main__ - INFO - [598412835] User: 'что ты умеешб' -> Intent: about, Entities: {}
+2025-11-03 14:08:05,019 - llm_agent - INFO - Отправляем запрос к GigaChat (попытка 1/3)
+2025-11-03 14:08:12,050 - llm_agent - INFO - Получен сырой ответ от GigaChat: {"intent": "search_list", "entities": {"category": "Рестораны, кафе, доставка еды", "shop_name": null, "address_keyword": null}}
+2025-11-03 14:08:12,050 - __main__ - INFO - [598412835] User: 'хочу покушать в городе воронеж' -> Intent: search_list, Entities: {'category': 'Рестораны, кафе, доставка еды', 'shop_name': None, 'address_keyword': None}
+2025-11-03 14:08:12,051 - __main__ - INFO - [598412835] Выполняется поиск по категории: 'Рестораны, кафе, доставка еды' и/или адресу: 'None'
+2025-11-03 14:12:15,237 - TeleBot - ERROR - Infinity polling: polling exited
+2025-11-03 14:12:15,238 - TeleBot - ERROR - Break infinity polling
+2025-11-03 14:12:18,321 - llm_agent - INFO - Клиент GigaChat успешно инициализирован с моделью GigaChat-Max.
+2025-11-03 14:12:18,321 - __main__ - INFO - Загрузка данных по городам...
+2025-11-03 14:12:18,591 - __main__ - INFO - Успешно загружено 304 предложений для города Орел.
+2025-11-03 14:12:18,774 - __main__ - INFO - Успешно загружено 289 предложений для города Белгород.
+2025-11-03 14:12:18,984 - __main__ - INFO - Успешно загружено 316 предложений для города Воронеж.
+2025-11-03 14:12:19,158 - __main__ - INFO - Успешно загружено 257 предложений для города Курск.
+2025-11-03 14:12:19,360 - __main__ - INFO - Успешно загружено 282 предложений для города Липецк.
+2025-11-03 14:12:19,551 - __main__ - INFO - Успешно загружено 155 предложений для города Луганск.
+2025-11-03 14:12:19,551 - __main__ - INFO - Бот запускается...
+2025-11-03 14:12:27,690 - llm_agent - INFO - Отправляем запрос к GigaChat (попытка 1/3)
+2025-11-03 14:12:29,757 - llm_agent - INFO - Получен сырой ответ от GigaChat: {"city": "Орел"}
+2025-11-03 14:12:32,255 - __main__ - INFO - [598412835] Получен callback: city_confirm_Орел_and_search
+2025-11-03 14:12:32,653 - __main__ - INFO - City confirmed. Executing pending query: найди мне максимальную скидку в городе орел
+2025-11-03 14:12:33,087 - llm_agent - INFO - Отправляем запрос к GigaChat (попытка 1/3)
+2025-11-03 14:12:33,737 - llm_agent - INFO - Получен сырой ответ от GigaChat: {"intent": "find_max_discount", "entities": {}}
+2025-11-03 14:12:33,737 - __main__ - INFO - [598412835] User: 'найди мне максимальную скидку в городе орел' -> Intent: find_max_discount, Entities: {}
+2025-11-03 14:13:35,383 - llm_agent - INFO - Отправляем запрос к GigaChat (попытка 1/3)
+2025-11-03 14:13:36,814 - llm_agent - INFO - Получен сырой ответ от GigaChat: {"intent": "search_list", "entities": {"category": "Рестораны, кафе, доставка еды", "shop_name": null, "address_keyword": null}}
+2025-11-03 14:13:36,814 - __main__ - INFO - [598412835] User: 'хочу покушать в городе воронеж' -> Intent: search_list, Entities: {'category': 'Рестораны, кафе, доставка еды', 'shop_name': None, 'address_keyword': None}
+2025-11-03 14:13:36,814 - __main__ - INFO - [598412835] Выполняется поиск по категории: 'Рестораны, кафе, доставка еды' и/или адресу: 'None'
+2025-11-03 14:19:53,326 - TeleBot - ERROR - Infinity polling: polling exited
+2025-11-03 14:19:53,326 - TeleBot - ERROR - Break infinity polling
+2025-11-03 14:19:57,723 - llm_agent - INFO - Клиент GigaChat успешно инициализирован с моделью GigaChat-Max.
+2025-11-03 14:19:57,723 - __main__ - INFO - Загрузка данных по городам...
+2025-11-03 14:19:57,987 - __main__ - INFO - Успешно загружено 304 предложений для города Орел.
+2025-11-03 14:19:58,168 - __main__ - INFO - Успешно загружено 289 предложений для города Белгород.
+2025-11-03 14:19:58,374 - __main__ - INFO - Успешно загружено 316 предложений для города Воронеж.
+2025-11-03 14:19:58,555 - __main__ - INFO - Успешно загружено 257 предложений для города Курск.
+2025-11-03 14:19:58,750 - __main__ - INFO - Успешно загружено 282 предложений для города Липецк.
+2025-11-03 14:19:58,912 - __main__ - INFO - Успешно загружено 155 предложений для города Луганск.
+2025-11-03 14:19:58,912 - __main__ - INFO - Бот запускается...
+2025-11-03 14:20:08,088 - llm_agent - INFO - Отправляем запрос к GigaChat (попытка 1/3)
+2025-11-03 14:20:13,476 - llm_agent - INFO - Получен сырой ответ от GigaChat: {"city": "Орел"}
+2025-11-03 14:20:15,849 - __main__ - INFO - [598412835] Получен callback: city_confirm_Орел_and_search
+2025-11-03 14:20:16,558 - llm_agent - INFO - Отправляем запрос к GigaChat (попытка 1/3)
+2025-11-03 14:20:16,902 - llm_agent - INFO - Получен сырой ответ от GigaChat: {"city": "Орел"}
+2025-11-03 14:20:16,903 - llm_agent - INFO - Отправляем запрос к GigaChat (попытка 1/3)
+2025-11-03 14:20:17,386 - llm_agent - INFO - Получен сырой ответ от GigaChat: {"intent": "find_max_discount", "entities": {}}
+2025-11-03 14:20:17,386 - __main__ - INFO - [598412835] User: 'найди мне максимальную скидку в городе орел' -> Intent: find_max_discount, Entities: {}
+2025-11-03 14:20:24,113 - llm_agent - INFO - Отправляем запрос к GigaChat (попытка 1/3)
+2025-11-03 14:20:24,892 - llm_agent - INFO - Получен сырой ответ от GigaChat: {"city": "Воронеж"}
+2025-11-03 14:20:27,534 - __main__ - INFO - [598412835] Получен callback: city_switch_Воронеж
+2025-11-03 14:20:27,905 - __main__ - INFO - City switched. Executing pending query: хочу покушать в городе воронеж
+2025-11-03 14:20:28,185 - llm_agent - INFO - Отправляем запрос к GigaChat (попытка 1/3)
+2025-11-03 14:20:28,669 - llm_agent - INFO - Получен сырой ответ от GigaChat: {"city": "Воронеж"}
+2025-11-03 14:20:28,669 - llm_agent - INFO - Отправляем запрос к GigaChat (попытка 1/3)
+2025-11-03 14:20:29,567 - llm_agent - INFO - Получен сырой ответ от GigaChat: {"intent": "search_list", "entities": {"category": "Рестораны, кафе, доставка еды", "shop_name": null, "address_keyword": null}}
+2025-11-03 14:20:29,568 - __main__ - INFO - [598412835] User: 'хочу покушать в городе воронеж' -> Intent: search_list, Entities: {'category': 'Рестораны, кафе, доставка еды', 'shop_name': None, 'address_keyword': None}
+2025-11-03 14:20:29,568 - __main__ - INFO - [598412835] Выполняется поиск по категории: 'Рестораны, кафе, доставка еды' и/или адресу: 'None'
+2025-11-03 14:21:00,761 - llm_agent - INFO - Отправляем запрос к GigaChat (попытка 1/3)
+2025-11-03 14:21:01,453 - llm_agent - INFO - Получен сырой ответ от GigaChat: {"city": null}
+2025-11-03 14:21:01,453 - llm_agent - INFO - Отправляем запрос к GigaChat (попытка 1/3)
+2025-11-03 14:21:02,234 - llm_agent - INFO - Получен сырой ответ от GigaChat: {"intent": "search_list", "entities": {"category": null, "shop_name": "Подружка", "address_keyword": null}}
+2025-11-03 14:21:02,234 - __main__ - INFO - [598412835] User: 'скидка в магазине подружке, етсь ?' -> Intent: search_list, Entities: {'category': None, 'shop_name': 'Подружка', 'address_keyword': None}
+2025-11-03 14:21:02,235 - __main__ - INFO - [598412835] Выполняется приоритетный поиск по названию магазина: 'Подружка'
+2025-11-03 14:21:02,235 - __main__ - INFO - [598412835] Найдено ровно одно предложение, показываем детали.
+2025-11-03 14:23:17,674 - llm_agent - INFO - Отправляем запрос к GigaChat (попытка 1/3)
+2025-11-03 14:23:18,528 - llm_agent - INFO - Получен сырой ответ от GigaChat: {"city": null}
+2025-11-03 14:23:18,529 - llm_agent - INFO - Отправляем запрос к GigaChat (попытка 1/3)
+2025-11-03 14:23:19,036 - llm_agent - INFO - Получен сырой ответ от GigaChat: {"intent": "list_cities", "entities": {}}
+2025-11-03 14:23:19,037 - __main__ - INFO - [598412835] User: 'какие города есть для скидок' -> Intent: list_cities, Entities: {}
+2025-11-03 14:53:06,694 - TeleBot - ERROR - Infinity polling: polling exited
+2025-11-03 14:53:06,695 - TeleBot - ERROR - Break infinity polling
