@@ -2048,3 +2048,904 @@ telebot.apihelper.ApiTelegramException: A request to the Telegram API was unsucc
 2025-11-03 14:23:19,037 - __main__ - INFO - [598412835] User: 'какие города есть для скидок' -> Intent: list_cities, Entities: {}
 2025-11-03 14:53:06,694 - TeleBot - ERROR - Infinity polling: polling exited
 2025-11-03 14:53:06,695 - TeleBot - ERROR - Break infinity polling
+2025-11-09 14:25:00,414 - llm_agent - INFO - Клиент GigaChat успешно инициализирован с моделью GigaChat-Max.
+2025-11-09 14:25:00,414 - __main__ - INFO - Загрузка данных по городам...
+2025-11-09 14:25:00,956 - __main__ - INFO - Успешно загружено 304 предложений для города Орел.
+2025-11-09 14:25:00,956 - __main__ - WARNING - Файл city\Белгород.xlsx не найден. Пропускаем город Белгород.
+2025-11-09 14:25:01,302 - __main__ - INFO - Успешно загружено 316 предложений для города Воронеж.
+2025-11-09 14:25:01,636 - __main__ - INFO - Успешно загружено 257 предложений для города Курск.
+2025-11-09 14:25:01,978 - __main__ - INFO - Успешно загружено 282 предложений для города Липецк.
+2025-11-09 14:25:02,157 - __main__ - INFO - Успешно загружено 157 предложений для города Луганск.
+2025-11-09 14:25:02,157 - __main__ - INFO - Бот запускается...
+2025-11-09 14:25:28,369 - __main__ - INFO - [598412835] Получен callback: city_select_Орел
+2025-11-09 14:28:35,749 - llm_agent - INFO - Отправляем запрос к GigaChat (попытка 1/3)
+2025-11-09 14:28:38,389 - llm_agent - INFO - Получен сырой ответ от GigaChat: {"city": null}
+2025-11-09 14:28:38,390 - llm_agent - INFO - Отправляем запрос к GigaChat (попытка 1/3)
+2025-11-09 14:28:39,271 - llm_agent - INFO - Получен сырой ответ от GigaChat: {"intent": "find_max_discount", "entities": {"category": "Все для дома", "shop_name": null, "address_keyword": null}}
+2025-11-09 14:28:39,271 - __main__ - INFO - [598412835] User: 'максимальная скидка в категории все для дома' -> Intent: find_max_discount, Entities: {'category': 'Все для дома', 'shop_name': None, 'address_keyword': None}
+2025-11-09 14:28:48,084 - __main__ - INFO - [598412835] Получен callback: cat_Орел_3
+2025-11-09 14:29:21,150 - __main__ - INFO - [598412835] Получен callback: findmax
+2025-11-09 14:29:30,415 - __main__ - INFO - [598412835] Получен callback: cat_Орел_22
+2025-11-09 14:29:37,553 - __main__ - INFO - [598412835] Получен callback: page_next
+2025-11-09 14:32:38,686 - __main__ - INFO - [598412835] Получен callback: cat_Орел_3
+2025-11-09 14:32:49,092 - __main__ - INFO - [598412835] Получен callback: newsearch
+2025-11-09 14:33:05,496 - __main__ - INFO - [598412835] Получен callback: cat_Орел_3
+2025-11-09 14:34:22,447 - TeleBot - ERROR - Infinity polling: polling exited
+2025-11-09 14:34:22,447 - TeleBot - ERROR - Break infinity polling
+2025-11-09 14:34:27,038 - llm_agent - INFO - Клиент GigaChat успешно инициализирован с моделью GigaChat-Max.
+2025-11-09 14:34:27,038 - __main__ - INFO - Загрузка данных по городам...
+2025-11-09 14:34:27,429 - __main__ - INFO - Успешно загружено 304 предложений для города Орел.
+2025-11-09 14:34:27,429 - __main__ - WARNING - Файл city\Белгород.xlsx не найден. Пропускаем город Белгород.
+2025-11-09 14:34:27,814 - __main__ - INFO - Успешно загружено 316 предложений для города Воронеж.
+2025-11-09 14:34:28,035 - __main__ - INFO - Успешно загружено 257 предложений для города Курск.
+2025-11-09 14:34:28,375 - __main__ - INFO - Успешно загружено 282 предложений для города Липецк.
+2025-11-09 14:34:28,607 - __main__ - INFO - Успешно загружено 157 предложений для города Луганск.
+2025-11-09 14:34:28,607 - __main__ - INFO - Бот запускается...
+2025-11-09 14:34:42,176 - __main__ - INFO - [598412835] Получен callback: city_select_Воронеж
+2025-11-09 14:34:51,257 - llm_agent - INFO - Отправляем запрос к GigaChat (попытка 1/3)
+2025-11-09 14:34:54,000 - llm_agent - INFO - Получен сырой ответ от GigaChat: {"city": null}
+2025-11-09 14:34:54,000 - llm_agent - INFO - Отправляем запрос к GigaChat (попытка 1/3)
+2025-11-09 14:34:55,039 - llm_agent - INFO - Получен сырой ответ от GigaChat: {"intent": "find_max_discount", "entities": {"category": "Все для дома (хозтовары, инструмент, ремонт, строительство)", "shop_name": null, "address_keyword": null}}
+2025-11-09 14:34:55,040 - __main__ - INFO - [598412835] User: 'максимальная скидка в категории все для дома' -> Intent: find_max_discount, Entities: {'category': 'Все для дома (хозтовары, инструмент, ремонт, строительство)', 'shop_name': None, 'address_keyword': None}
+2025-11-09 14:35:13,628 - llm_agent - INFO - Отправляем запрос к GigaChat (попытка 1/3)
+2025-11-09 14:35:16,721 - llm_agent - INFO - Получен сырой ответ от GigaChat: {"city": null}
+2025-11-09 14:35:16,721 - llm_agent - INFO - Отправляем запрос к GigaChat (попытка 1/3)
+2025-11-09 14:35:18,077 - llm_agent - INFO - Получен сырой ответ от GigaChat: {"intent": "find_max_discount", "entities": {"category": "Цветы", "shop_name": null, "address_keyword": null}}
+2025-11-09 14:35:18,077 - __main__ - INFO - [598412835] User: 'максимальная скидка в категории цветы' -> Intent: find_max_discount, Entities: {'category': 'Цветы', 'shop_name': None, 'address_keyword': None}
+2025-11-09 14:37:07,130 - llm_agent - INFO - Отправляем запрос к GigaChat (попытка 1/3)
+2025-11-09 14:37:07,947 - llm_agent - INFO - Получен сырой ответ от GigaChat: {"city": "Орел"}
+2025-11-09 14:37:10,207 - __main__ - INFO - [598412835] Получен callback: city_switch_Орел
+2025-11-09 14:37:10,548 - __main__ - INFO - City switched. Executing pending query: максимальная скидка в категории все для дома в городе орел
+2025-11-09 14:37:10,671 - llm_agent - INFO - Отправляем запрос к GigaChat (попытка 1/3)
+2025-11-09 14:37:11,045 - llm_agent - INFO - Получен сырой ответ от GigaChat: {"city": "Орел"}
+2025-11-09 14:37:11,046 - llm_agent - INFO - Отправляем запрос к GigaChat (попытка 1/3)
+2025-11-09 14:37:11,804 - llm_agent - INFO - Получен сырой ответ от GigaChat: {"intent": "find_max_discount", "entities": {"category": "Все для дома", "shop_name": null}}
+2025-11-09 14:37:11,805 - __main__ - INFO - [598412835] User: 'максимальная скидка в категории все для дома в городе орел' -> Intent: find_max_discount, Entities: {'category': 'Все для дома', 'shop_name': None}
+2025-11-09 14:38:57,187 - TeleBot - ERROR - Infinity polling: polling exited
+2025-11-09 14:38:57,187 - TeleBot - ERROR - Break infinity polling
+2025-11-09 14:39:00,457 - llm_agent - INFO - Клиент GigaChat успешно инициализирован с моделью GigaChat-Max.
+2025-11-09 14:39:00,458 - __main__ - INFO - Загрузка данных по городам...
+2025-11-09 14:39:00,886 - __main__ - INFO - Успешно загружено 304 предложений для города Орел.
+2025-11-09 14:39:00,887 - __main__ - WARNING - Файл city\Белгород.xlsx не найден. Пропускаем город Белгород.
+2025-11-09 14:39:01,253 - __main__ - INFO - Успешно загружено 316 предложений для города Воронеж.
+2025-11-09 14:39:01,554 - __main__ - INFO - Успешно загружено 257 предложений для города Курск.
+2025-11-09 14:39:01,840 - __main__ - INFO - Успешно загружено 282 предложений для города Липецк.
+2025-11-09 14:39:02,049 - __main__ - INFO - Успешно загружено 157 предложений для города Луганск.
+2025-11-09 14:39:02,049 - __main__ - INFO - Бот запускается...
+2025-11-09 14:39:17,956 - llm_agent - INFO - Отправляем запрос к GigaChat (попытка 1/3)
+2025-11-09 14:39:19,954 - llm_agent - INFO - Получен сырой ответ от GigaChat: {"city": null}
+2025-11-09 14:39:19,955 - llm_agent - INFO - Отправляем запрос к GigaChat (попытка 1/3)
+2025-11-09 14:39:20,859 - llm_agent - INFO - Получен сырой ответ от GigaChat: {"intent": "search_list", "entities": {"category": "Рестораны, кафе, доставка еды", "shop_name": null, "address_keyword": null}}
+2025-11-09 14:39:24,660 - __main__ - INFO - [598412835] Получен callback: city_select_Орел
+2025-11-09 14:39:34,506 - llm_agent - INFO - Отправляем запрос к GigaChat (попытка 1/3)
+2025-11-09 14:39:35,494 - llm_agent - INFO - Получен сырой ответ от GigaChat: {"city": null}
+2025-11-09 14:39:35,494 - llm_agent - INFO - Отправляем запрос к GigaChat (попытка 1/3)
+2025-11-09 14:39:36,438 - llm_agent - INFO - Получен сырой ответ от GigaChat: {"intent": "search_list", "entities": {"category": "Рестораны, кафе, доставка еды", "shop_name": null, "address_keyword": null}}
+2025-11-09 14:39:36,438 - __main__ - INFO - [598412835] User: 'где поесть со скидкой ?' -> Intent: search_list, Entities: {'category': 'Рестораны, кафе, доставка еды', 'shop_name': None, 'address_keyword': None}
+2025-11-09 14:39:36,438 - __main__ - INFO - [598412835] Выполняется поиск по категории: 'Рестораны, кафе, доставка еды' и/или адресу: 'None'
+2025-11-09 14:47:47,062 - __main__ - INFO - [598412835] Получен callback: city_select_Воронеж
+2025-11-09 14:51:37,852 - TeleBot - ERROR - Infinity polling: polling exited
+2025-11-09 14:51:37,853 - TeleBot - ERROR - Break infinity polling
+2025-11-09 14:51:41,702 - llm_agent - INFO - Клиент GigaChat успешно инициализирован с моделью GigaChat-Max.
+2025-11-09 14:51:41,703 - __main__ - INFO - Загрузка данных по городам...
+2025-11-09 14:51:42,107 - __main__ - INFO - Успешно загружено 304 предложений для города Орел.
+2025-11-09 14:51:42,107 - __main__ - WARNING - Файл city\Белгород.xlsx не найден. Пропускаем город Белгород.
+2025-11-09 14:51:42,435 - __main__ - INFO - Успешно загружено 316 предложений для города Воронеж.
+2025-11-09 14:51:42,742 - __main__ - INFO - Успешно загружено 257 предложений для города Курск.
+2025-11-09 14:51:43,041 - __main__ - INFO - Успешно загружено 282 предложений для города Липецк.
+2025-11-09 14:51:43,222 - __main__ - INFO - Успешно загружено 157 предложений для города Луганск.
+2025-11-09 14:51:43,222 - __main__ - INFO - Бот запускается...
+2025-11-09 14:51:51,262 - llm_agent - INFO - Отправляем запрос к GigaChat (попытка 1/3)
+2025-11-09 14:51:54,636 - llm_agent - INFO - Получен сырой ответ от GigaChat: {"city": null}
+2025-11-09 14:51:54,636 - llm_agent - INFO - Отправляем запрос к GigaChat (попытка 1/3)
+2025-11-09 14:51:55,555 - llm_agent - INFO - Получен сырой ответ от GigaChat: {"intent": "search_list", "entities": {"category": "Рестораны, кафе и доставка еды", "shop_name": null, "address_keyword": null}}
+2025-11-09 14:51:58,593 - __main__ - INFO - [598412835] Получен callback: city_select_Орел
+2025-11-09 14:52:05,646 - llm_agent - INFO - Отправляем запрос к GigaChat (попытка 1/3)
+2025-11-09 14:52:07,799 - llm_agent - INFO - Получен сырой ответ от GigaChat: {"city": null}
+2025-11-09 14:52:07,800 - llm_agent - INFO - Отправляем запрос к GigaChat (попытка 1/3)
+2025-11-09 14:52:08,990 - llm_agent - INFO - Получен сырой ответ от GigaChat: {"intent": "search_list", "entities": {"category": "Рестораны, кафе и доставка еды", "shop_name": null, "address_keyword": null}}
+2025-11-09 14:52:08,991 - __main__ - INFO - [598412835] User: 'где поесть со скидкой ?' -> Intent: search_list, Entities: {'category': 'Рестораны, кафе и доставка еды', 'shop_name': None, 'address_keyword': None}
+2025-11-09 14:52:08,991 - __main__ - INFO - [598412835] Выполняется поиск по категории: 'Рестораны, кафе и доставка еды' и/или адресу: 'None'
+2025-11-09 14:52:24,174 - llm_agent - INFO - Отправляем запрос к GigaChat (попытка 1/3)
+2025-11-09 14:52:24,875 - langchain_gigachat.chat_models.gigachat - WARNING - Giga generation stopped with reason: blacklist
+2025-11-09 14:52:24,875 - llm_agent - INFO - Получен сырой ответ от GigaChat: Как и любая языковая модель, GigaChat не обладает собственным мнением и не транслирует мнение своих разработчиков. Ответ сгенерирован нейросетевой моделью, обученной на открытых данных, в которых может содержаться неточная или ошибочная информация. Во избежание неправильного толкования, разговоры на некоторые темы временно ограничены.
+2025-11-09 14:52:24,875 - llm_agent - ERROR - Ошибка декодирования JSON: Expecting value: line 1 column 1 (char 0). Ответ: Как и любая языковая модель, GigaChat не обладает собственным мнением и не транслирует мнение своих разработчиков. Ответ сгенерирован нейросетевой моделью, обученной на открытых данных, в которых может содержаться неточная или ошибочная информация. Во избежание неправильного толкования, разговоры на некоторые темы временно ограничены.
+2025-11-09 14:52:24,876 - llm_agent - INFO - Отправляем запрос к GigaChat (попытка 1/3)
+2025-11-09 14:52:25,132 - langchain_gigachat.chat_models.gigachat - WARNING - Giga generation stopped with reason: blacklist
+2025-11-09 14:52:25,132 - llm_agent - INFO - Получен сырой ответ от GigaChat: К сожалению, иногда генеративные языковые модели могут создавать некорректные ответы, основанные на открытых источниках. Во избежание неправильного толкования, ответы на вопросы, связанные с чувствительными темами, временно ограничены. Благодарим за понимание.
+2025-11-09 14:52:25,133 - llm_agent - ERROR - Ошибка декодирования JSON: Expecting value: line 1 column 1 (char 0). Ответ: К сожалению, иногда генеративные языковые модели могут создавать некорректные ответы, основанные на открытых источниках. Во избежание неправильного толкования, ответы на вопросы, связанные с чувствительными темами, временно ограничены. Благодарим за понимание.
+2025-11-09 14:52:25,133 - __main__ - INFO - [598412835] User: 'где поесть со скидкой  в  луганске?' -> Intent: parsing_error, Entities: {}
+2025-11-09 14:52:46,699 - llm_agent - INFO - Отправляем запрос к GigaChat (попытка 1/3)
+2025-11-09 14:52:47,547 - llm_agent - INFO - Получен сырой ответ от GigaChat: {"city": null}
+2025-11-09 14:52:47,548 - llm_agent - INFO - Отправляем запрос к GigaChat (попытка 1/3)
+2025-11-09 14:52:48,558 - llm_agent - INFO - Получен сырой ответ от GigaChat: {"intent": "search_list", "entities": {"category": "Рестораны, кафе и доставка еды", "shop_name": null, "address_keyword": null}}
+2025-11-09 14:52:48,559 - __main__ - INFO - [598412835] User: 'где поесть со скидкой  в  тамбове?' -> Intent: search_list, Entities: {'category': 'Рестораны, кафе и доставка еды', 'shop_name': None, 'address_keyword': None}
+2025-11-09 14:52:48,559 - __main__ - INFO - [598412835] Выполняется поиск по категории: 'Рестораны, кафе и доставка еды' и/или адресу: 'None'
+2025-11-09 14:53:43,169 - __main__ - INFO - [598412835] Получен callback: city_confirm_Орел
+2025-11-09 14:53:58,022 - llm_agent - INFO - Отправляем запрос к GigaChat (попытка 1/3)
+2025-11-09 14:54:00,116 - llm_agent - INFO - Получен сырой ответ от GigaChat: {"city": "Воронеж"}
+2025-11-09 14:54:04,410 - __main__ - INFO - [598412835] Получен callback: city_switch_Воронеж
+2025-11-09 14:54:04,774 - __main__ - INFO - City switched. Executing pending query: найди скидки для катгории цветы в воронеже
+2025-11-09 14:54:04,933 - llm_agent - INFO - Отправляем запрос к GigaChat (попытка 1/3)
+2025-11-09 14:54:05,323 - llm_agent - INFO - Получен сырой ответ от GigaChat: {"city": "Воронеж"}
+2025-11-09 14:54:05,324 - llm_agent - INFO - Отправляем запрос к GigaChat (попытка 1/3)
+2025-11-09 14:54:06,121 - llm_agent - INFO - Получен сырой ответ от GigaChat: {"intent": "search_list", "entities": {"category": "Цветы", "shop_name": null, "address_keyword": null}}
+2025-11-09 14:54:06,121 - __main__ - INFO - [598412835] User: 'найди скидки для катгории цветы в воронеже' -> Intent: search_list, Entities: {'category': 'Цветы', 'shop_name': None, 'address_keyword': None}
+2025-11-09 14:54:06,121 - __main__ - INFO - [598412835] Выполняется поиск по категории: 'Цветы' и/или адресу: 'None'
+2025-11-09 15:01:50,184 - TeleBot - ERROR - Infinity polling: polling exited
+2025-11-09 15:01:50,185 - TeleBot - ERROR - Break infinity polling
+2025-11-09 15:01:54,596 - llm_agent - INFO - Клиент GigaChat успешно инициализирован с моделью GigaChat-Max.
+2025-11-09 15:01:54,597 - __main__ - INFO - Загрузка данных по городам...
+2025-11-09 15:01:55,008 - __main__ - INFO - Успешно загружено 304 предложений для города Орел.
+2025-11-09 15:01:55,009 - __main__ - WARNING - Файл city\Белгород.xlsx не найден. Пропускаем город Белгород.
+2025-11-09 15:01:55,326 - __main__ - INFO - Успешно загружено 316 предложений для города Воронеж.
+2025-11-09 15:01:55,612 - __main__ - INFO - Успешно загружено 257 предложений для города Курск.
+2025-11-09 15:01:55,909 - __main__ - INFO - Успешно загружено 282 предложений для города Липецк.
+2025-11-09 15:01:56,099 - __main__ - INFO - Успешно загружено 157 предложений для города Луганск.
+2025-11-09 15:01:56,280 - __main__ - ERROR - Ошибка при обработке файла city\Тамбов.xlsx
+Traceback (most recent call last):
+  File "C:\Users\user\Desktop\OREL\orel_prof_llm\main.py", line 635, in load_data_for_city
+    df.dropna(subset=[COLUMN_MAPPINGS["category"][0]], inplace=True)
+    ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\pandas\core\frame.py", line 6677, in dropna
+    raise KeyError(np.array(subset)[check].tolist())
+KeyError: ['Категория']
+2025-11-09 15:01:56,286 - __main__ - INFO - Бот запускается...
+2025-11-09 15:02:23,710 - llm_agent - INFO - Отправляем запрос к GigaChat (попытка 1/3)
+2025-11-09 15:02:26,378 - llm_agent - INFO - Получен сырой ответ от GigaChat: {"city": null}
+2025-11-09 15:02:26,379 - llm_agent - INFO - Отправляем запрос к GigaChat (попытка 1/3)
+2025-11-09 15:02:27,850 - llm_agent - INFO - Получен сырой ответ от GigaChat: {"intent": "search_list", "entities": {"category": "Рестораны, кафе и доставка еды", "shop_name": null, "address_keyword": null}}
+2025-11-09 15:02:30,778 - __main__ - INFO - [598412835] Получен callback: city_select_Орел
+2025-11-09 15:02:32,388 - llm_agent - INFO - Отправляем запрос к GigaChat (попытка 1/3)
+2025-11-09 15:02:32,728 - llm_agent - INFO - Получен сырой ответ от GigaChat: {"city": null}
+2025-11-09 15:02:32,729 - llm_agent - INFO - Отправляем запрос к GigaChat (попытка 1/3)
+2025-11-09 15:02:33,768 - llm_agent - INFO - Получен сырой ответ от GigaChat: {"intent": "search_list", "entities": {"category": "Рестораны, кафе и доставка еды", "shop_name": null, "address_keyword": null}}
+2025-11-09 15:02:33,769 - __main__ - INFO - [598412835] User: 'где поесть со скидкой' -> Intent: search_list, Entities: {'category': 'Рестораны, кафе и доставка еды', 'shop_name': None, 'address_keyword': None}
+2025-11-09 15:02:33,769 - __main__ - INFO - [598412835] Выполняется поиск по категории: 'Рестораны, кафе и доставка еды' и/или адресу: 'None'
+2025-11-09 15:02:47,319 - llm_agent - INFO - Отправляем запрос к GigaChat (попытка 1/3)
+2025-11-09 15:02:48,680 - llm_agent - INFO - Получен сырой ответ от GigaChat: {"city": "Тамбов"}
+2025-11-09 15:02:50,859 - __main__ - INFO - [598412835] Получен callback: city_switch_Тамбов
+2025-11-09 15:02:51,770 - __main__ - INFO - City switched. Executing pending query: где поесть со скидкой в тамбове
+2025-11-09 15:02:51,940 - llm_agent - INFO - Отправляем запрос к GigaChat (попытка 1/3)
+2025-11-09 15:02:52,391 - llm_agent - INFO - Получен сырой ответ от GigaChat: {"city": "Тамбов"}
+2025-11-09 15:02:52,391 - llm_agent - INFO - Отправляем запрос к GigaChat (попытка 1/3)
+2025-11-09 15:02:53,827 - llm_agent - INFO - Получен сырой ответ от GigaChat: {"intent": "search_list", "entities": {"category": "Рестораны, кафе и доставка еды", "shop_name": null, "address_keyword": null}}
+2025-11-09 15:02:53,827 - __main__ - INFO - [598412835] User: 'где поесть со скидкой в тамбове' -> Intent: search_list, Entities: {'category': 'Рестораны, кафе и доставка еды', 'shop_name': None, 'address_keyword': None}
+2025-11-09 15:02:53,827 - __main__ - ERROR - [598412835] Ошибка в callback_handler для data='city_switch_Тамбов'
+Traceback (most recent call last):
+  File "C:\Users\user\Desktop\OREL\orel_prof_llm\main.py", line 1212, in callback_handler
+    handle_natural_language_query(fake_message)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^
+  File "C:\Users\user\Desktop\OREL\orel_prof_llm\main.py", line 865, in handle_natural_language_query
+    process_search(user_id, entities)
+    ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\user\Desktop\OREL\orel_prof_llm\main.py", line 922, in process_search
+    all_proposals_in_city = all_data[city]["proposals"]
+                            ~~~~~~~~^^^^^^
+KeyError: 'Тамбов'
+2025-11-09 15:03:34,427 - llm_agent - INFO - Отправляем запрос к GigaChat (попытка 1/3)
+2025-11-09 15:03:35,606 - llm_agent - INFO - Получен сырой ответ от GigaChat: {"city": "Курск"}
+2025-11-09 15:03:37,213 - __main__ - INFO - [598412835] Получен callback: city_switch_Курск
+2025-11-09 15:03:37,814 - __main__ - INFO - City switched. Executing pending query: где поесть со скидкой в курске
+2025-11-09 15:03:37,891 - llm_agent - INFO - Отправляем запрос к GigaChat (попытка 1/3)
+2025-11-09 15:03:38,264 - llm_agent - INFO - Получен сырой ответ от GigaChat: {"city": "Курск"}
+2025-11-09 15:03:38,265 - llm_agent - INFO - Отправляем запрос к GigaChat (попытка 1/3)
+2025-11-09 15:03:39,367 - llm_agent - INFO - Получен сырой ответ от GigaChat: {"intent": "search_list", "entities": {"category": "Рестораны, кафе, доставка еды", "shop_name": null, "address_keyword": null}}
+2025-11-09 15:03:39,367 - __main__ - INFO - [598412835] User: 'где поесть со скидкой в курске' -> Intent: search_list, Entities: {'category': 'Рестораны, кафе, доставка еды', 'shop_name': None, 'address_keyword': None}
+2025-11-09 15:03:39,368 - __main__ - INFO - [598412835] Выполняется поиск по категории: 'Рестораны, кафе, доставка еды' и/или адресу: 'None'
+2025-11-09 15:07:59,065 - llm_agent - INFO - Отправляем запрос к GigaChat (попытка 1/3)
+2025-11-09 15:08:00,234 - llm_agent - INFO - Получен сырой ответ от GigaChat: {"city": "Воронеж"}
+2025-11-09 15:08:01,470 - __main__ - INFO - [598412835] Получен callback: city_switch_Воронеж
+2025-11-09 15:08:02,348 - __main__ - INFO - City switched. Executing pending query: где поесть со скидкой в воронеже
+2025-11-09 15:08:02,451 - llm_agent - INFO - Отправляем запрос к GigaChat (попытка 1/3)
+2025-11-09 15:08:02,842 - llm_agent - INFO - Получен сырой ответ от GigaChat: {"city": "Воронеж"}
+2025-11-09 15:08:02,842 - llm_agent - INFO - Отправляем запрос к GigaChat (попытка 1/3)
+2025-11-09 15:08:04,252 - llm_agent - INFO - Получен сырой ответ от GigaChat: {"intent": "search_list", "entities": {"category": "Рестораны, кафе, доставка еды", "shop_name": null, "address_keyword": null}}
+2025-11-09 15:08:04,252 - __main__ - INFO - [598412835] User: 'где поесть со скидкой в воронеже' -> Intent: search_list, Entities: {'category': 'Рестораны, кафе, доставка еды', 'shop_name': None, 'address_keyword': None}
+2025-11-09 15:08:04,253 - __main__ - INFO - [598412835] Выполняется поиск по категории: 'Рестораны, кафе, доставка еды' и/или адресу: 'None'
+2025-11-09 15:11:41,082 - TeleBot - ERROR - Infinity polling: polling exited
+2025-11-09 15:11:41,083 - TeleBot - ERROR - Break infinity polling
+2025-11-09 15:11:44,751 - llm_agent - INFO - Клиент GigaChat успешно инициализирован с моделью GigaChat-Max.
+2025-11-09 15:11:44,752 - __main__ - INFO - Загрузка данных по городам...
+2025-11-09 15:11:45,117 - __main__ - INFO - Успешно загружено 304 предложений для города Орел.
+2025-11-09 15:11:45,117 - __main__ - WARNING - Файл city\Белгород.xlsx не найден. Пропускаем город Белгород.
+2025-11-09 15:11:45,497 - __main__ - INFO - Успешно загружено 316 предложений для города Воронеж.
+2025-11-09 15:11:45,841 - __main__ - INFO - Успешно загружено 257 предложений для города Курск.
+2025-11-09 15:11:46,133 - __main__ - INFO - Успешно загружено 282 предложений для города Липецк.
+2025-11-09 15:11:46,298 - __main__ - INFO - Успешно загружено 157 предложений для города Луганск.
+2025-11-09 15:11:46,502 - __main__ - ERROR - Ошибка при обработке файла city\Тамбов.xlsx
+Traceback (most recent call last):
+  File "C:\Users\user\Desktop\OREL\orel_prof_llm\main.py", line 635, in load_data_for_city
+    df.dropna(subset=[COLUMN_MAPPINGS["category"][0]], inplace=True)
+    ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\pandas\core\frame.py", line 6677, in dropna
+    raise KeyError(np.array(subset)[check].tolist())
+KeyError: ['Категория']
+2025-11-09 15:11:46,509 - __main__ - INFO - Бот запускается...
+2025-11-09 15:13:20,518 - TeleBot - ERROR - Infinity polling: polling exited
+2025-11-09 15:13:20,518 - TeleBot - ERROR - Break infinity polling
+2025-11-09 15:13:24,227 - llm_agent - INFO - Клиент GigaChat успешно инициализирован с моделью GigaChat-Max.
+2025-11-09 15:13:24,227 - __main__ - INFO - Загрузка данных по городам...
+2025-11-09 15:13:24,660 - __main__ - INFO - Успешно загружено 304 предложений для города Орел.
+2025-11-09 15:13:24,661 - __main__ - WARNING - Файл city\Белгород.xlsx не найден. Пропускаем город Белгород.
+2025-11-09 15:13:25,033 - __main__ - INFO - Успешно загружено 316 предложений для города Воронеж.
+2025-11-09 15:13:25,341 - __main__ - INFO - Успешно загружено 257 предложений для города Курск.
+2025-11-09 15:13:25,630 - __main__ - INFO - Успешно загружено 282 предложений для города Липецк.
+2025-11-09 15:13:25,809 - __main__ - INFO - Успешно загружено 157 предложений для города Луганск.
+2025-11-09 15:13:26,009 - __main__ - INFO - Бот запускается...
+2025-11-09 15:14:33,745 - __main__ - INFO - [598412835] Получен callback: city_select_Воронеж
+2025-11-09 15:14:36,490 - __main__ - INFO - [598412835] Получен callback: cat_Воронеж_20
+2025-11-09 15:14:40,206 - __main__ - INFO - [598412835] Получен callback: cat_Воронеж_16
+2025-11-09 15:14:45,461 - __main__ - INFO - [598412835] Получен callback: cat_Воронеж_12
+2025-11-09 15:16:26,379 - TeleBot - ERROR - Infinity polling: polling exited
+2025-11-09 15:16:26,380 - TeleBot - ERROR - Break infinity polling
+2025-11-09 15:16:30,065 - llm_agent - INFO - Клиент GigaChat успешно инициализирован с моделью GigaChat-Max.
+2025-11-09 15:16:30,065 - __main__ - INFO - Загрузка данных по городам...
+2025-11-09 15:16:30,452 - __main__ - INFO - Успешно загружено 304 предложений для города Орел.
+2025-11-09 15:16:30,456 - __main__ - WARNING - Файл city\Белгород.xlsx не найден. Пропускаем город Белгород.
+2025-11-09 15:16:30,780 - __main__ - INFO - Успешно загружено 316 предложений для города Воронеж.
+2025-11-09 15:16:31,074 - __main__ - INFO - Успешно загружено 257 предложений для города Курск.
+2025-11-09 15:16:31,334 - __main__ - INFO - Успешно загружено 282 предложений для города Липецк.
+2025-11-09 15:16:31,515 - __main__ - INFO - Успешно загружено 157 предложений для города Луганск.
+2025-11-09 15:16:31,681 - __main__ - ERROR - Ошибка при обработке файла city\Тамбов.xlsx
+Traceback (most recent call last):
+  File "C:\Users\user\Desktop\OREL\orel_prof_llm\main.py", line 635, in load_data_for_city
+    df.dropna(subset=[COLUMN_MAPPINGS["category"][0]], inplace=True)
+    ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\pandas\core\frame.py", line 6677, in dropna
+    raise KeyError(np.array(subset)[check].tolist())
+KeyError: ['Категория']
+2025-11-09 15:16:31,685 - __main__ - INFO - Бот запускается...
+2025-11-09 15:17:07,151 - TeleBot - ERROR - Infinity polling: polling exited
+2025-11-09 15:17:07,152 - TeleBot - ERROR - Break infinity polling
+2025-11-09 15:17:10,463 - llm_agent - INFO - Клиент GigaChat успешно инициализирован с моделью GigaChat-Max.
+2025-11-09 15:17:10,464 - __main__ - INFO - Загрузка данных по городам...
+2025-11-09 15:17:10,904 - __main__ - INFO - Успешно загружено 304 предложений для города Орел.
+2025-11-09 15:17:10,904 - __main__ - WARNING - Файл city\Белгород.xlsx не найден. Пропускаем город Белгород.
+2025-11-09 15:17:11,255 - __main__ - INFO - Успешно загружено 316 предложений для города Воронеж.
+2025-11-09 15:17:11,526 - __main__ - INFO - Успешно загружено 257 предложений для города Курск.
+2025-11-09 15:17:11,788 - __main__ - INFO - Успешно загружено 282 предложений для города Липецк.
+2025-11-09 15:17:11,969 - __main__ - INFO - Успешно загружено 157 предложений для города Луганск.
+2025-11-09 15:17:12,180 - __main__ - ERROR - Ошибка при обработке файла city\Тамбов.xlsx
+Traceback (most recent call last):
+  File "C:\Users\user\Desktop\OREL\orel_prof_llm\main.py", line 635, in load_data_for_city
+    df.dropna(subset=[COLUMN_MAPPINGS["category"][0]], inplace=True)
+    ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\pandas\core\frame.py", line 6677, in dropna
+    raise KeyError(np.array(subset)[check].tolist())
+KeyError: ['Категория']
+2025-11-09 15:17:12,184 - __main__ - INFO - Бот запускается...
+2025-11-09 15:17:51,252 - TeleBot - ERROR - Infinity polling: polling exited
+2025-11-09 15:17:51,253 - TeleBot - ERROR - Break infinity polling
+2025-11-09 15:17:57,984 - llm_agent - INFO - Клиент GigaChat успешно инициализирован с моделью GigaChat-Max.
+2025-11-09 15:17:57,985 - __main__ - INFO - Загрузка данных по городам...
+2025-11-09 15:17:58,325 - __main__ - INFO - Успешно загружено 304 предложений для города Орел.
+2025-11-09 15:17:58,325 - __main__ - WARNING - Файл city\Белгород.xlsx не найден. Пропускаем город Белгород.
+2025-11-09 15:17:58,654 - __main__ - INFO - Успешно загружено 316 предложений для города Воронеж.
+2025-11-09 15:17:58,901 - __main__ - INFO - Успешно загружено 257 предложений для города Курск.
+2025-11-09 15:17:59,165 - __main__ - INFO - Успешно загружено 282 предложений для города Липецк.
+2025-11-09 15:17:59,319 - __main__ - INFO - Успешно загружено 157 предложений для города Луганск.
+2025-11-09 15:17:59,620 - __main__ - INFO - Успешно загружено 251 предложений для города Тамбов.
+2025-11-09 15:17:59,620 - __main__ - INFO - Бот запускается...
+2025-11-09 15:18:28,683 - llm_agent - INFO - Отправляем запрос к GigaChat (попытка 1/3)
+2025-11-09 15:18:31,099 - llm_agent - INFO - Получен сырой ответ от GigaChat: {"city": "Тамбов"}
+2025-11-09 15:18:34,321 - __main__ - INFO - [598412835] Получен callback: city_confirm_Тамбов_and_search
+2025-11-09 15:18:35,312 - llm_agent - INFO - Отправляем запрос к GigaChat (попытка 1/3)
+2025-11-09 15:18:36,198 - llm_agent - INFO - Получен сырой ответ от GigaChat: {"city": "Тамбов"}
+2025-11-09 15:18:36,198 - llm_agent - INFO - Отправляем запрос к GigaChat (попытка 1/3)
+2025-11-09 15:18:37,227 - llm_agent - INFO - Получен сырой ответ от GigaChat: {"intent": "search_list", "entities": {"category": "Рестораны, кафе, доставка еды", "shop_name": null, "address_keyword": null}}
+2025-11-09 15:18:37,227 - __main__ - INFO - [598412835] User: 'где поесть со скидкой в тамбове' -> Intent: search_list, Entities: {'category': 'Рестораны, кафе, доставка еды', 'shop_name': None, 'address_keyword': None}
+2025-11-09 15:18:37,227 - __main__ - INFO - [598412835] Выполняется поиск по категории: 'Рестораны, кафе, доставка еды' и/или адресу: 'None'
+2025-11-09 15:21:27,269 - llm_agent - INFO - Отправляем запрос к GigaChat (попытка 1/3)
+2025-11-09 15:21:29,157 - llm_agent - INFO - Получен сырой ответ от GigaChat: {"city": "Воронеж"}
+2025-11-09 15:21:30,476 - __main__ - INFO - [598412835] Получен callback: city_switch_Воронеж
+2025-11-09 15:21:31,003 - __main__ - INFO - City switched. Executing pending query: есть ли категория цветы в городе воронеж
+2025-11-09 15:21:31,117 - llm_agent - INFO - Отправляем запрос к GigaChat (попытка 1/3)
+2025-11-09 15:21:31,506 - llm_agent - INFO - Получен сырой ответ от GigaChat: {"city": "Воронеж"}
+2025-11-09 15:21:31,507 - llm_agent - INFO - Отправляем запрос к GigaChat (попытка 1/3)
+2025-11-09 15:21:32,617 - llm_agent - INFO - Получен сырой ответ от GigaChat: {"intent": "search_list", "entities": {"category": "Цветы", "shop_name": null, "address_keyword": null}}
+2025-11-09 15:21:32,617 - __main__ - INFO - [598412835] User: 'есть ли категория цветы в городе воронеж' -> Intent: search_list, Entities: {'category': 'Цветы', 'shop_name': None, 'address_keyword': None}
+2025-11-09 15:21:32,617 - __main__ - INFO - [598412835] Выполняется поиск по категории: 'Цветы' и/или адресу: 'None'
+2025-11-09 15:22:11,124 - llm_agent - INFO - Отправляем запрос к GigaChat (попытка 1/3)
+2025-11-09 15:22:11,740 - langchain_gigachat.chat_models.gigachat - WARNING - Giga generation stopped with reason: blacklist
+2025-11-09 15:22:11,741 - llm_agent - INFO - Получен сырой ответ от GigaChat: Генеративные языковые модели не обладают собственным мнением — их ответы являются обобщением информации, находящейся в открытом доступе. Чтобы избежать ошибок и неправильного толкования, разговоры на чувствительные темы могут быть ограничены.
+2025-11-09 15:22:11,741 - llm_agent - ERROR - Ошибка декодирования JSON: Expecting value: line 1 column 1 (char 0). Ответ: Генеративные языковые модели не обладают собственным мнением — их ответы являются обобщением информации, находящейся в открытом доступе. Чтобы избежать ошибок и неправильного толкования, разговоры на чувствительные темы могут быть ограничены.
+2025-11-09 15:22:11,742 - llm_agent - INFO - Отправляем запрос к GigaChat (попытка 1/3)
+2025-11-09 15:22:12,188 - langchain_gigachat.chat_models.gigachat - WARNING - Giga generation stopped with reason: blacklist
+2025-11-09 15:22:12,189 - llm_agent - INFO - Получен сырой ответ от GigaChat: К сожалению, иногда генеративные языковые модели могут создавать некорректные ответы, основанные на открытых источниках. Во избежание неправильного толкования, ответы на вопросы, связанные с чувствительными темами, временно ограничены. Благодарим за понимание.
+2025-11-09 15:22:12,189 - llm_agent - ERROR - Ошибка декодирования JSON: Expecting value: line 1 column 1 (char 0). Ответ: К сожалению, иногда генеративные языковые модели могут создавать некорректные ответы, основанные на открытых источниках. Во избежание неправильного толкования, ответы на вопросы, связанные с чувствительными темами, временно ограничены. Благодарим за понимание.
+2025-11-09 15:22:12,189 - __main__ - INFO - [598412835] User: 'есть ли категория пластмаса в городе луганск' -> Intent: parsing_error, Entities: {}
+2025-11-09 15:22:21,863 - llm_agent - INFO - Отправляем запрос к GigaChat (попытка 1/3)
+2025-11-09 15:22:22,639 - llm_agent - INFO - Получен сырой ответ от GigaChat: {"city": "Курск"}
+2025-11-09 15:22:24,592 - __main__ - INFO - [598412835] Получен callback: city_switch_Курск
+2025-11-09 15:22:24,962 - __main__ - INFO - City switched. Executing pending query: есть ли категория пластмаса в городе курск
+2025-11-09 15:22:25,099 - llm_agent - INFO - Отправляем запрос к GigaChat (попытка 1/3)
+2025-11-09 15:22:25,455 - llm_agent - INFO - Получен сырой ответ от GigaChat: {"city": "Курск"}
+2025-11-09 15:22:25,456 - llm_agent - INFO - Отправляем запрос к GigaChat (попытка 1/3)
+2025-11-09 15:22:25,953 - llm_agent - INFO - Получен сырой ответ от GigaChat: {"intent": "list_categories", "entities": {}}
+2025-11-09 15:22:25,953 - __main__ - INFO - [598412835] User: 'есть ли категория пластмаса в городе курск' -> Intent: list_categories, Entities: {}
+2025-11-09 15:26:10,855 - llm_agent - INFO - Отправляем запрос к GigaChat (попытка 1/3)
+2025-11-09 15:26:12,590 - llm_agent - INFO - Получен сырой ответ от GigaChat: {"city": null}
+2025-11-09 15:26:12,591 - llm_agent - INFO - Отправляем запрос к GigaChat (попытка 1/3)
+2025-11-09 15:26:13,550 - llm_agent - INFO - Получен сырой ответ от GigaChat: {"intent": "search_list", "entities": {"category": "Одежда, обувь, сумки и аксессуары", "shop_name": null, "address_keyword": null}}
+2025-11-09 15:26:13,550 - __main__ - INFO - [598412835] User: 'гду купить обувь со скидкой' -> Intent: search_list, Entities: {'category': 'Одежда, обувь, сумки и аксессуары', 'shop_name': None, 'address_keyword': None}
+2025-11-09 15:26:13,550 - __main__ - INFO - [598412835] Выполняется поиск по категории: 'Одежда, обувь, сумки и аксессуары' и/или адресу: 'None'
+2025-11-09 15:39:57,358 - TeleBot - ERROR - Infinity polling: polling exited
+2025-11-09 15:39:57,360 - TeleBot - ERROR - Break infinity polling
+2025-11-09 15:40:03,923 - llm_agent - INFO - Клиент GigaChat успешно инициализирован с моделью GigaChat-Max.
+2025-11-09 15:40:03,923 - __main__ - INFO - Загрузка данных по городам...
+2025-11-09 15:40:04,587 - __main__ - INFO - Успешно загружено 304 предложений для города Орел.
+2025-11-09 15:40:04,588 - __main__ - WARNING - Файл city\Белгород.xlsx не найден. Пропускаем город Белгород.
+2025-11-09 15:40:05,135 - __main__ - INFO - Успешно загружено 316 предложений для города Воронеж.
+2025-11-09 15:40:05,583 - __main__ - INFO - Успешно загружено 257 предложений для города Курск.
+2025-11-09 15:40:06,041 - __main__ - INFO - Успешно загружено 282 предложений для города Липецк.
+2025-11-09 15:40:06,324 - __main__ - INFO - Успешно загружено 157 предложений для города Луганск.
+2025-11-09 15:40:06,813 - __main__ - INFO - Успешно загружено 251 предложений для города Тамбов.
+2025-11-09 15:40:06,814 - __main__ - INFO - Бот запускается...
+2025-11-09 15:40:34,294 - llm_agent - INFO - Отправляем запрос к GigaChat (попытка 1/3)
+2025-11-09 15:40:36,581 - llm_agent - INFO - Получен сырой ответ от GigaChat: {"city": null}
+2025-11-09 15:40:36,581 - llm_agent - INFO - Отправляем запрос к GigaChat (попытка 1/3)
+2025-11-09 15:40:37,196 - llm_agent - INFO - Получен сырой ответ от GigaChat: {"intent": "search_list", "entities": {"discount_percentage": 30}}
+2025-11-09 15:40:42,819 - __main__ - INFO - [598412835] Получен callback: city_select_Воронеж
+2025-11-09 15:40:43,374 - llm_agent - INFO - Отправляем запрос к GigaChat (попытка 1/3)
+2025-11-09 15:40:44,174 - llm_agent - INFO - Получен сырой ответ от GigaChat: {"city": null}
+2025-11-09 15:40:44,174 - llm_agent - INFO - Отправляем запрос к GigaChat (попытка 1/3)
+2025-11-09 15:40:44,847 - llm_agent - INFO - Получен сырой ответ от GigaChat: {"intent": "search_list", "entities": {"discount_rate": 30}}
+2025-11-09 15:40:44,847 - __main__ - INFO - [598412835] User: 'дай скидку где 30%' -> Intent: search_list, Entities: {'discount_rate': 30}
+2025-11-09 15:40:44,848 - __main__ - INFO - [598412835] Выполняется поиск по категории: 'None' и/или адресу: 'None'
+2025-11-09 15:41:46,993 - llm_agent - INFO - Отправляем запрос к GigaChat (попытка 1/3)
+2025-11-09 15:41:47,749 - llm_agent - INFO - Получен сырой ответ от GigaChat: {"city": null}
+2025-11-09 15:41:47,749 - llm_agent - INFO - Отправляем запрос к GigaChat (попытка 1/3)
+2025-11-09 15:41:48,357 - llm_agent - INFO - Получен сырой ответ от GigaChat: {"intent": "find_top_discounts", "entities": {"top_n_count": 3}}
+2025-11-09 15:41:48,358 - __main__ - INFO - [598412835] User: 'дай топ 3 скидок' -> Intent: find_top_discounts, Entities: {'top_n_count': 3}
+2025-11-09 15:42:12,323 - llm_agent - INFO - Отправляем запрос к GigaChat (попытка 1/3)
+2025-11-09 15:42:13,414 - llm_agent - INFO - Получен сырой ответ от GigaChat: {"city": null}
+2025-11-09 15:42:13,415 - llm_agent - INFO - Отправляем запрос к GigaChat (попытка 1/3)
+2025-11-09 15:42:14,178 - llm_agent - INFO - Получен сырой ответ от GigaChat: {"intent": "find_top_discounts", "entities": {"top_n_count": 2, "category": "Цветы"}}
+2025-11-09 15:42:14,179 - __main__ - INFO - [598412835] User: 'дай топ 2 скидок в категории цветы' -> Intent: find_top_discounts, Entities: {'top_n_count': 2, 'category': 'Цветы'}
+2025-11-09 15:42:27,075 - __main__ - INFO - [598412835] Получен callback: detail_воронеж_87
+2025-11-09 15:43:00,410 - llm_agent - INFO - Отправляем запрос к GigaChat (попытка 1/3)
+2025-11-09 15:43:01,662 - llm_agent - INFO - Получен сырой ответ от GigaChat: {"city": null}
+2025-11-09 15:43:01,662 - llm_agent - INFO - Отправляем запрос к GigaChat (попытка 1/3)
+2025-11-09 15:43:02,390 - llm_agent - INFO - Получен сырой ответ от GigaChat: {"intent": "search_list", "entities": {"discount_threshold": 30}}
+2025-11-09 15:43:02,390 - __main__ - INFO - [598412835] User: 'где скидки не менее 30 процентов' -> Intent: search_list, Entities: {'discount_threshold': 30}
+2025-11-09 15:43:02,391 - __main__ - INFO - [598412835] Выполняется поиск по категории: 'None' и/или адресу: 'None'
+2025-11-09 15:50:39,487 - TeleBot - ERROR - Infinity polling: polling exited
+2025-11-09 15:50:39,487 - TeleBot - ERROR - Break infinity polling
+2025-11-09 15:51:15,714 - llm_agent - INFO - Клиент GigaChat успешно инициализирован с моделью GigaChat-Max.
+2025-11-09 15:51:15,715 - __main__ - INFO - Загрузка данных по городам...
+2025-11-09 15:51:16,280 - __main__ - INFO - Успешно загружено 304 предложений для города Орел.
+2025-11-09 15:51:16,280 - __main__ - WARNING - Файл city\Белгород.xlsx не найден. Пропускаем город Белгород.
+2025-11-09 15:51:16,822 - __main__ - INFO - Успешно загружено 316 предложений для города Воронеж.
+2025-11-09 15:51:17,265 - __main__ - INFO - Успешно загружено 257 предложений для города Курск.
+2025-11-09 15:51:17,749 - __main__ - INFO - Успешно загружено 282 предложений для города Липецк.
+2025-11-09 15:51:18,041 - __main__ - INFO - Успешно загружено 157 предложений для города Луганск.
+2025-11-09 15:51:18,541 - __main__ - INFO - Успешно загружено 251 предложений для города Тамбов.
+2025-11-09 15:51:18,542 - __main__ - INFO - Бот запускается...
+2025-11-09 15:51:29,160 - llm_agent - INFO - Отправляем запрос к GigaChat (попытка 1/3)
+2025-11-09 15:51:44,906 - llm_agent - ERROR - Ошибка GigaChat (попытка 1): [WinError 10054] Удаленный хост принудительно разорвал существующее подключение
+2025-11-09 15:51:44,906 - llm_agent - INFO - Отправляем запрос к GigaChat (попытка 2/3)
+2025-11-09 15:51:47,374 - llm_agent - INFO - Получен сырой ответ от GigaChat: {"city": null}
+2025-11-09 15:51:47,375 - llm_agent - INFO - Отправляем запрос к GigaChat (попытка 1/3)
+2025-11-09 15:51:48,114 - llm_agent - INFO - Получен сырой ответ от GigaChat: {"intent": "search_list", "entities": {"discount_operator": "min", "discount_value": 30}}
+2025-11-09 15:51:50,266 - llm_agent - INFO - Отправляем запрос к GigaChat (попытка 1/3)
+2025-11-09 15:51:50,868 - llm_agent - INFO - Получен сырой ответ от GigaChat: {"city": null}
+2025-11-09 15:51:50,868 - llm_agent - INFO - Отправляем запрос к GigaChat (попытка 1/3)
+2025-11-09 15:51:51,610 - llm_agent - INFO - Получен сырой ответ от GigaChat: {"intent": "search_list", "entities": {"discount_operator": "min", "discount_value": 30}}
+2025-11-09 15:51:57,888 - __main__ - INFO - [598412835] Получен callback: city_select_Орел
+2025-11-09 15:51:58,506 - llm_agent - INFO - Отправляем запрос к GigaChat (попытка 1/3)
+2025-11-09 15:51:59,576 - llm_agent - INFO - Получен сырой ответ от GigaChat: {"city": null}
+2025-11-09 15:51:59,576 - llm_agent - INFO - Отправляем запрос к GigaChat (попытка 1/3)
+2025-11-09 15:52:00,489 - llm_agent - INFO - Получен сырой ответ от GigaChat: {"intent": "search_list", "entities": {"discount_operator": "min", "discount_value": 30}}
+2025-11-09 15:52:00,489 - __main__ - INFO - [598412835] User: 'где скидки не менее 30 процентов' -> Intent: search_list, Entities: {'discount_operator': 'min', 'discount_value': 30}
+2025-11-09 15:52:00,490 - __main__ - INFO - [598412835] Выполняется поиск по категории: 'None' и/или адресу: 'None'
+2025-11-09 15:53:01,278 - TeleBot - ERROR - Infinity polling: polling exited
+2025-11-09 15:53:01,279 - TeleBot - ERROR - Break infinity polling
+2025-11-09 15:53:06,313 - llm_agent - INFO - Клиент GigaChat успешно инициализирован с моделью GigaChat-Max.
+2025-11-09 15:53:06,314 - __main__ - INFO - Загрузка данных по городам...
+2025-11-09 15:53:06,850 - __main__ - INFO - Успешно загружено 304 предложений для города Орел.
+2025-11-09 15:53:06,851 - __main__ - WARNING - Файл city\Белгород.xlsx не найден. Пропускаем город Белгород.
+2025-11-09 15:53:07,401 - __main__ - INFO - Успешно загружено 316 предложений для города Воронеж.
+2025-11-09 15:53:07,834 - __main__ - INFO - Успешно загружено 257 предложений для города Курск.
+2025-11-09 15:53:08,318 - __main__ - INFO - Успешно загружено 282 предложений для города Липецк.
+2025-11-09 15:53:08,613 - __main__ - INFO - Успешно загружено 157 предложений для города Луганск.
+2025-11-09 15:53:09,099 - __main__ - INFO - Успешно загружено 251 предложений для города Тамбов.
+2025-11-09 15:53:09,099 - __main__ - INFO - Бот запускается...
+2025-11-09 15:53:44,457 - llm_agent - INFO - Отправляем запрос к GigaChat (попытка 1/3)
+2025-11-09 15:53:46,248 - llm_agent - INFO - Получен сырой ответ от GigaChat: {"city": null}
+2025-11-09 15:53:46,249 - llm_agent - INFO - Отправляем запрос к GigaChat (попытка 1/3)
+2025-11-09 15:53:47,072 - llm_agent - INFO - Получен сырой ответ от GigaChat: {"intent": "search_list", "entities": {"discount_operator": "exact", "discount_value": 5}}
+2025-11-09 15:53:50,085 - __main__ - INFO - [598412835] Получен callback: city_select_Воронеж
+2025-11-09 15:53:51,196 - llm_agent - INFO - Отправляем запрос к GigaChat (попытка 1/3)
+2025-11-09 15:53:51,622 - llm_agent - INFO - Получен сырой ответ от GigaChat: {"city": null}
+2025-11-09 15:53:51,623 - llm_agent - INFO - Отправляем запрос к GigaChat (попытка 1/3)
+2025-11-09 15:53:52,331 - llm_agent - INFO - Получен сырой ответ от GigaChat: {"intent": "search_list", "entities": {"discount_operator": "exact", "discount_value": 5}}
+2025-11-09 15:53:52,332 - __main__ - INFO - [598412835] User: 'где скидка 5%?' -> Intent: search_list, Entities: {'discount_operator': 'exact', 'discount_value': 5}
+2025-11-09 15:53:52,332 - __main__ - INFO - [598412835] Выполняется поиск по категории: 'None' и/или адресу: 'None'
+2025-11-09 15:58:05,721 - llm_agent - INFO - Отправляем запрос к GigaChat (попытка 1/3)
+2025-11-09 15:58:07,078 - llm_agent - INFO - Получен сырой ответ от GigaChat: {"city": null}
+2025-11-09 15:58:07,079 - llm_agent - INFO - Отправляем запрос к GigaChat (попытка 1/3)
+2025-11-09 15:58:08,107 - llm_agent - INFO - Получен сырой ответ от GigaChat: {"intent": "search_list", "entities": {"discount_operator": "range", "discount_value": 30, "discount_value2": 40}}
+2025-11-09 15:58:08,108 - __main__ - INFO - [598412835] User: 'где скидка между 30-40%' -> Intent: search_list, Entities: {'discount_operator': 'range', 'discount_value': 30, 'discount_value2': 40}
+2025-11-09 15:58:08,108 - __main__ - INFO - [598412835] Выполняется поиск по категории: 'None' и/или адресу: 'None'
+2025-11-09 15:58:32,894 - llm_agent - INFO - Отправляем запрос к GigaChat (попытка 1/3)
+2025-11-09 15:58:33,923 - llm_agent - INFO - Получен сырой ответ от GigaChat: {"city": null}
+2025-11-09 15:58:33,924 - llm_agent - INFO - Отправляем запрос к GigaChat (попытка 1/3)
+2025-11-09 15:58:34,631 - llm_agent - INFO - Получен сырой ответ от GigaChat: {"intent": "find_top_discounts", "entities": {"top_n_count": 3}}
+2025-11-09 15:58:34,631 - __main__ - INFO - [598412835] User: 'выдай топ 3 предложения' -> Intent: find_top_discounts, Entities: {'top_n_count': 3}
+2025-11-09 15:58:53,884 - llm_agent - INFO - Отправляем запрос к GigaChat (попытка 1/3)
+2025-11-09 15:58:55,441 - llm_agent - INFO - Получен сырой ответ от GigaChat: {"city": null}
+2025-11-09 15:58:55,442 - llm_agent - INFO - Отправляем запрос к GigaChat (попытка 1/3)
+2025-11-09 15:58:56,456 - llm_agent - INFO - Получен сырой ответ от GigaChat: {"intent": "find_top_discounts", "entities": {"top_n_count": 3, "category": "Одежда, обувь, сумки и аксессуары"}}
+2025-11-09 15:58:56,457 - __main__ - INFO - [598412835] User: 'выдай топ 3 предложеняи для покупки обуви' -> Intent: find_top_discounts, Entities: {'top_n_count': 3, 'category': 'Одежда, обувь, сумки и аксессуары'}
+2025-11-09 15:59:19,910 - llm_agent - INFO - Отправляем запрос к GigaChat (попытка 1/3)
+2025-11-09 15:59:20,694 - llm_agent - INFO - Получен сырой ответ от GigaChat: {"city": null}
+2025-11-09 15:59:20,694 - llm_agent - INFO - Отправляем запрос к GigaChat (попытка 1/3)
+2025-11-09 15:59:21,425 - llm_agent - INFO - Получен сырой ответ от GigaChat: {"intent": "search_list", "entities": {"category": "Рестораны, кафе, доставка еды"}}
+2025-11-09 15:59:21,425 - __main__ - INFO - [598412835] User: 'где поесть со скидкой' -> Intent: search_list, Entities: {'category': 'Рестораны, кафе, доставка еды'}
+2025-11-09 15:59:21,425 - __main__ - INFO - [598412835] Выполняется поиск по категории: 'Рестораны, кафе, доставка еды' и/или адресу: 'None'
+2025-11-09 16:05:51,955 - TeleBot - ERROR - Infinity polling exception: HTTPSConnectionPool(host='api.telegram.org', port=443): Read timed out. (read timeout=25)
+2025-11-09 16:05:51,968 - TeleBot - ERROR - Exception traceback:
+Traceback (most recent call last):
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\urllib3\connectionpool.py", line 534, in _make_request
+    response = conn.getresponse()
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\urllib3\connection.py", line 565, in getresponse
+    httplib_response = super().getresponse()
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\http\client.py", line 1428, in getresponse
+    response.begin()
+    ~~~~~~~~~~~~~~^^
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\http\client.py", line 331, in begin
+    version, status, reason = self._read_status()
+                              ~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\http\client.py", line 292, in _read_status
+    line = str(self.fp.readline(_MAXLINE + 1), "iso-8859-1")
+               ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\socket.py", line 719, in readinto
+    return self._sock.recv_into(b)
+           ~~~~~~~~~~~~~~~~~~~~^^^
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\ssl.py", line 1304, in recv_into
+    return self.read(nbytes, buffer)
+           ~~~~~~~~~^^^^^^^^^^^^^^^^
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\ssl.py", line 1138, in read
+    return self._sslobj.read(len, buffer)
+           ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+TimeoutError: The read operation timed out
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\requests\adapters.py", line 667, in send
+    resp = conn.urlopen(
+        method=request.method,
+    ...<9 lines>...
+        chunked=chunked,
+    )
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\urllib3\connectionpool.py", line 841, in urlopen
+    retries = retries.increment(
+        method, url, error=new_e, _pool=self, _stacktrace=sys.exc_info()[2]
+    )
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\urllib3\util\retry.py", line 474, in increment
+    raise reraise(type(error), error, _stacktrace)
+          ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\urllib3\util\util.py", line 39, in reraise
+    raise value
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\urllib3\connectionpool.py", line 787, in urlopen
+    response = self._make_request(
+        conn,
+    ...<10 lines>...
+        **response_kw,
+    )
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\urllib3\connectionpool.py", line 536, in _make_request
+    self._raise_timeout(err=e, url=url, timeout_value=read_timeout)
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\urllib3\connectionpool.py", line 367, in _raise_timeout
+    raise ReadTimeoutError(
+        self, url, f"Read timed out. (read timeout={timeout_value})"
+    ) from err
+urllib3.exceptions.ReadTimeoutError: HTTPSConnectionPool(host='api.telegram.org', port=443): Read timed out. (read timeout=25)
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\telebot\__init__.py", line 1110, in infinity_polling
+    self.polling(non_stop=True, timeout=timeout, long_polling_timeout=long_polling_timeout,
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                 logger_level=logger_level, allowed_updates=allowed_updates, restart_on_change=False,
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                 *args, **kwargs)
+                 ^^^^^^^^^^^^^^^^
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\telebot\__init__.py", line 1198, in polling
+    self.__threaded_polling(non_stop=non_stop, interval=interval, timeout=timeout, long_polling_timeout=long_polling_timeout,
+    ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                            logger_level=logger_level, allowed_updates=allowed_updates)
+                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\telebot\__init__.py", line 1273, in __threaded_polling
+    raise e
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\telebot\__init__.py", line 1234, in __threaded_polling
+    polling_thread.raise_exceptions()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\telebot\util.py", line 111, in raise_exceptions
+    raise self.exception_info
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\telebot\util.py", line 93, in run
+    task(*args, **kwargs)
+    ~~~~^^^^^^^^^^^^^^^^^
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\telebot\__init__.py", line 688, in __retrieve_updates
+    updates = self.get_updates(offset=(self.last_update_id + 1),
+                               allowed_updates=allowed_updates,
+                               timeout=timeout, long_polling_timeout=long_polling_timeout)
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\telebot\__init__.py", line 660, in get_updates
+    json_updates = apihelper.get_updates(
+        self.token, offset=offset, limit=limit, timeout=timeout, allowed_updates=allowed_updates,
+        long_polling_timeout=long_polling_timeout)
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\telebot\apihelper.py", line 332, in get_updates
+    return _make_request(token, method_url, params=payload)
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\telebot\apihelper.py", line 162, in _make_request
+    result = _get_req_session().request(
+        method, request_url, params=params, files=files,
+        timeout=(connect_timeout, read_timeout), proxies=proxy)
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\requests\sessions.py", line 589, in request
+    resp = self.send(prep, **send_kwargs)
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\requests\sessions.py", line 703, in send
+    r = adapter.send(request, **kwargs)
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\requests\adapters.py", line 713, in send
+    raise ReadTimeout(e, request=request)
+requests.exceptions.ReadTimeout: HTTPSConnectionPool(host='api.telegram.org', port=443): Read timed out. (read timeout=25)
+
+2025-11-09 16:07:54,526 - __main__ - INFO - [598412835] Получен callback: newsearch
+2025-11-09 16:26:12,244 - TeleBot - ERROR - Infinity polling: polling exited
+2025-11-09 16:26:12,245 - TeleBot - ERROR - Break infinity polling
+2025-11-09 16:26:23,623 - llm_agent - INFO - Клиент GigaChat успешно инициализирован с моделью GigaChat-Max.
+2025-11-09 16:26:23,624 - __main__ - INFO - Загрузка данных по городам...
+2025-11-09 16:26:24,361 - __main__ - INFO - Успешно загружено 304 предложений для города Орел.
+2025-11-09 16:26:24,362 - __main__ - WARNING - Файл city\Белгород.xlsx не найден. Пропускаем город Белгород.
+2025-11-09 16:26:24,910 - __main__ - INFO - Успешно загружено 316 предложений для города Воронеж.
+2025-11-09 16:26:25,476 - __main__ - INFO - Успешно загружено 257 предложений для города Курск.
+2025-11-09 16:26:25,945 - __main__ - INFO - Успешно загружено 282 предложений для города Липецк.
+2025-11-09 16:26:26,233 - __main__ - INFO - Успешно загружено 157 предложений для города Луганск.
+2025-11-09 16:26:26,751 - __main__ - INFO - Успешно загружено 251 предложений для города Тамбов.
+2025-11-09 16:26:26,752 - __main__ - INFO - Бот запускается...
+2025-11-09 16:27:26,154 - llm_agent - INFO - Отправляем запрос к GigaChat (попытка 1/3)
+2025-11-09 16:27:30,598 - llm_agent - INFO - Получен сырой ответ от GigaChat: {"city": null}
+2025-11-09 16:27:30,598 - llm_agent - INFO - Отправляем запрос к GigaChat (попытка 1/3)
+2025-11-09 16:27:31,694 - llm_agent - INFO - Получен сырой ответ от GigaChat: {"intent": "search_list", "entities": {"category": "Рестораны, кафе и доставка еды"}}
+2025-11-09 16:27:36,075 - __main__ - INFO - [598412835] Получен callback: city_select_Белгород
+2025-11-09 16:27:38,262 - llm_agent - INFO - Отправляем запрос к GigaChat (попытка 1/3)
+2025-11-09 16:27:40,039 - llm_agent - INFO - Получен сырой ответ от GigaChat: {"city": null}
+2025-11-09 16:27:40,039 - llm_agent - INFO - Отправляем запрос к GigaChat (попытка 1/3)
+2025-11-09 16:27:40,987 - llm_agent - INFO - Получен сырой ответ от GigaChat: {"intent": "search_list", "entities": {"category": "Рестораны, кафе и доставка еды"}}
+2025-11-09 16:27:40,988 - __main__ - INFO - [598412835] User: 'где поесть со скидкой' -> Intent: search_list, Entities: {'category': 'Рестораны, кафе и доставка еды'}
+2025-11-09 16:27:40,988 - __main__ - ERROR - [598412835] Ошибка в callback_handler для data='city_select_Белгород'
+Traceback (most recent call last):
+  File "C:\Users\user\Desktop\OREL\orel_prof_llm\main.py", line 799, in callback_handler
+    handle_natural_language_query(fake_message)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^
+  File "C:\Users\user\Desktop\OREL\orel_prof_llm\main.py", line 493, in handle_natural_language_query
+    process_search(user_id, entities)
+    ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\user\Desktop\OREL\orel_prof_llm\main.py", line 556, in process_search
+    all_proposals_in_city = all_data[city]["proposals"]
+                            ~~~~~~~~^^^^^^
+KeyError: 'Белгород'
+2025-11-09 16:29:28,172 - TeleBot - ERROR - Infinity polling: polling exited
+2025-11-09 16:29:28,173 - TeleBot - ERROR - Break infinity polling
+2025-11-09 16:29:33,910 - llm_agent - INFO - Клиент GigaChat успешно инициализирован с моделью GigaChat-Max.
+2025-11-09 16:29:33,911 - __main__ - INFO - Загрузка данных по городам...
+2025-11-09 16:29:34,459 - __main__ - INFO - Успешно загружено 304 предложений для города Орел.
+2025-11-09 16:29:34,459 - __main__ - WARNING - Файл city\Белгород.xlsx не найден. Пропускаем город Белгород.
+2025-11-09 16:29:34,992 - __main__ - INFO - Успешно загружено 316 предложений для города Воронеж.
+2025-11-09 16:29:35,444 - __main__ - INFO - Успешно загружено 257 предложений для города Курск.
+2025-11-09 16:29:35,917 - __main__ - INFO - Успешно загружено 282 предложений для города Липецк.
+2025-11-09 16:29:36,213 - __main__ - INFO - Успешно загружено 157 предложений для города Луганск.
+2025-11-09 16:29:36,718 - __main__ - INFO - Успешно загружено 251 предложений для города Тамбов.
+2025-11-09 16:29:36,719 - __main__ - INFO - Бот запускается...
+2025-11-09 16:29:40,882 - llm_agent - INFO - Отправляем запрос к GigaChat (попытка 1/3)
+2025-11-09 16:29:43,729 - llm_agent - INFO - Получен сырой ответ от GigaChat: {"city": null}
+2025-11-09 16:29:43,730 - llm_agent - INFO - Отправляем запрос к GigaChat (попытка 1/3)
+2025-11-09 16:29:44,741 - __main__ - INFO - [598412835] Получен callback: city_select_Орел
+2025-11-09 16:29:44,890 - llm_agent - INFO - Получен сырой ответ от GigaChat: {"intent": "search_list", "entities": {"category": "Рестораны, кафе и доставка еды"}}
+2025-11-09 16:29:45,945 - llm_agent - INFO - Отправляем запрос к GigaChat (попытка 1/3)
+2025-11-09 16:29:46,287 - llm_agent - INFO - Получен сырой ответ от GigaChat: {"city": null}
+2025-11-09 16:29:46,288 - llm_agent - INFO - Отправляем запрос к GigaChat (попытка 1/3)
+2025-11-09 16:29:47,077 - llm_agent - INFO - Получен сырой ответ от GigaChat: {"intent": "search_list", "entities": {"category": "Рестораны, кафе и доставка еды"}}
+2025-11-09 16:29:47,095 - __main__ - INFO - [598412835] User: 'где поесть со скидкой' -> Intent: search_list, Entities: {'category': 'Рестораны, кафе и доставка еды'}
+2025-11-09 16:29:47,096 - __main__ - INFO - [598412835] Выполняется поиск по категории: 'Рестораны, кафе и доставка еды' и/или адресу: 'None'
+2025-11-09 16:29:57,611 - llm_agent - INFO - Отправляем запрос к GigaChat (попытка 1/3)
+2025-11-09 16:29:58,706 - llm_agent - INFO - Получен сырой ответ от GigaChat: {"city": null}
+2025-11-09 16:29:58,707 - llm_agent - INFO - Отправляем запрос к GigaChat (попытка 1/3)
+2025-11-09 16:29:59,439 - llm_agent - INFO - Получен сырой ответ от GigaChat: {"intent": "find_top_discounts", "entities": {"top_n_count": 4}}
+2025-11-09 16:29:59,440 - __main__ - INFO - [598412835] User: 'вывдеи топ 4 редложения' -> Intent: find_top_discounts, Entities: {'top_n_count': 4}
+2025-11-09 16:30:16,571 - llm_agent - INFO - Отправляем запрос к GigaChat (попытка 1/3)
+2025-11-09 16:30:17,929 - llm_agent - INFO - Получен сырой ответ от GigaChat: {"city": null}
+2025-11-09 16:30:17,929 - llm_agent - INFO - Отправляем запрос к GigaChat (попытка 1/3)
+2025-11-09 16:30:19,014 - llm_agent - INFO - Получен сырой ответ от GigaChat: {"intent": "find_top_discounts", "entities": {"top_n_count": 4, "category": "Цветы"}}
+2025-11-09 16:30:19,014 - __main__ - INFO - [598412835] User: 'вывдеи топ 4 редложения  категории цвветы' -> Intent: find_top_discounts, Entities: {'top_n_count': 4, 'category': 'Цветы'}
+2025-11-09 16:30:35,081 - llm_agent - INFO - Отправляем запрос к GigaChat (попытка 1/3)
+2025-11-09 16:30:36,610 - llm_agent - INFO - Получен сырой ответ от GigaChat: {"city": null}
+2025-11-09 16:30:36,610 - llm_agent - INFO - Отправляем запрос к GigaChat (попытка 1/3)
+2025-11-09 16:30:38,318 - llm_agent - INFO - Получен сырой ответ от GigaChat: {"intent": "search_list", "entities": {"discount_operator": "exact", "discount_value": 10}}
+2025-11-09 16:30:38,318 - __main__ - INFO - [598412835] User: 'выведи скидку где 10%' -> Intent: search_list, Entities: {'discount_operator': 'exact', 'discount_value': 10}
+2025-11-09 16:30:38,319 - __main__ - INFO - [598412835] Выполняется поиск по категории: 'None' и/или адресу: 'None'
+2025-11-09 16:32:01,488 - llm_agent - INFO - Отправляем запрос к GigaChat (попытка 1/3)
+2025-11-09 16:32:02,747 - llm_agent - INFO - Получен сырой ответ от GigaChat: {"city": null}
+2025-11-09 16:32:02,748 - llm_agent - INFO - Отправляем запрос к GigaChat (попытка 1/3)
+2025-11-09 16:32:03,931 - llm_agent - INFO - Получен сырой ответ от GigaChat: {"intent": "travel", "entities": {"city": "Сочи"}}
+2025-11-09 16:32:03,931 - __main__ - INFO - [598412835] User: 'где можно отдохнуть в сочи' -> Intent: travel, Entities: {'city': 'Сочи'}
+2025-11-09 16:32:19,347 - TeleBot - ERROR - Infinity polling: polling exited
+2025-11-09 16:32:19,348 - TeleBot - ERROR - Break infinity polling
+2025-11-09 16:33:55,019 - llm_agent - INFO - Клиент GigaChat успешно инициализирован с моделью GigaChat-Max.
+2025-11-09 16:33:55,020 - __main__ - INFO - Загрузка данных по городам...
+2025-11-09 16:33:55,554 - __main__ - INFO - Успешно загружено 304 предложений для города Орел.
+2025-11-09 16:33:55,555 - __main__ - WARNING - Файл city\Белгород.xlsx не найден. Пропускаем город Белгород.
+2025-11-09 16:33:56,098 - __main__ - INFO - Успешно загружено 316 предложений для города Воронеж.
+2025-11-09 16:33:56,542 - __main__ - INFO - Успешно загружено 257 предложений для города Курск.
+2025-11-09 16:33:57,043 - __main__ - INFO - Успешно загружено 282 предложений для города Липецк.
+2025-11-09 16:33:57,336 - __main__ - INFO - Успешно загружено 157 предложений для города Луганск.
+2025-11-09 16:33:57,816 - __main__ - INFO - Успешно загружено 251 предложений для города Тамбов.
+2025-11-09 16:33:57,816 - __main__ - INFO - Бот запускается...
+2025-11-09 16:34:00,890 - llm_agent - INFO - Отправляем запрос к GigaChat (попытка 1/3)
+2025-11-09 16:34:04,766 - llm_agent - INFO - Получен сырой ответ от GigaChat: {"city": null}
+2025-11-09 16:34:04,766 - llm_agent - INFO - Отправляем запрос к GigaChat (попытка 1/3)
+2025-11-09 16:34:05,420 - llm_agent - INFO - Получен сырой ответ от GigaChat: {"intent": "off_topic"}
+2025-11-09 16:34:16,478 - __main__ - INFO - [598412835] Получен callback: city_select_Липецк
+2025-11-09 16:34:18,515 - llm_agent - INFO - Отправляем запрос к GigaChat (попытка 1/3)
+2025-11-09 16:34:19,906 - llm_agent - INFO - Получен сырой ответ от GigaChat: {"city": null}
+2025-11-09 16:34:19,906 - llm_agent - INFO - Отправляем запрос к GigaChat (попытка 1/3)
+2025-11-09 16:34:20,561 - llm_agent - INFO - Получен сырой ответ от GigaChat: {"intent": "search_list", "entities": {"category": "Агентства недвижимости"}}
+2025-11-09 16:34:20,561 - __main__ - INFO - [598412835] User: 'ищу недвижимость в сочи' -> Intent: search_list, Entities: {'category': 'Агентства недвижимости'}
+2025-11-09 16:34:20,562 - __main__ - INFO - [598412835] Выполняется поиск по категории: 'Агентства недвижимости' и/или адресу: 'None'
+2025-11-09 16:34:20,565 - __main__ - INFO - [598412835] Найдено ровно одно предложение, показываем детали.
+2025-11-09 16:34:49,566 - llm_agent - INFO - Отправляем запрос к GigaChat (попытка 1/3)
+2025-11-09 16:34:51,904 - llm_agent - INFO - Получен сырой ответ от GigaChat: {"city": null}
+2025-11-09 16:34:51,905 - llm_agent - INFO - Отправляем запрос к GigaChat (попытка 1/3)
+2025-11-09 16:34:52,687 - llm_agent - INFO - Получен сырой ответ от GigaChat: {"intent": "off_topic"}
+2025-11-09 16:34:52,687 - __main__ - INFO - [598412835] User: 'ищу где отдохнуть в сочи' -> Intent: off_topic, Entities: {}
+2025-11-09 16:34:59,524 - llm_agent - INFO - Отправляем запрос к GigaChat (попытка 1/3)
+2025-11-09 16:35:00,606 - llm_agent - INFO - Получен сырой ответ от GigaChat: {"city": null}
+2025-11-09 16:35:00,606 - llm_agent - INFO - Отправляем запрос к GigaChat (попытка 1/3)
+2025-11-09 16:35:01,485 - llm_agent - INFO - Получен сырой ответ от GigaChat: {"intent": "search_list", "entities": {"category": "Путешествие и туризм"}}
+2025-11-09 16:35:01,486 - __main__ - INFO - [598412835] User: 'туризм в сочи' -> Intent: search_list, Entities: {'category': 'Путешествие и туризм'}
+2025-11-09 16:35:01,486 - __main__ - INFO - [598412835] Выполняется поиск по категории: 'Путешествие и туризм' и/или адресу: 'None'
+2025-11-09 16:49:58,845 - TeleBot - ERROR - Infinity polling: polling exited
+2025-11-09 16:49:58,846 - TeleBot - ERROR - Break infinity polling
+2025-11-09 16:50:04,586 - llm_agent - INFO - Клиент GigaChat успешно инициализирован с моделью GigaChat-Max.
+2025-11-09 16:50:04,586 - __main__ - INFO - Загрузка данных по городам...
+2025-11-09 16:50:05,109 - __main__ - INFO - Успешно загружено 304 предложений для города Орел.
+2025-11-09 16:50:05,110 - __main__ - WARNING - Файл city\Белгород.xlsx не найден. Пропускаем город Белгород.
+2025-11-09 16:50:05,661 - __main__ - INFO - Успешно загружено 316 предложений для города Воронеж.
+2025-11-09 16:50:06,113 - __main__ - INFO - Успешно загружено 257 предложений для города Курск.
+2025-11-09 16:50:06,603 - __main__ - INFO - Успешно загружено 282 предложений для города Липецк.
+2025-11-09 16:50:06,900 - __main__ - INFO - Успешно загружено 157 предложений для города Луганск.
+2025-11-09 16:50:07,401 - __main__ - INFO - Успешно загружено 251 предложений для города Тамбов.
+2025-11-09 16:50:07,402 - __main__ - INFO - Загрузка глобальных предложений...
+2025-11-09 16:50:07,402 - __main__ - WARNING - Файл глобальных предложений Хочу в гости.xlsx не найден.
+2025-11-09 16:50:07,402 - __main__ - INFO - Бот запускается...
+2025-11-09 16:51:27,566 - TeleBot - ERROR - Infinity polling: polling exited
+2025-11-09 16:51:27,566 - TeleBot - ERROR - Break infinity polling
+2025-11-09 16:51:32,804 - llm_agent - INFO - Клиент GigaChat успешно инициализирован с моделью GigaChat-Max.
+2025-11-09 16:51:32,805 - __main__ - INFO - Загрузка данных по городам...
+2025-11-09 16:51:33,344 - __main__ - INFO - Успешно загружено 304 предложений для города Орел.
+2025-11-09 16:51:33,345 - __main__ - WARNING - Файл city\Белгород.xlsx не найден. Пропускаем город Белгород.
+2025-11-09 16:51:33,882 - __main__ - INFO - Успешно загружено 316 предложений для города Воронеж.
+2025-11-09 16:51:34,324 - __main__ - INFO - Успешно загружено 257 предложений для города Курск.
+2025-11-09 16:51:34,812 - __main__ - INFO - Успешно загружено 282 предложений для города Липецк.
+2025-11-09 16:51:35,088 - __main__ - INFO - Успешно загружено 157 предложений для города Луганск.
+2025-11-09 16:51:35,565 - __main__ - INFO - Успешно загружено 251 предложений для города Тамбов.
+2025-11-09 16:51:35,566 - __main__ - INFO - Загрузка глобальных предложений...
+2025-11-09 16:51:35,666 - __main__ - INFO - Успешно загружено 105 глобальных предложений. Список всех известных городов обновлен.
+2025-11-09 16:51:35,667 - __main__ - INFO - Бот запускается...
+2025-11-09 16:52:14,086 - llm_agent - INFO - Отправляем запрос к GigaChat (попытка 1/3)
+2025-11-09 16:52:21,214 - llm_agent - INFO - Получен сырой ответ от GigaChat: {"city": null}
+2025-11-09 16:52:21,214 - llm_agent - INFO - Отправляем запрос к GigaChat (попытка 1/3)
+2025-11-09 16:52:22,921 - llm_agent - INFO - Получен сырой ответ от GigaChat: {"intent": "search_list", "entities": {"city": "Сочи", "category": "Путешествие и туризм"}}
+2025-11-09 16:52:35,314 - __main__ - INFO - [598412835] Получен callback: city_select_Белгород
+2025-11-09 16:52:36,978 - llm_agent - INFO - Отправляем запрос к GigaChat (попытка 1/3)
+2025-11-09 16:52:41,727 - llm_agent - INFO - Получен сырой ответ от GigaChat: {"city": null}
+2025-11-09 16:52:41,728 - llm_agent - INFO - Отправляем запрос к GigaChat (попытка 1/3)
+2025-11-09 16:52:42,579 - llm_agent - INFO - Получен сырой ответ от GigaChat: {"intent": "list_cities", "entities": {"city": "Сочи"}}
+2025-11-09 16:52:42,579 - __main__ - INFO - [598412835] User: 'где можно отдохнуть в сочи' -> Intent: list_cities, Entities: {'city': 'Сочи'}
+2025-11-09 16:53:01,577 - __main__ - INFO - [598412835] Получен callback: city_change
+2025-11-09 16:53:09,855 - llm_agent - INFO - Отправляем запрос к GigaChat (попытка 1/3)
+2025-11-09 16:53:11,843 - llm_agent - INFO - Получен сырой ответ от GigaChat: {"city": null}
+2025-11-09 16:53:11,843 - llm_agent - INFO - Отправляем запрос к GigaChat (попытка 1/3)
+2025-11-09 16:53:13,167 - llm_agent - INFO - Получен сырой ответ от GigaChat: {"intent": "list_cities", "entities": {"city": "Сочи"}}
+2025-11-09 16:53:13,167 - __main__ - INFO - [598412835] User: 'где можно отдохнуть в сочи' -> Intent: list_cities, Entities: {'city': 'Сочи'}
+2025-11-09 16:53:31,311 - llm_agent - INFO - Отправляем запрос к GigaChat (попытка 1/3)
+2025-11-09 16:53:32,347 - llm_agent - INFO - Получен сырой ответ от GigaChat: {"city": null}
+2025-11-09 16:53:32,347 - llm_agent - INFO - Отправляем запрос к GigaChat (попытка 1/3)
+2025-11-09 16:53:33,275 - llm_agent - INFO - Получен сырой ответ от GigaChat: {"intent": "search_list", "entities": {"category": "Недвижимость", "city": "Сочи"}}
+2025-11-09 16:53:33,276 - __main__ - INFO - [598412835] User: 'ищу недвижимость в сочи' -> Intent: search_list, Entities: {'category': 'Недвижимость', 'city': 'Сочи'}
+2025-11-09 16:53:33,384 - TeleBot - ERROR - Infinity polling exception: 'Белгород'
+2025-11-09 16:53:33,390 - TeleBot - ERROR - Exception traceback:
+Traceback (most recent call last):
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\telebot\__init__.py", line 1110, in infinity_polling
+    self.polling(non_stop=True, timeout=timeout, long_polling_timeout=long_polling_timeout,
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                 logger_level=logger_level, allowed_updates=allowed_updates, restart_on_change=False,
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                 *args, **kwargs)
+                 ^^^^^^^^^^^^^^^^
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\telebot\__init__.py", line 1198, in polling
+    self.__threaded_polling(non_stop=non_stop, interval=interval, timeout=timeout, long_polling_timeout=long_polling_timeout,
+    ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                            logger_level=logger_level, allowed_updates=allowed_updates)
+                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\telebot\__init__.py", line 1273, in __threaded_polling
+    raise e
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\telebot\__init__.py", line 1235, in __threaded_polling
+    self.worker_pool.raise_exceptions()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\telebot\util.py", line 150, in raise_exceptions
+    raise self.exception_info
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\telebot\util.py", line 93, in run
+    task(*args, **kwargs)
+    ~~~~^^^^^^^^^^^^^^^^^
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\telebot\__init__.py", line 9233, in _run_middlewares_and_handler
+    result = handler['function'](message)
+  File "C:\Users\user\Desktop\OREL\orel_prof_llm\main.py", line 277, in handle_text
+    handle_natural_language_query(message)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\user\Desktop\OREL\orel_prof_llm\main.py", line 491, in handle_natural_language_query
+    process_search(user_id, entities)
+    ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\user\Desktop\OREL\orel_prof_llm\main.py", line 554, in process_search
+    all_proposals_in_city = all_data[city]["proposals"]
+                            ~~~~~~~~^^^^^^
+KeyError: 'Белгород'
+
+2025-11-09 16:53:42,521 - __main__ - INFO - [598412835] Получен callback: city_select_Орел
+2025-11-09 16:54:00,277 - llm_agent - INFO - Отправляем запрос к GigaChat (попытка 1/3)
+2025-11-09 16:54:05,261 - llm_agent - INFO - Получен сырой ответ от GigaChat: {"city": null}
+2025-11-09 16:54:05,261 - llm_agent - INFO - Отправляем запрос к GigaChat (попытка 1/3)
+2025-11-09 16:54:09,035 - llm_agent - INFO - Получен сырой ответ от GigaChat: {"intent": "search_list", "entities": {"category": "Недвижимость", "address_keyword": "Сочи"}}
+2025-11-09 16:54:09,035 - __main__ - INFO - [598412835] User: 'ищу недвижимость в сочи' -> Intent: search_list, Entities: {'category': 'Недвижимость', 'address_keyword': 'Сочи'}
+2025-11-09 16:54:09,036 - __main__ - INFO - [598412835] Выполняется поиск по категории: 'Недвижимость' и/или адресу: 'Сочи'
+2025-11-09 16:54:09,038 - __main__ - INFO - [598412835] Найдено ровно одно предложение, показываем детали.
+2025-11-09 16:54:20,103 - __main__ - INFO - [598412835] Получен callback: city_confirm_Орел
+2025-11-09 16:54:24,340 - llm_agent - INFO - Отправляем запрос к GigaChat (попытка 1/3)
+2025-11-09 16:54:25,520 - llm_agent - INFO - Получен сырой ответ от GigaChat: {"city": null}
+2025-11-09 16:54:25,521 - llm_agent - INFO - Отправляем запрос к GigaChat (попытка 1/3)
+2025-11-09 16:54:27,052 - llm_agent - INFO - Получен сырой ответ от GigaChat: {"intent": "search_list", "entities": {"category": "Недвижимость", "address_keyword": "Сочи"}}
+2025-11-09 16:54:27,052 - __main__ - INFO - [598412835] User: 'ищу недвижимость в сочи' -> Intent: search_list, Entities: {'category': 'Недвижимость', 'address_keyword': 'Сочи'}
+2025-11-09 16:54:27,053 - __main__ - INFO - [598412835] Выполняется поиск по категории: 'Недвижимость' и/или адресу: 'Сочи'
+2025-11-09 16:54:27,055 - __main__ - INFO - [598412835] Найдено ровно одно предложение, показываем детали.
+2025-11-09 16:54:40,155 - llm_agent - INFO - Отправляем запрос к GigaChat (попытка 1/3)
+2025-11-09 16:54:41,487 - llm_agent - INFO - Получен сырой ответ от GigaChat: {"city": null}
+2025-11-09 16:54:41,488 - llm_agent - INFO - Отправляем запрос к GigaChat (попытка 1/3)
+2025-11-09 16:54:42,661 - llm_agent - INFO - Получен сырой ответ от GigaChat: {"intent": "off_topic"}
+2025-11-09 16:54:42,661 - __main__ - INFO - [598412835] User: 'где отдохнуть в сочи' -> Intent: off_topic, Entities: {}
+2025-11-09 17:01:11,551 - TeleBot - ERROR - Infinity polling: polling exited
+2025-11-09 17:01:11,551 - TeleBot - ERROR - Break infinity polling
+2025-11-09 17:01:17,498 - llm_agent - INFO - Клиент GigaChat успешно инициализирован с моделью GigaChat-Max.
+2025-11-09 17:01:17,499 - __main__ - INFO - Загрузка данных по городам...
+2025-11-09 17:01:18,077 - __main__ - INFO - Успешно загружено 304 предложений для города Орел.
+2025-11-09 17:01:18,078 - __main__ - WARNING - Файл city\Белгород.xlsx не найден. Пропускаем город Белгород.
+2025-11-09 17:01:18,622 - __main__ - INFO - Успешно загружено 316 предложений для города Воронеж.
+2025-11-09 17:01:19,066 - __main__ - INFO - Успешно загружено 257 предложений для города Курск.
+2025-11-09 17:01:19,551 - __main__ - INFO - Успешно загружено 282 предложений для города Липецк.
+2025-11-09 17:01:19,843 - __main__ - INFO - Успешно загружено 157 предложений для города Луганск.
+2025-11-09 17:01:20,318 - __main__ - INFO - Успешно загружено 251 предложений для города Тамбов.
+2025-11-09 17:01:20,319 - __main__ - INFO - Загрузка глобальных предложений...
+2025-11-09 17:01:20,419 - __main__ - INFO - Успешно загружено 105 глобальных предложений. Список всех известных городов обновлен.
+2025-11-09 17:01:20,419 - __main__ - INFO - Бот запускается...
+2025-11-09 17:01:37,915 - llm_agent - INFO - Отправляем запрос к GigaChat (попытка 1/3)
+2025-11-09 17:01:44,474 - llm_agent - INFO - Получен сырой ответ от GigaChat: {"intent": "search_list", "entities": {"category": "Недвижимость", "city_in_query": "Сочи"}}
+2025-11-09 17:01:50,591 - __main__ - INFO - [598412835] Получен callback: city_select_Орел
+2025-11-09 17:01:52,280 - llm_agent - INFO - Отправляем запрос к GigaChat (попытка 1/3)
+2025-11-09 17:01:53,810 - llm_agent - INFO - Получен сырой ответ от GigaChat: {"intent": "search_list", "entities": {"category": "Недвижимость", "city_in_query": "Сочи"}}
+2025-11-09 17:01:53,810 - __main__ - INFO - [598412835] User: 'ищу недвижимость в сочи' -> Intent: search_list, Entities: {'category': 'Недвижимость', 'city_in_query': 'Сочи'}
+2025-11-09 17:01:53,811 - __main__ - INFO - [598412835] Выполняется глобальный поиск в г. Сочи по категории 'Недвижимость'
+2025-11-09 17:01:57,236 - llm_agent - INFO - Отправляем запрос к GigaChat (попытка 1/3)
+2025-11-09 17:01:58,079 - llm_agent - INFO - Получен сырой ответ от GigaChat: {"intent": "search_list", "entities": {"category": "Недвижимость", "city_in_query": "Сочи"}}
+2025-11-09 17:01:58,080 - __main__ - INFO - [598412835] User: 'ищу недвижимость в сочи' -> Intent: search_list, Entities: {'category': 'Недвижимость', 'city_in_query': 'Сочи'}
+2025-11-09 17:01:58,080 - __main__ - INFO - [598412835] Выполняется глобальный поиск в г. Сочи по категории 'Недвижимость'
+2025-11-09 17:03:35,878 - TeleBot - ERROR - Infinity polling: polling exited
+2025-11-09 17:03:35,879 - TeleBot - ERROR - Break infinity polling
+2025-11-09 17:03:40,866 - llm_agent - INFO - Клиент GigaChat успешно инициализирован с моделью GigaChat-Max.
+2025-11-09 17:03:40,867 - __main__ - INFO - Загрузка данных по городам...
+2025-11-09 17:03:41,414 - __main__ - INFO - Успешно загружено 304 предложений для города Орел.
+2025-11-09 17:03:41,415 - __main__ - WARNING - Файл city\Белгород.xlsx не найден. Пропускаем город Белгород.
+2025-11-09 17:03:41,960 - __main__ - INFO - Успешно загружено 316 предложений для города Воронеж.
+2025-11-09 17:03:42,407 - __main__ - INFO - Успешно загружено 257 предложений для города Курск.
+2025-11-09 17:03:42,895 - __main__ - INFO - Успешно загружено 282 предложений для города Липецк.
+2025-11-09 17:03:43,189 - __main__ - INFO - Успешно загружено 157 предложений для города Луганск.
+2025-11-09 17:03:43,671 - __main__ - INFO - Успешно загружено 251 предложений для города Тамбов.
+2025-11-09 17:03:43,672 - __main__ - INFO - Загрузка глобальных предложений...
+2025-11-09 17:03:43,776 - __main__ - INFO - Успешно загружено 105 глобальных предложений. Список всех известных городов обновлен.
+2025-11-09 17:03:43,776 - __main__ - INFO - Бот запускается...
+2025-11-09 17:04:00,994 - __main__ - INFO - [598412835] Получен callback: city_select_Орел
+2025-11-09 17:04:02,211 - llm_agent - INFO - Отправляем запрос к GigaChat (попытка 1/3)
+2025-11-09 17:04:07,592 - llm_agent - INFO - Получен сырой ответ от GigaChat: {"intent": "search_list", "entities": {"category": "Недвижимость", "city_in_query": "Сочи"}}
+2025-11-09 17:04:07,593 - __main__ - INFO - [598412835] User: 'ищу недвижимость в сочи' -> Intent: search_list, Entities: {'category': 'Недвижимость', 'city_in_query': 'Сочи'}
+2025-11-09 17:04:07,593 - __main__ - INFO - [598412835] Выполняется глобальный поиск в г. Сочи по категории 'Недвижимость'
+2025-11-09 17:04:25,669 - llm_agent - INFO - Отправляем запрос к GigaChat (попытка 1/3)
+2025-11-09 17:04:27,413 - llm_agent - INFO - Получен сырой ответ от GigaChat: {"intent": "search_list", "entities": {"category": "Путешествие и туризм", "city_in_query": "Сочи"}}
+2025-11-09 17:04:27,413 - __main__ - INFO - [598412835] User: 'где отдохнуть в сочи' -> Intent: search_list, Entities: {'category': 'Путешествие и туризм', 'city_in_query': 'Сочи'}
+2025-11-09 17:04:27,414 - __main__ - INFO - [598412835] Выполняется глобальный поиск в г. Сочи по категории 'Путешествие и туризм'
+2025-11-09 17:04:36,865 - llm_agent - INFO - Отправляем запрос к GigaChat (попытка 1/3)
+2025-11-09 17:04:39,121 - llm_agent - INFO - Получен сырой ответ от GigaChat: {"intent": "search_list", "entities": {"category": "Путешествие и туризм", "city_in_query": "Сочи"}}
+2025-11-09 17:04:39,121 - __main__ - INFO - [598412835] User: 'где отдохнуть в сочи' -> Intent: search_list, Entities: {'category': 'Путешествие и туризм', 'city_in_query': 'Сочи'}
+2025-11-09 17:04:39,122 - __main__ - INFO - [598412835] Выполняется глобальный поиск в г. Сочи по категории 'Путешествие и туризм'
+2025-11-09 17:05:18,883 - llm_agent - INFO - Отправляем запрос к GigaChat (попытка 1/3)
+2025-11-09 17:05:21,799 - llm_agent - INFO - Получен сырой ответ от GigaChat: {"intent": "search_list", "entities": {"category": "Недвижимость", "city_in_query": "Сочи"}}
+2025-11-09 17:05:21,800 - __main__ - INFO - [598412835] User: 'ищу недвижимость в сочи' -> Intent: search_list, Entities: {'category': 'Недвижимость', 'city_in_query': 'Сочи'}
+2025-11-09 17:05:21,800 - __main__ - INFO - [598412835] Выполняется глобальный поиск в г. Сочи по категории 'Недвижимость'
+2025-11-09 17:05:59,560 - llm_agent - INFO - Отправляем запрос к GigaChat (попытка 1/3)
+2025-11-09 17:06:02,635 - llm_agent - INFO - Получен сырой ответ от GigaChat: {"intent": "search_list", "entities": {"category": "Недвижимость", "city_in_query": "Сочи"}}
+2025-11-09 17:06:02,635 - __main__ - INFO - [598412835] User: 'ищу агенство по недвижимость в сочи' -> Intent: search_list, Entities: {'category': 'Недвижимость', 'city_in_query': 'Сочи'}
+2025-11-09 17:06:02,636 - __main__ - INFO - [598412835] Выполняется глобальный поиск в г. Сочи по категории 'Недвижимость'
+2025-11-09 17:06:23,260 - llm_agent - INFO - Отправляем запрос к GigaChat (попытка 1/3)
+2025-11-09 17:06:25,043 - llm_agent - INFO - Получен сырой ответ от GigaChat: {"intent": "search_list", "entities": {"category": "Путешествие и туризм", "city_in_query": "Сочи"}}
+2025-11-09 17:06:25,044 - __main__ - INFO - [598412835] User: 'где отдохнуть в сочи' -> Intent: search_list, Entities: {'category': 'Путешествие и туризм', 'city_in_query': 'Сочи'}
+2025-11-09 17:06:25,044 - __main__ - INFO - [598412835] Выполняется глобальный поиск в г. Сочи по категории 'Путешествие и туризм'
+2025-11-09 17:06:43,735 - llm_agent - INFO - Отправляем запрос к GigaChat (попытка 1/3)
+2025-11-09 17:06:47,457 - llm_agent - INFO - Получен сырой ответ от GigaChat: {"intent": "search_list", "entities": {"category": "Путешествие и туризм", "city_in_query": "Туапсе"}}
+2025-11-09 17:06:47,458 - __main__ - INFO - [598412835] User: 'какие скитдки есть для отдыха в туапсе' -> Intent: search_list, Entities: {'category': 'Путешествие и туризм', 'city_in_query': 'Туапсе'}
+2025-11-09 17:06:47,458 - __main__ - INFO - [598412835] Выполняется глобальный поиск в г. Туапсе по категории 'Путешествие и туризм'
+2025-11-09 17:07:35,125 - llm_agent - INFO - Отправляем запрос к GigaChat (попытка 1/3)
+2025-11-09 17:07:37,100 - llm_agent - INFO - Получен сырой ответ от GigaChat: {"intent": "search_list", "entities": {"category": "Путешествие и туризм", "city_in_query": "Витязево"}}
+2025-11-09 17:07:37,101 - __main__ - INFO - [598412835] User: 'какие скитдки есть для отдыха в витязево' -> Intent: search_list, Entities: {'category': 'Путешествие и туризм', 'city_in_query': 'Витязево'}
+2025-11-09 17:07:37,101 - __main__ - INFO - [598412835] Выполняется глобальный поиск в г. Витязево по категории 'Путешествие и туризм'
+2025-11-09 17:10:32,523 - TeleBot - ERROR - Infinity polling: polling exited
+2025-11-09 17:10:32,523 - TeleBot - ERROR - Break infinity polling
+2025-11-09 17:10:39,986 - llm_agent - INFO - Клиент GigaChat успешно инициализирован с моделью GigaChat-Max.
+2025-11-09 17:10:39,987 - __main__ - INFO - Загрузка данных по городам...
+2025-11-09 17:10:40,540 - __main__ - INFO - Успешно загружено 304 предложений для города Орел.
+2025-11-09 17:10:40,541 - __main__ - WARNING - Файл city\Белгород.xlsx не найден. Пропускаем город Белгород.
+2025-11-09 17:10:41,089 - __main__ - INFO - Успешно загружено 316 предложений для города Воронеж.
+2025-11-09 17:10:41,542 - __main__ - INFO - Успешно загружено 257 предложений для города Курск.
+2025-11-09 17:10:42,019 - __main__ - INFO - Успешно загружено 282 предложений для города Липецк.
+2025-11-09 17:10:42,313 - __main__ - INFO - Успешно загружено 157 предложений для города Луганск.
+2025-11-09 17:10:42,792 - __main__ - INFO - Успешно загружено 251 предложений для города Тамбов.
+2025-11-09 17:10:42,793 - __main__ - INFO - Загрузка глобальных предложений...
+2025-11-09 17:10:42,903 - __main__ - INFO - Успешно загружено 105 глобальных предложений. Список всех известных городов обновлен.
+2025-11-09 17:10:42,904 - __main__ - INFO - Бот запускается...
+2025-11-09 17:11:12,044 - __main__ - INFO - [598412835] Получен callback: city_select_Орел
+2025-11-09 17:11:12,984 - llm_agent - INFO - Отправляем запрос к GigaChat (попытка 1/3)
+2025-11-09 17:11:20,203 - llm_agent - INFO - Получен сырой ответ от GigaChat: {"intent": "search_list", "entities": {"category": "Путешествие и туризм", "city_in_query": "Витязево"}}
+2025-11-09 17:11:20,203 - __main__ - INFO - [598412835] User: 'какие скитдки есть для отдыха в витязево' -> Intent: search_list, Entities: {'category': 'Путешествие и туризм', 'city_in_query': 'Витязево'}
+2025-11-09 17:11:20,204 - __main__ - INFO - [598412835] Выполняется глобальный поиск в г. Витязево по категории 'Путешествие и туризм'
+2025-11-09 17:13:43,432 - TeleBot - ERROR - Infinity polling: polling exited
+2025-11-09 17:13:43,432 - TeleBot - ERROR - Break infinity polling
+2025-11-09 17:13:49,534 - llm_agent - INFO - Клиент GigaChat успешно инициализирован с моделью GigaChat-Max.
+2025-11-09 17:13:49,535 - __main__ - INFO - Загрузка данных по городам...
+2025-11-09 17:13:50,076 - __main__ - INFO - Успешно загружено 304 предложений для города Орел.
+2025-11-09 17:13:50,077 - __main__ - WARNING - Файл city\Белгород.xlsx не найден. Пропускаем город Белгород.
+2025-11-09 17:13:50,636 - __main__ - INFO - Успешно загружено 316 предложений для города Воронеж.
+2025-11-09 17:13:51,084 - __main__ - INFO - Успешно загружено 257 предложений для города Курск.
+2025-11-09 17:13:51,565 - __main__ - INFO - Успешно загружено 282 предложений для города Липецк.
+2025-11-09 17:13:51,859 - __main__ - INFO - Успешно загружено 157 предложений для города Луганск.
+2025-11-09 17:13:52,337 - __main__ - INFO - Успешно загружено 251 предложений для города Тамбов.
+2025-11-09 17:13:52,337 - __main__ - INFO - Загрузка глобальных предложений...
+2025-11-09 17:13:52,437 - __main__ - INFO - Успешно загружено 105 глобальных предложений. Список всех известных городов обновлен.
+2025-11-09 17:13:52,438 - __main__ - INFO - Бот запускается...
+2025-11-09 17:14:01,307 - llm_agent - INFO - Отправляем запрос к GigaChat (попытка 1/3)
+2025-11-09 17:14:07,911 - llm_agent - INFO - Получен сырой ответ от GigaChat: {"intent": "search_list", "entities": {"category": "Путешествие и туризм", "city_in_query": "Витязево"}}
+2025-11-09 17:14:07,911 - __main__ - INFO - [598412835] User: 'какие скитдки есть для отдыха в витязево' -> Intent: search_list, Entities: {'category': 'Путешествие и туризм', 'city_in_query': 'Витязево'}
+2025-11-09 17:14:07,912 - __main__ - INFO - [598412835] Выполняется глобальный поиск в г. Витязево по категории 'Путешествие и туризм'
+2025-11-09 17:14:39,495 - __main__ - INFO - [598412835] Получен callback: city_select_Орел
+2025-11-09 17:14:47,027 - __main__ - INFO - [598412835] Получен callback: city_select_Орел
+2025-11-09 17:14:51,219 - llm_agent - INFO - Отправляем запрос к GigaChat (попытка 1/3)
+2025-11-09 17:14:53,153 - llm_agent - INFO - Получен сырой ответ от GigaChat: {"intent": "search_list", "entities": {"category": "Путешествие и туризм", "city_in_query": "Витязево"}}
+2025-11-09 17:14:53,153 - __main__ - INFO - [598412835] User: 'какие скитдки есть для отдыха в витязево' -> Intent: search_list, Entities: {'category': 'Путешествие и туризм', 'city_in_query': 'Витязево'}
+2025-11-09 17:14:53,154 - __main__ - INFO - [598412835] Выполняется глобальный поиск в г. Витязево по категории 'Путешествие и туризм'
+2025-11-09 17:15:05,377 - llm_agent - INFO - Отправляем запрос к GigaChat (попытка 1/3)
+2025-11-09 17:15:09,925 - llm_agent - INFO - Получен сырой ответ от GigaChat: {"intent": "search_list", "entities": {"category": "Путешествие и туризм", "city_in_query": "Туапсе"}}
+2025-11-09 17:15:09,925 - __main__ - INFO - [598412835] User: 'какие скитдки есть для отдыха в туапсе' -> Intent: search_list, Entities: {'category': 'Путешествие и туризм', 'city_in_query': 'Туапсе'}
+2025-11-09 17:15:09,926 - __main__ - INFO - [598412835] Выполняется глобальный поиск в г. Туапсе по категории 'Путешествие и туризм'
+2025-11-09 17:15:29,079 - llm_agent - INFO - Отправляем запрос к GigaChat (попытка 1/3)
+2025-11-09 17:15:34,120 - llm_agent - INFO - Получен сырой ответ от GigaChat: {"intent": "search_list", "entities": {"category": "Путешествие и туризм", "city_in_query": "Сочи"}}
+2025-11-09 17:15:34,121 - __main__ - INFO - [598412835] User: 'какие скитдки есть для отдыха в сочи' -> Intent: search_list, Entities: {'category': 'Путешествие и туризм', 'city_in_query': 'Сочи'}
+2025-11-09 17:15:34,121 - __main__ - INFO - [598412835] Выполняется глобальный поиск в г. Сочи по категории 'Путешествие и туризм'
+2025-11-09 17:15:43,983 - llm_agent - INFO - Отправляем запрос к GigaChat (попытка 1/3)
+2025-11-09 17:15:45,942 - llm_agent - INFO - Получен сырой ответ от GigaChat: {"intent": "find_top_discounts", "entities": {"top_n_count": 5}}
+2025-11-09 17:15:45,942 - __main__ - INFO - [598412835] User: 'выведи топ 5 скидок' -> Intent: find_top_discounts, Entities: {'top_n_count': 5}
+2025-11-09 17:16:13,306 - llm_agent - INFO - Отправляем запрос к GigaChat (попытка 1/3)
+2025-11-09 17:16:15,439 - llm_agent - INFO - Получен сырой ответ от GigaChat: {"intent": "find_top_discounts", "entities": {"category": "Цветы", "top_n_count": 2, "city_in_query": "Воронеж"}}
+2025-11-09 17:16:15,440 - __main__ - INFO - [598412835] User: 'выведи топ 2 скидки по категории цветы в воронеже' -> Intent: find_top_discounts, Entities: {'category': 'Цветы', 'top_n_count': 2, 'city_in_query': 'Воронеж'}
+2025-11-09 17:16:19,638 - __main__ - INFO - [598412835] Получен callback: city_switch_Воронеж
+2025-11-09 17:16:21,461 - __main__ - INFO - City switched. Executing pending query: выведи топ 2 скидки по категории цветы в воронеже
+2025-11-09 17:16:21,624 - llm_agent - INFO - Отправляем запрос к GigaChat (попытка 1/3)
+2025-11-09 17:16:24,252 - llm_agent - INFO - Получен сырой ответ от GigaChat: {"intent": "find_top_discounts", "entities": {"category": "Цветы", "top_n_count": 2}}
+2025-11-09 17:16:24,253 - __main__ - INFO - [598412835] User: 'выведи топ 2 скидки по категории цветы в воронеже' -> Intent: find_top_discounts, Entities: {'category': 'Цветы', 'top_n_count': 2}
+2025-11-09 17:31:56,409 - TeleBot - ERROR - Infinity polling: polling exited
+2025-11-09 17:31:56,409 - TeleBot - ERROR - Break infinity polling
