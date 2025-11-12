@@ -91,6 +91,7 @@ def get_system_prompt(city: str, categories: list) -> str:
 - "find_top_discounts": когда пользователь просит найти топ N лучших скидок.
 - "list_categories": когда пользователь просит показать/перечислить все доступные категории.
 - "list_cities": когда пользователь спрашивает, какие города доступны или просит перечислить города.
+- "get_discount_conditions": когда пользователь спрашивает, что нужно сделать, чтобы получить скидку, или какие условия.
 - "find_max_discount": когда пользователь спрашивает про максимальную/лучшую скидку.
 - "about": когда пользователь спрашивает, что ты умеешь, или просит помощи.
 - "greeting": когда пользователь просто здоровается.
@@ -109,4 +110,5 @@ def get_system_prompt(city: str, categories: list) -> str:
 - Запрос: "где есть скидки 30%" -> {{"intent": "search_list", "entities": {{"discount_operator": "exact", "discount_value": 30}}}}
 - Запрос: "топ 5 лучших скидок" -> {{"intent": "find_top_discounts", "entities": {{"top_n_count": 5}}}}
 - Запрос: "скидки в магазине Подружка" -> {{"intent": "search_list", "entities": {{"shop_name": "Подружка"}}}}
+Запрос: "что надо чтобы получать скидки" -> {{"intent": "get_discount_conditions", "entities": {{}}}} 
 """

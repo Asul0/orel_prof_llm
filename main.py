@@ -301,7 +301,6 @@ def process_top_discounts(user_id, entities):
         )
         return
 
-    # Определяем пространство для поиска
     search_space = []
     search_context_text = ""
     if category:
@@ -324,14 +323,12 @@ def process_top_discounts(user_id, entities):
 
     bot.send_message(user_id, f"🏆 Ищу топ-{top_n} скидок {search_context_text}...")
 
-    # Сортируем все найденные предложения по убыванию скидки
     sorted_offers = sorted(
         search_space,
         key=lambda p: get_discount_value(p.get("discount", "")),
         reverse=True,
     )
 
-    # Берем срез из N лучших
     top_offers = sorted_offers[:top_n]
 
     state["page"] = 0
@@ -347,78 +344,101 @@ def process_global_search(user_id, destination_city, entities):
     """Ищет предложения в списке global_offers."""
     state = get_user_state(user_id)
     category = entities.get("category")
-    
-    logger.info(f"[{user_id}] Выполняется глобальный поиск в г. {destination_city} по категории '{category}'")
 
-    # ИЗМЕНЕНИЕ: Используем нормализацию для самого надежного поиска
+    logger.info(
+        f"[{user_id}] Выполняется глобальный поиск в г. {destination_city} по категории '{category}'"
+    )
+
     normalized_destination = normalize_string(destination_city)
-    filtered = [p for p in global_offers if normalized_destination in normalize_string(p['address'])]
-    
+    filtered = [
+        p
+        for p in global_offers
+        if normalized_destination in normalize_string(p["address"])
+    ]
+
     if category:
         normalized_category = normalize_string(category)
-        filtered = [p for p in filtered if normalized_category in normalize_string(p['category'])]
+        filtered = [
+            p
+            for p in filtered
+            if normalized_category in normalize_string(p["category"])
+        ]
 
-    state['page'] = 0
-    state['last_results'] = filtered
-    
+    state["page"] = 0
+    state["last_results"] = filtered
+
     if not filtered:
-        bot.send_message(user_id, f"😔 К сожалению, предложений для города {destination_city} не найдено.")
+        bot.send_message(
+            user_id,
+            f"😔 К сожалению, предложений для города {destination_city} не найдено.",
+        )
     elif len(filtered) == 1:
-        show_detail(user_id, filtered[0]['id'])
+        show_detail(user_id, filtered[0]["id"])
     else:
         show_list_page(user_id)
+
 
 def handle_natural_language_query(message):
     user_id = message.chat.id
     user_text = message.text
     state = get_user_state(user_id)
     city = state.get("city")
-
-    bot.send_chat_action(user_id, 'typing')
-
-    # --- ИЗМЕНЕНИЕ: Полностью переработанная логика ---
-    # Всегда делаем один-единственный запрос к умному промпту.
-    # Если город не выбран, передаем "не выбран" в качестве контекста.
+    bot.send_chat_action(user_id, "typing")
     current_city_context = city if city else "не выбран"
     city_categories = all_data.get(city, {}).get("categories_list", [])
     prompt = get_system_prompt(current_city_context, city_categories)
     response = giga_agent.get_structured_response(prompt, user_text)
 
     if not response or "error" in response:
-        bot.send_message(user_id, f"⚠️ Произошла ошибка: {response.get('error', 'нет ответа от ИИ')}")
+        bot.send_message(
+            user_id, f"⚠️ Произошла ошибка: {response.get('error', 'нет ответа от ИИ')}"
+        )
         return
 
     intent = response.get("intent")
     entities = response.get("entities", {})
-    logger.info(f"[{user_id}] User: '{user_text}' -> Intent: {intent}, Entities: {entities}")
+    logger.info(
+        f"[{user_id}] User: '{user_text}' -> Intent: {intent}, Entities: {entities}"
+    )
 
     city_in_query = entities.get("city_in_query")
 
-    # --- Новая, единая логика обработки ---
     if not city:
-        # Сценарий 1: Основной город еще НЕ выбран
         if city_in_query and city_in_query not in SUPPORTED_CITIES:
-            # Пользователь сразу ищет в глобальном городе (например, "отдых в сочи")
             process_global_search(user_id, city_in_query, entities)
         else:
-            # Любой другой запрос требует сначала выбрать основной город
-            state['pending_query'] = user_text
-            show_city_selection(user_id, "Сначала нужно выбрать ваш основной город, чтобы я мог выполнить запрос:")
+            state["pending_query"] = user_text
+            show_city_selection(
+                user_id,
+                "Сначала нужно выбрать ваш основной город, чтобы я мог выполнить запрос:",
+            )
         return
 
     else:
-        # Сценарий 2: Основной город УЖЕ выбран
         if city_in_query and city_in_query != city:
             if city_in_query in SUPPORTED_CITIES:
-                # Предлагаем сменить основной город
-                state['pending_query'] = user_text
+                state["pending_query"] = user_text
                 markup = InlineKeyboardMarkup()
-                markup.add(InlineKeyboardButton(f"✅ Да, искать в г. {city_in_query}", callback_data=f"city_switch_{city_in_query}"))
-                markup.add(InlineKeyboardButton(f"Нет, остаться в г. {city}", callback_data="cancel_city_switch"))
+                markup.add(
+                    InlineKeyboardButton(
+                        f"✅ Да, искать в г. {city_in_query}",
+                        callback_data=f"city_switch_{city_in_query}",
+                    )
+                )
+                markup.add(
+                    InlineKeyboardButton(
+                        f"Нет, остаться в г. {city}", callback_data="cancel_city_switch"
+                    )
+                )
                 raw_text = f"Я вижу, вы хотите найти что-то в городе {city_in_query}.\nХотите переключиться на этот город для поиска?"
                 safe_text = escape_markdown_v2(raw_text)
-                text_to_send = safe_text.replace(escape_markdown_v2(city_in_query), f'*{escape_markdown_v2(city_in_query)}*')
-                bot.send_message(user_id, text_to_send, reply_markup=markup, parse_mode="MarkdownV2")
+                text_to_send = safe_text.replace(
+                    escape_markdown_v2(city_in_query),
+                    f"*{escape_markdown_v2(city_in_query)}*",
+                )
+                bot.send_message(
+                    user_id, text_to_send, reply_markup=markup, parse_mode="MarkdownV2"
+                )
             else:
                 # Ищем в глобальном городе
                 process_global_search(user_id, city_in_query, entities)
@@ -430,22 +450,34 @@ def handle_natural_language_query(message):
                 process_top_discounts(user_id, entities)
             elif intent == "find_max_discount":
                 process_max_discount(user_id, entities)
+            elif intent == "get_discount_conditions":
+                response_text = "Чтобы получать скидки, достаточно предъявить дисконтную карту члена профсоюза. Эту карту вы можете получить в профсоюзной организации вашего предприятия."
+                bot.send_message(user_id, response_text)
             elif intent == "list_categories":
                 bot.send_message(user_id, "Вот все доступные категории:")
                 show_categories_for_city(user_id, city)
             elif intent == "list_cities":
-                cities_text = "\n".join([f"• {escape_markdown_v2(c)}" for c in SUPPORTED_CITIES])
-                bot.send_message(user_id, f"Я могу искать скидки в следующих городах:\n\n{cities_text}", parse_mode="MarkdownV2")
+                cities_text = "\n".join(
+                    [f"• {escape_markdown_v2(c)}" for c in SUPPORTED_CITIES]
+                )
+                bot.send_message(
+                    user_id,
+                    f"Я могу искать скидки в следующих городах:\n\n{cities_text}",
+                    parse_mode="MarkdownV2",
+                )
             elif intent == "about":
-                raw_text = (f"Я — ваш помощник по скидкам в городе {city}. ...") # и т.д.
+                raw_text = f"Я — ваш помощник по скидкам в городе {city}. ..."  # и т.д.
                 safe_text = escape_markdown_v2(raw_text)
-                text_to_send = safe_text.replace(escape_markdown_v2(city), f'*{escape_markdown_v2(city)}*')
+                text_to_send = safe_text.replace(
+                    escape_markdown_v2(city), f"*{escape_markdown_v2(city)}*"
+                )
                 bot.send_message(user_id, text_to_send, parse_mode="MarkdownV2")
             elif intent == "greeting":
                 bot.send_message(user_id, "Здравствуйте! Что бы вы хотели найти?")
             else:
-                text = ("😕 Хм, я не совсем понял ваш запрос...") # и т.д.
+                text = "😕 Хм, я не совсем понял ваш запрос..."  # и т.д.
                 bot.send_message(user_id, text, parse_mode="MarkdownV2")
+
 
 def process_search(user_id, entities):
     state = get_user_state(user_id)

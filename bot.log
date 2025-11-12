@@ -2949,3 +2949,410 @@ KeyError: 'Белгород'
 2025-11-09 17:16:24,253 - __main__ - INFO - [598412835] User: 'выведи топ 2 скидки по категории цветы в воронеже' -> Intent: find_top_discounts, Entities: {'category': 'Цветы', 'top_n_count': 2}
 2025-11-09 17:31:56,409 - TeleBot - ERROR - Infinity polling: polling exited
 2025-11-09 17:31:56,409 - TeleBot - ERROR - Break infinity polling
+2025-11-12 20:32:54,262 - llm_agent - INFO - Клиент GigaChat успешно инициализирован с моделью GigaChat-Max.
+2025-11-12 20:32:54,263 - __main__ - INFO - Загрузка данных по городам...
+2025-11-12 20:32:54,755 - __main__ - INFO - Успешно загружено 304 предложений для города Орел.
+2025-11-12 20:32:54,756 - __main__ - WARNING - Файл city\Белгород.xlsx не найден. Пропускаем город Белгород.
+2025-11-12 20:32:54,960 - __main__ - INFO - Успешно загружено 316 предложений для города Воронеж.
+2025-11-12 20:32:55,126 - __main__ - INFO - Успешно загружено 257 предложений для города Курск.
+2025-11-12 20:32:55,304 - __main__ - INFO - Успешно загружено 282 предложений для города Липецк.
+2025-11-12 20:32:55,411 - __main__ - INFO - Успешно загружено 157 предложений для города Луганск.
+2025-11-12 20:32:55,595 - __main__ - INFO - Успешно загружено 251 предложений для города Тамбов.
+2025-11-12 20:32:55,595 - __main__ - INFO - Загрузка глобальных предложений...
+2025-11-12 20:32:55,637 - __main__ - INFO - Успешно загружено 105 глобальных предложений. Список всех известных городов обновлен.
+2025-11-12 20:32:55,637 - __main__ - INFO - Бот запускается...
+2025-11-12 20:42:15,470 - TeleBot - ERROR - Infinity polling: polling exited
+2025-11-12 20:42:15,470 - TeleBot - ERROR - Break infinity polling
+2025-11-12 20:42:18,551 - llm_agent - INFO - Клиент GigaChat успешно инициализирован с моделью GigaChat-Max.
+2025-11-12 20:42:18,552 - __main__ - INFO - Загрузка данных по городам...
+2025-11-12 20:42:18,809 - __main__ - INFO - Успешно загружено 304 предложений для города Орел.
+2025-11-12 20:42:18,809 - __main__ - WARNING - Файл city\Белгород.xlsx не найден. Пропускаем город Белгород.
+2025-11-12 20:42:19,009 - __main__ - INFO - Успешно загружено 316 предложений для города Воронеж.
+2025-11-12 20:42:19,175 - __main__ - INFO - Успешно загружено 257 предложений для города Курск.
+2025-11-12 20:42:19,354 - __main__ - INFO - Успешно загружено 282 предложений для города Липецк.
+2025-11-12 20:42:19,461 - __main__ - INFO - Успешно загружено 157 предложений для города Луганск.
+2025-11-12 20:42:19,637 - __main__ - INFO - Успешно загружено 251 предложений для города Тамбов.
+2025-11-12 20:42:19,637 - __main__ - INFO - Загрузка глобальных предложений...
+2025-11-12 20:42:19,676 - __main__ - INFO - Успешно загружено 105 глобальных предложений. Список всех известных городов обновлен.
+2025-11-12 20:42:19,677 - __main__ - INFO - Бот запускается...
+2025-11-12 20:44:00,272 - TeleBot - ERROR - Infinity polling: polling exited
+2025-11-12 20:44:00,273 - TeleBot - ERROR - Break infinity polling
+2025-11-12 20:44:03,211 - llm_agent - INFO - Клиент GigaChat успешно инициализирован с моделью GigaChat-Max.
+2025-11-12 20:44:03,211 - __main__ - INFO - Загрузка данных по городам...
+2025-11-12 20:44:03,477 - __main__ - INFO - Успешно загружено 304 предложений для города Орел.
+2025-11-12 20:44:03,602 - __main__ - ERROR - Ошибка при обработке файла city\Белгород.xlsx
+Traceback (most recent call last):
+  File "C:\Users\user\Desktop\OREL\orel_prof_llm\main.py", line 164, in load_data_for_city
+    df.dropna(subset=[COLUMN_MAPPINGS["category"][0]], inplace=True)
+    ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\pandas\core\frame.py", line 6677, in dropna
+    raise KeyError(np.array(subset)[check].tolist())
+KeyError: ['Категория']
+2025-11-12 20:44:03,823 - __main__ - INFO - Успешно загружено 316 предложений для города Воронеж.
+2025-11-12 20:44:03,995 - __main__ - INFO - Успешно загружено 257 предложений для города Курск.
+2025-11-12 20:44:04,187 - __main__ - INFO - Успешно загружено 282 предложений для города Липецк.
+2025-11-12 20:44:04,344 - __main__ - INFO - Успешно загружено 157 предложений для города Луганск.
+2025-11-12 20:44:04,482 - __main__ - INFO - Успешно загружено 251 предложений для города Тамбов.
+2025-11-12 20:44:04,482 - __main__ - INFO - Загрузка глобальных предложений...
+2025-11-12 20:44:04,525 - __main__ - INFO - Успешно загружено 105 глобальных предложений. Список всех известных городов обновлен.
+2025-11-12 20:44:04,526 - __main__ - INFO - Бот запускается...
+2025-11-12 20:44:56,964 - TeleBot - ERROR - Infinity polling: polling exited
+2025-11-12 20:44:56,965 - TeleBot - ERROR - Break infinity polling
+2025-11-12 20:45:00,581 - llm_agent - INFO - Клиент GigaChat успешно инициализирован с моделью GigaChat-Max.
+2025-11-12 20:45:00,581 - __main__ - INFO - Загрузка данных по городам...
+2025-11-12 20:45:00,844 - __main__ - INFO - Успешно загружено 304 предложений для города Орел.
+2025-11-12 20:45:00,956 - __main__ - INFO - Успешно загружено 289 предложений для города Белгород.
+2025-11-12 20:45:01,161 - __main__ - INFO - Успешно загружено 316 предложений для города Воронеж.
+2025-11-12 20:45:01,324 - __main__ - INFO - Успешно загружено 257 предложений для города Курск.
+2025-11-12 20:45:01,508 - __main__ - INFO - Успешно загружено 282 предложений для города Липецк.
+2025-11-12 20:45:01,663 - __main__ - INFO - Успешно загружено 157 предложений для города Луганск.
+2025-11-12 20:45:01,804 - __main__ - INFO - Успешно загружено 251 предложений для города Тамбов.
+2025-11-12 20:45:01,804 - __main__ - INFO - Загрузка глобальных предложений...
+2025-11-12 20:45:01,847 - __main__ - INFO - Успешно загружено 105 глобальных предложений. Список всех известных городов обновлен.
+2025-11-12 20:45:01,847 - __main__ - INFO - Бот запускается...
+2025-11-12 20:45:31,079 - TeleBot - ERROR - Infinity polling: polling exited
+2025-11-12 20:45:31,079 - TeleBot - ERROR - Break infinity polling
+2025-11-12 20:45:33,935 - llm_agent - INFO - Клиент GigaChat успешно инициализирован с моделью GigaChat-Max.
+2025-11-12 20:45:33,936 - __main__ - INFO - Загрузка данных по городам...
+2025-11-12 20:45:34,208 - __main__ - INFO - Успешно загружено 304 предложений для города Орел.
+2025-11-12 20:45:34,324 - __main__ - INFO - Успешно загружено 289 предложений для города Белгород.
+2025-11-12 20:45:34,535 - __main__ - INFO - Успешно загружено 316 предложений для города Воронеж.
+2025-11-12 20:45:34,703 - __main__ - INFO - Успешно загружено 257 предложений для города Курск.
+2025-11-12 20:45:34,890 - __main__ - INFO - Успешно загружено 282 предложений для города Липецк.
+2025-11-12 20:45:35,052 - __main__ - INFO - Успешно загружено 157 предложений для города Луганск.
+2025-11-12 20:45:35,173 - __main__ - ERROR - Ошибка при обработке файла city\Тамбов.xlsx
+Traceback (most recent call last):
+  File "C:\Users\user\Desktop\OREL\orel_prof_llm\main.py", line 164, in load_data_for_city
+    df.dropna(subset=[COLUMN_MAPPINGS["category"][0]], inplace=True)
+    ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\pandas\core\frame.py", line 6677, in dropna
+    raise KeyError(np.array(subset)[check].tolist())
+KeyError: ['Категория']
+2025-11-12 20:45:35,177 - __main__ - INFO - Загрузка глобальных предложений...
+2025-11-12 20:45:35,218 - __main__ - INFO - Успешно загружено 105 глобальных предложений. Список всех известных городов обновлен.
+2025-11-12 20:45:35,219 - __main__ - INFO - Бот запускается...
+2025-11-12 20:46:15,590 - TeleBot - ERROR - Infinity polling: polling exited
+2025-11-12 20:46:15,591 - TeleBot - ERROR - Break infinity polling
+2025-11-12 20:46:18,227 - llm_agent - INFO - Клиент GigaChat успешно инициализирован с моделью GigaChat-Max.
+2025-11-12 20:46:18,227 - __main__ - INFO - Загрузка данных по городам...
+2025-11-12 20:46:18,490 - __main__ - INFO - Успешно загружено 304 предложений для города Орел.
+2025-11-12 20:46:18,599 - __main__ - INFO - Успешно загружено 289 предложений для города Белгород.
+2025-11-12 20:46:18,805 - __main__ - INFO - Успешно загружено 316 предложений для города Воронеж.
+2025-11-12 20:46:18,973 - __main__ - INFO - Успешно загружено 257 предложений для города Курск.
+2025-11-12 20:46:19,168 - __main__ - INFO - Успешно загружено 282 предложений для города Липецк.
+2025-11-12 20:46:19,324 - __main__ - INFO - Успешно загружено 157 предложений для города Луганск.
+2025-11-12 20:46:19,456 - __main__ - INFO - Успешно загружено 251 предложений для города Тамбов.
+2025-11-12 20:46:19,475 - __main__ - INFO - Загрузка глобальных предложений...
+2025-11-12 20:46:19,520 - __main__ - INFO - Успешно загружено 105 глобальных предложений. Список всех известных городов обновлен.
+2025-11-12 20:46:19,520 - __main__ - INFO - Бот запускается...
+2025-11-12 20:46:24,367 - __main__ - INFO - [598412835] Получен callback: city_select_Белгород
+2025-11-12 20:46:33,444 - llm_agent - INFO - Отправляем запрос к GigaChat (попытка 1/3)
+2025-11-12 20:46:35,604 - llm_agent - INFO - Получен сырой ответ от GigaChat: {"intent": "search_list", "entities": {"category": "Рестораны, кафе, доставка еды"}}
+2025-11-12 20:46:35,604 - __main__ - INFO - [598412835] User: 'где поесть со скидкой' -> Intent: search_list, Entities: {'category': 'Рестораны, кафе, доставка еды'}
+2025-11-12 20:46:35,604 - __main__ - INFO - [598412835] Выполняется поиск по категории: 'Рестораны, кафе, доставка еды' и/или адресу: 'None'
+2025-11-12 20:46:46,147 - llm_agent - INFO - Отправляем запрос к GigaChat (попытка 1/3)
+2025-11-12 20:46:46,912 - llm_agent - INFO - Получен сырой ответ от GigaChat: {"intent": "search_list", "entities": {"category": "Цветы", "city_in_query": "Воронеж"}}
+2025-11-12 20:46:46,912 - __main__ - INFO - [598412835] User: 'цветы в воронеже' -> Intent: search_list, Entities: {'category': 'Цветы', 'city_in_query': 'Воронеж'}
+2025-11-12 20:46:48,240 - __main__ - INFO - [598412835] Получен callback: city_switch_Воронеж
+2025-11-12 20:46:48,725 - __main__ - INFO - City switched. Executing pending query: цветы в воронеже
+2025-11-12 20:46:48,833 - llm_agent - INFO - Отправляем запрос к GigaChat (попытка 1/3)
+2025-11-12 20:46:49,503 - llm_agent - INFO - Получен сырой ответ от GigaChat: {"intent": "search_list", "entities": {"category": "Цветы", "city_in_query": "Воронеж"}}
+2025-11-12 20:46:49,504 - __main__ - INFO - [598412835] User: 'цветы в воронеже' -> Intent: search_list, Entities: {'category': 'Цветы', 'city_in_query': 'Воронеж'}
+2025-11-12 20:46:49,504 - __main__ - INFO - [598412835] Выполняется поиск по категории: 'Цветы' и/или адресу: 'None'
+2025-11-12 20:46:58,644 - llm_agent - INFO - Отправляем запрос к GigaChat (попытка 1/3)
+2025-11-12 20:46:59,341 - llm_agent - INFO - Получен сырой ответ от GigaChat: {"intent": "find_top_discounts", "entities": {"top_n_count": 3}}
+2025-11-12 20:46:59,341 - __main__ - INFO - [598412835] User: 'топ 3 скидок' -> Intent: find_top_discounts, Entities: {'top_n_count': 3}
+2025-11-12 20:48:21,200 - llm_agent - INFO - Отправляем запрос к GigaChat (попытка 1/3)
+2025-11-12 20:48:22,116 - llm_agent - INFO - Получен сырой ответ от GigaChat: {"intent": "find_top_discounts", "entities": {"top_n_count": 2, "category": "Автомагазины, автомойки, автосалоны"}}
+2025-11-12 20:48:22,116 - __main__ - INFO - [598412835] User: 'топ 2 скдки для машин' -> Intent: find_top_discounts, Entities: {'top_n_count': 2, 'category': 'Автомагазины, автомойки, автосалоны'}
+2025-11-12 20:48:38,269 - __main__ - INFO - [598412835] Получен callback: findmax
+2025-11-12 20:48:59,716 - TeleBot - ERROR - Infinity polling exception: ('Connection aborted.', ConnectionResetError(10054, 'Удаленный хост принудительно разорвал существующее подключение', None, 10054, None))
+2025-11-12 20:48:59,723 - TeleBot - ERROR - Exception traceback:
+Traceback (most recent call last):
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\urllib3\connectionpool.py", line 787, in urlopen
+    response = self._make_request(
+        conn,
+    ...<10 lines>...
+        **response_kw,
+    )
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\urllib3\connectionpool.py", line 534, in _make_request
+    response = conn.getresponse()
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\urllib3\connection.py", line 565, in getresponse
+    httplib_response = super().getresponse()
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\http\client.py", line 1428, in getresponse
+    response.begin()
+    ~~~~~~~~~~~~~~^^
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\http\client.py", line 331, in begin
+    version, status, reason = self._read_status()
+                              ~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\http\client.py", line 292, in _read_status
+    line = str(self.fp.readline(_MAXLINE + 1), "iso-8859-1")
+               ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\socket.py", line 719, in readinto
+    return self._sock.recv_into(b)
+           ~~~~~~~~~~~~~~~~~~~~^^^
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\ssl.py", line 1304, in recv_into
+    return self.read(nbytes, buffer)
+           ~~~~~~~~~^^^^^^^^^^^^^^^^
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\ssl.py", line 1138, in read
+    return self._sslobj.read(len, buffer)
+           ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+ConnectionResetError: [WinError 10054] Удаленный хост принудительно разорвал существующее подключение
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\requests\adapters.py", line 667, in send
+    resp = conn.urlopen(
+        method=request.method,
+    ...<9 lines>...
+        chunked=chunked,
+    )
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\urllib3\connectionpool.py", line 841, in urlopen
+    retries = retries.increment(
+        method, url, error=new_e, _pool=self, _stacktrace=sys.exc_info()[2]
+    )
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\urllib3\util\retry.py", line 474, in increment
+    raise reraise(type(error), error, _stacktrace)
+          ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\urllib3\util\util.py", line 38, in reraise
+    raise value.with_traceback(tb)
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\urllib3\connectionpool.py", line 787, in urlopen
+    response = self._make_request(
+        conn,
+    ...<10 lines>...
+        **response_kw,
+    )
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\urllib3\connectionpool.py", line 534, in _make_request
+    response = conn.getresponse()
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\urllib3\connection.py", line 565, in getresponse
+    httplib_response = super().getresponse()
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\http\client.py", line 1428, in getresponse
+    response.begin()
+    ~~~~~~~~~~~~~~^^
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\http\client.py", line 331, in begin
+    version, status, reason = self._read_status()
+                              ~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\http\client.py", line 292, in _read_status
+    line = str(self.fp.readline(_MAXLINE + 1), "iso-8859-1")
+               ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\socket.py", line 719, in readinto
+    return self._sock.recv_into(b)
+           ~~~~~~~~~~~~~~~~~~~~^^^
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\ssl.py", line 1304, in recv_into
+    return self.read(nbytes, buffer)
+           ~~~~~~~~~^^^^^^^^^^^^^^^^
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\ssl.py", line 1138, in read
+    return self._sslobj.read(len, buffer)
+           ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+urllib3.exceptions.ProtocolError: ('Connection aborted.', ConnectionResetError(10054, 'Удаленный хост принудительно разорвал существующее подключение', None, 10054, None))
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\telebot\__init__.py", line 1110, in infinity_polling
+    self.polling(non_stop=True, timeout=timeout, long_polling_timeout=long_polling_timeout,
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                 logger_level=logger_level, allowed_updates=allowed_updates, restart_on_change=False,
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                 *args, **kwargs)
+                 ^^^^^^^^^^^^^^^^
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\telebot\__init__.py", line 1198, in polling
+    self.__threaded_polling(non_stop=non_stop, interval=interval, timeout=timeout, long_polling_timeout=long_polling_timeout,
+    ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                            logger_level=logger_level, allowed_updates=allowed_updates)
+                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\telebot\__init__.py", line 1273, in __threaded_polling
+    raise e
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\telebot\__init__.py", line 1234, in __threaded_polling
+    polling_thread.raise_exceptions()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\telebot\util.py", line 111, in raise_exceptions
+    raise self.exception_info
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\telebot\util.py", line 93, in run
+    task(*args, **kwargs)
+    ~~~~^^^^^^^^^^^^^^^^^
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\telebot\__init__.py", line 688, in __retrieve_updates
+    updates = self.get_updates(offset=(self.last_update_id + 1),
+                               allowed_updates=allowed_updates,
+                               timeout=timeout, long_polling_timeout=long_polling_timeout)
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\telebot\__init__.py", line 660, in get_updates
+    json_updates = apihelper.get_updates(
+        self.token, offset=offset, limit=limit, timeout=timeout, allowed_updates=allowed_updates,
+        long_polling_timeout=long_polling_timeout)
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\telebot\apihelper.py", line 332, in get_updates
+    return _make_request(token, method_url, params=payload)
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\telebot\apihelper.py", line 162, in _make_request
+    result = _get_req_session().request(
+        method, request_url, params=params, files=files,
+        timeout=(connect_timeout, read_timeout), proxies=proxy)
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\requests\sessions.py", line 589, in request
+    resp = self.send(prep, **send_kwargs)
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\requests\sessions.py", line 703, in send
+    r = adapter.send(request, **kwargs)
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\requests\adapters.py", line 682, in send
+    raise ConnectionError(err, request=request)
+requests.exceptions.ConnectionError: ('Connection aborted.', ConnectionResetError(10054, 'Удаленный хост принудительно разорвал существующее подключение', None, 10054, None))
+
+2025-11-12 20:49:02,752 - TeleBot - ERROR - Infinity polling exception: HTTPSConnectionPool(host='api.telegram.org', port=443): Max retries exceeded with url: /bot8220781886:***********************************/getUpdates?offset=367494227&timeout=20 (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x000001F6EA362210>: Failed to resolve 'api.telegram.org' ([Errno 11004] getaddrinfo failed)"))
+2025-11-12 20:49:02,758 - TeleBot - ERROR - Exception traceback:
+Traceback (most recent call last):
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\urllib3\connection.py", line 198, in _new_conn
+    sock = connection.create_connection(
+        (self._dns_host, self.port),
+    ...<2 lines>...
+        socket_options=self.socket_options,
+    )
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\urllib3\util\connection.py", line 60, in create_connection
+    for res in socket.getaddrinfo(host, port, family, socket.SOCK_STREAM):
+               ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\socket.py", line 975, in getaddrinfo
+    for res in _socket.getaddrinfo(host, port, family, type, proto, flags):
+               ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+socket.gaierror: [Errno 11004] getaddrinfo failed
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\urllib3\connectionpool.py", line 787, in urlopen
+    response = self._make_request(
+        conn,
+    ...<10 lines>...
+        **response_kw,
+    )
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\urllib3\connectionpool.py", line 488, in _make_request
+    raise new_e
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\urllib3\connectionpool.py", line 464, in _make_request
+    self._validate_conn(conn)
+    ~~~~~~~~~~~~~~~~~~~^^^^^^
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\urllib3\connectionpool.py", line 1093, in _validate_conn
+    conn.connect()
+    ~~~~~~~~~~~~^^
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\urllib3\connection.py", line 753, in connect
+    self.sock = sock = self._new_conn()
+                       ~~~~~~~~~~~~~~^^
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\urllib3\connection.py", line 205, in _new_conn
+    raise NameResolutionError(self.host, self, e) from e
+urllib3.exceptions.NameResolutionError: <urllib3.connection.HTTPSConnection object at 0x000001F6EA362210>: Failed to resolve 'api.telegram.org' ([Errno 11004] getaddrinfo failed)
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\requests\adapters.py", line 667, in send
+    resp = conn.urlopen(
+        method=request.method,
+    ...<9 lines>...
+        chunked=chunked,
+    )
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\urllib3\connectionpool.py", line 841, in urlopen
+    retries = retries.increment(
+        method, url, error=new_e, _pool=self, _stacktrace=sys.exc_info()[2]
+    )
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\urllib3\util\retry.py", line 519, in increment
+    raise MaxRetryError(_pool, url, reason) from reason  # type: ignore[arg-type]
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+urllib3.exceptions.MaxRetryError: HTTPSConnectionPool(host='api.telegram.org', port=443): Max retries exceeded with url: /bot8220781886:***********************************/getUpdates?offset=367494227&timeout=20 (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x000001F6EA362210>: Failed to resolve 'api.telegram.org' ([Errno 11004] getaddrinfo failed)"))
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\telebot\__init__.py", line 1110, in infinity_polling
+    self.polling(non_stop=True, timeout=timeout, long_polling_timeout=long_polling_timeout,
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                 logger_level=logger_level, allowed_updates=allowed_updates, restart_on_change=False,
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                 *args, **kwargs)
+                 ^^^^^^^^^^^^^^^^
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\telebot\__init__.py", line 1198, in polling
+    self.__threaded_polling(non_stop=non_stop, interval=interval, timeout=timeout, long_polling_timeout=long_polling_timeout,
+    ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                            logger_level=logger_level, allowed_updates=allowed_updates)
+                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\telebot\__init__.py", line 1273, in __threaded_polling
+    raise e
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\telebot\__init__.py", line 1234, in __threaded_polling
+    polling_thread.raise_exceptions()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\telebot\util.py", line 111, in raise_exceptions
+    raise self.exception_info
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\telebot\util.py", line 93, in run
+    task(*args, **kwargs)
+    ~~~~^^^^^^^^^^^^^^^^^
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\telebot\__init__.py", line 688, in __retrieve_updates
+    updates = self.get_updates(offset=(self.last_update_id + 1),
+                               allowed_updates=allowed_updates,
+                               timeout=timeout, long_polling_timeout=long_polling_timeout)
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\telebot\__init__.py", line 660, in get_updates
+    json_updates = apihelper.get_updates(
+        self.token, offset=offset, limit=limit, timeout=timeout, allowed_updates=allowed_updates,
+        long_polling_timeout=long_polling_timeout)
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\telebot\apihelper.py", line 332, in get_updates
+    return _make_request(token, method_url, params=payload)
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\telebot\apihelper.py", line 162, in _make_request
+    result = _get_req_session().request(
+        method, request_url, params=params, files=files,
+        timeout=(connect_timeout, read_timeout), proxies=proxy)
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\requests\sessions.py", line 589, in request
+    resp = self.send(prep, **send_kwargs)
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\requests\sessions.py", line 703, in send
+    r = adapter.send(request, **kwargs)
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\requests\adapters.py", line 700, in send
+    raise ConnectionError(e, request=request)
+requests.exceptions.ConnectionError: HTTPSConnectionPool(host='api.telegram.org', port=443): Max retries exceeded with url: /bot8220781886:***********************************/getUpdates?offset=367494227&timeout=20 (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x000001F6EA362210>: Failed to resolve 'api.telegram.org' ([Errno 11004] getaddrinfo failed)"))
+
+2025-11-12 20:49:41,174 - TeleBot - ERROR - Infinity polling: polling exited
+2025-11-12 20:49:41,174 - TeleBot - ERROR - Break infinity polling
+2025-11-12 20:49:44,443 - llm_agent - INFO - Клиент GigaChat успешно инициализирован с моделью GigaChat-Max.
+2025-11-12 20:49:44,443 - __main__ - INFO - Загрузка данных по городам...
+2025-11-12 20:49:44,700 - __main__ - INFO - Успешно загружено 304 предложений для города Орел.
+2025-11-12 20:49:44,811 - __main__ - INFO - Успешно загружено 289 предложений для города Белгород.
+2025-11-12 20:49:45,016 - __main__ - INFO - Успешно загружено 316 предложений для города Воронеж.
+2025-11-12 20:49:45,179 - __main__ - INFO - Успешно загружено 257 предложений для города Курск.
+2025-11-12 20:49:45,361 - __main__ - INFO - Успешно загружено 282 предложений для города Липецк.
+2025-11-12 20:49:45,519 - __main__ - INFO - Успешно загружено 157 предложений для города Луганск.
+2025-11-12 20:49:45,655 - __main__ - INFO - Успешно загружено 251 предложений для города Тамбов.
+2025-11-12 20:49:45,655 - __main__ - INFO - Загрузка глобальных предложений...
+2025-11-12 20:49:45,696 - __main__ - INFO - Успешно загружено 105 глобальных предложений. Список всех известных городов обновлен.
+2025-11-12 20:49:45,696 - __main__ - INFO - Бот запускается...
+2025-11-12 20:50:08,631 - llm_agent - INFO - Отправляем запрос к GigaChat (попытка 1/3)
+2025-11-12 20:50:10,895 - llm_agent - INFO - Получен сырой ответ от GigaChat: {"intent": "about"}
+2025-11-12 20:50:10,895 - __main__ - INFO - [598412835] User: 'что ты умеешь' -> Intent: about, Entities: {}
+2025-11-12 20:50:52,545 - llm_agent - INFO - Отправляем запрос к GigaChat (попытка 1/3)
+2025-11-12 20:50:53,520 - llm_agent - INFO - Получен сырой ответ от GigaChat: {"intent": "about"}
+2025-11-12 20:50:53,520 - __main__ - INFO - [598412835] User: 'что надо, чтобы получать скидки впринципе' -> Intent: about, Entities: {}
+2025-11-12 20:50:59,087 - __main__ - INFO - [598412835] Получен callback: city_select_Воронеж
+2025-11-12 20:50:59,764 - llm_agent - INFO - Отправляем запрос к GigaChat (попытка 1/3)
+2025-11-12 20:51:00,788 - llm_agent - INFO - Получен сырой ответ от GigaChat: {"intent": "about"}
+2025-11-12 20:51:00,788 - __main__ - INFO - [598412835] User: 'что надо, чтобы получать скидки впринципе' -> Intent: about, Entities: {}
+2025-11-12 20:51:07,687 - llm_agent - INFO - Отправляем запрос к GigaChat (попытка 1/3)
+2025-11-12 20:51:08,998 - llm_agent - INFO - Получен сырой ответ от GigaChat: {"intent": "about"}
+2025-11-12 20:51:08,999 - __main__ - INFO - [598412835] User: 'что надо, чтобы получать скидки впринципе' -> Intent: about, Entities: {}
+2025-11-12 20:58:28,706 - TeleBot - ERROR - Infinity polling: polling exited
+2025-11-12 20:58:28,707 - TeleBot - ERROR - Break infinity polling
+2025-11-12 20:58:32,380 - llm_agent - INFO - Клиент GigaChat успешно инициализирован с моделью GigaChat-Max.
+2025-11-12 20:58:32,381 - __main__ - INFO - Загрузка данных по городам...
+2025-11-12 20:58:32,641 - __main__ - INFO - Успешно загружено 304 предложений для города Орел.
+2025-11-12 20:58:32,749 - __main__ - INFO - Успешно загружено 289 предложений для города Белгород.
+2025-11-12 20:58:32,950 - __main__ - INFO - Успешно загружено 316 предложений для города Воронеж.
+2025-11-12 20:58:33,115 - __main__ - INFO - Успешно загружено 257 предложений для города Курск.
+2025-11-12 20:58:33,301 - __main__ - INFO - Успешно загружено 282 предложений для города Липецк.
+2025-11-12 20:58:33,451 - __main__ - INFO - Успешно загружено 157 предложений для города Луганск.
+2025-11-12 20:58:33,588 - __main__ - INFO - Успешно загружено 251 предложений для города Тамбов.
+2025-11-12 20:58:33,588 - __main__ - INFO - Загрузка глобальных предложений...
+2025-11-12 20:58:33,629 - __main__ - INFO - Успешно загружено 105 глобальных предложений. Список всех известных городов обновлен.
+2025-11-12 20:58:33,629 - __main__ - INFO - Бот запускается...
+2025-11-12 20:59:01,102 - llm_agent - INFO - Отправляем запрос к GigaChat (попытка 1/3)
+2025-11-12 20:59:05,058 - llm_agent - INFO - Получен сырой ответ от GigaChat: {"intent": "get_discount_conditions", "entities": {}}
+2025-11-12 20:59:05,059 - __main__ - INFO - [598412835] User: 'что надо, чтобы получать скидки впринципе' -> Intent: get_discount_conditions, Entities: {}
+2025-11-12 20:59:11,767 - __main__ - INFO - [598412835] Получен callback: city_select_Орел
+2025-11-12 20:59:12,389 - llm_agent - INFO - Отправляем запрос к GigaChat (попытка 1/3)
+2025-11-12 20:59:13,414 - llm_agent - INFO - Получен сырой ответ от GigaChat: {"intent": "get_discount_conditions", "entities": {}}
+2025-11-12 20:59:13,415 - __main__ - INFO - [598412835] User: 'что надо, чтобы получать скидки впринципе' -> Intent: get_discount_conditions, Entities: {}
+2025-11-12 20:59:42,465 - llm_agent - INFO - Отправляем запрос к GigaChat (попытка 1/3)
+2025-11-12 20:59:43,815 - llm_agent - INFO - Получен сырой ответ от GigaChat: {"intent": "about", "entities": {}}
+2025-11-12 20:59:43,815 - __main__ - INFO - [598412835] User: 'Что ты умеешь' -> Intent: about, Entities: {}
+2025-11-12 21:01:23,490 - llm_agent - INFO - Отправляем запрос к GigaChat (попытка 1/3)
+2025-11-12 21:01:24,465 - llm_agent - INFO - Получен сырой ответ от GigaChat: {"intent": "about", "entities": {}}
+2025-11-12 21:01:24,465 - __main__ - INFO - [598412835] User: 'Как пользоваться ботом' -> Intent: about, Entities: {}
+2025-11-12 21:02:36,400 - TeleBot - ERROR - Infinity polling: polling exited
+2025-11-12 21:02:36,400 - TeleBot - ERROR - Break infinity polling
